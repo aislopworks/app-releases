@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "0.1.43",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.43/road-rash-0.1.43.apk",
-  "sha256": "8ebc3634f58a849522ce038f573b86b8f5112f44ecc0e1a387460350b06ba672",
-  "notes": "[F-01] Fix held-steer flicker: edge limit, barrier scrape, bend push (#63)"
+  "versionCode": 45,
+  "versionName": "0.1.45",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.45/road-rash-0.1.45.apk",
+  "sha256": "c8adbf307aa8f436dae349c9e75ae2dada5e1c55cf25f665fa9920b3147e67c2",
+  "notes": "[F-01] Bike only moves sideways when steered; ride recorder (#64)"
 }
