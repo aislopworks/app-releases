@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.1.23",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.23/road-rash-0.1.23.apk",
-  "sha256": "51a103f9a7aab214ad23f1f99af1815cec22fdbb885606dd4425f9b8b2dbaf76",
-  "notes": "ci(android): remove Firebase App Distribution (replaced by app-releases + in-game updater) (#40)"
+  "versionCode": 24,
+  "versionName": "0.1.24",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.24/road-rash-0.1.24.apk",
+  "sha256": "4408c8a3f2bb2b64f2f52ea987ca708c19e271245bdb5202b172e31ebf09c466",
+  "notes": "[M1-15] Debug panel drives the chase camera; wire Android lifecycle (#37)"
 }
