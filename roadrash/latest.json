@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "0.1.41",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.41/road-rash-0.1.41.apk",
-  "sha256": "e1d8678739405db8ad0b32d0aa1833bd401fdeaa1e0bdcababf38226f762a42c",
-  "notes": "[F-01] Fix swing-back after releasing steer (line hold) (#62)"
+  "versionCode": 43,
+  "versionName": "0.1.43",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.43/road-rash-0.1.43.apk",
+  "sha256": "8ebc3634f58a849522ce038f573b86b8f5112f44ecc0e1a387460350b06ba672",
+  "notes": "[F-01] Fix held-steer flicker: edge limit, barrier scrape, bend push (#63)"
 }
