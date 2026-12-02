@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "0.1.27",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.27/road-rash-0.1.27.apk",
-  "sha256": "361d009545f953cabcbe1aa0753b6a8c4557951542f20e7fb2ab7d7664ec0e52",
-  "notes": "Fix Play Protect block (browser updates, release APK) and chase camera lag (#41)"
+  "versionCode": 29,
+  "versionName": "0.1.29",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.29/road-rash-0.1.29.apk",
+  "sha256": "0e98a466d6fc7b86524a722e68078371144f19f04855e9d68c2bb2959b6d24ca",
+  "notes": "Restore the in-game updater (keep release APKs) (#51)"
 }
