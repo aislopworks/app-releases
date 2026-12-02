@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.1.33",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.33/road-rash-0.1.33.apk",
-  "sha256": "fff64fa2311a939d698d726f8d2f87f53269495e30f33100d8aa62b6b5e04e3a",
-  "notes": "HUD: fps and worst frame time readout for device playtests (#52)"
+  "versionCode": 34,
+  "versionName": "0.1.34",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.34/road-rash-0.1.34.apk",
+  "sha256": "d8a235e07f7f3b8062c69f74de7e49f12c27663cc0e6b331ddf79b4eef793a82",
+  "notes": "[M2-07] Engine, impact and traffic audio first pass (#57)"
 }
