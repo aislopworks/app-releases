@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "0.1.39",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.39/road-rash-0.1.39.apk",
-  "sha256": "f2b50e33323b60a22e3efe2cab1bfae7d7d4e7f2269d4ce88ba27af513252553",
-  "notes": "[F-04] Gamepad input (PS4 controller) and input mixer (#61)"
+  "versionCode": 41,
+  "versionName": "0.1.41",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.41/road-rash-0.1.41.apk",
+  "sha256": "e1d8678739405db8ad0b32d0aa1833bd401fdeaa1e0bdcababf38226f762a42c",
+  "notes": "[F-01] Fix swing-back after releasing steer (line hold) (#62)"
 }
