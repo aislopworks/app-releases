@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.1.21",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.21/road-rash-0.1.21.apk",
-  "sha256": "f462bad584644356964bab10e25b618bdbbc50ce3fea31a55287f0d278fcdfab",
-  "notes": "ci(android): stop automatic Firebase uploads (opt-in manual only) (#39)"
+  "versionCode": 23,
+  "versionName": "0.1.23",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.23/road-rash-0.1.23.apk",
+  "sha256": "51a103f9a7aab214ad23f1f99af1815cec22fdbb885606dd4425f9b8b2dbaf76",
+  "notes": "ci(android): remove Firebase App Distribution (replaced by app-releases + in-game updater) (#40)"
 }
