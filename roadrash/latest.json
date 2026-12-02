@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "0.1.38",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.38/road-rash-0.1.38.apk",
-  "sha256": "5d9c4f41ce01b9efe0590c80b9b20066cc2da1f1daa0229826a3c82763e4c249",
-  "notes": "[F-03] World holds a riders array instead of a single player (#58)"
+  "versionCode": 39,
+  "versionName": "0.1.39",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.39/road-rash-0.1.39.apk",
+  "sha256": "f2b50e33323b60a22e3efe2cab1bfae7d7d4e7f2269d4ce88ba27af513252553",
+  "notes": "[F-04] Gamepad input (PS4 controller) and input mixer (#61)"
 }
