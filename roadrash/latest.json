@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.1.29",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.29/road-rash-0.1.29.apk",
-  "sha256": "0e98a466d6fc7b86524a722e68078371144f19f04855e9d68c2bb2959b6d24ca",
-  "notes": "Restore the in-game updater (keep release APKs) (#51)"
+  "versionCode": 31,
+  "versionName": "0.1.31",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.31/road-rash-0.1.31.apk",
+  "sha256": "cbb96442c43511fec0c8c013e572ac9ffe5d7196f4bb61046e5cbe76d0cd217e",
+  "notes": "[M2-01] Traffic vehicles in lanes (#50)"
 }
