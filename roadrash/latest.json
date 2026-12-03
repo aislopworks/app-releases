@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "0.1.47",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.47/road-rash-0.1.47.apk",
-  "sha256": "3fd33a5a39780968bb0022315ff1ef04999157c19cfdfa63cbeb47c429fa14fb",
-  "notes": "[F-01] Replace the steering with one simple model; delete the rider assists (#65)"
+  "versionCode": 48,
+  "versionName": "0.1.48",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.48/road-rash-0.1.48.apk",
+  "sha256": "36cbd049bc1387550c83d6ad38ab8ceb067a3726440dd57aed43b1149f5c3791",
+  "notes": "[F-05] Sense of speed: roadside props, road markings, speed effects (#69)"
 }
