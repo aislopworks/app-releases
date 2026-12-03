@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "0.1.45",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.45/road-rash-0.1.45.apk",
-  "sha256": "c8adbf307aa8f436dae349c9e75ae2dada5e1c55cf25f665fa9920b3147e67c2",
-  "notes": "[F-01] Bike only moves sideways when steered; ride recorder (#64)"
+  "versionCode": 47,
+  "versionName": "0.1.47",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.47/road-rash-0.1.47.apk",
+  "sha256": "3fd33a5a39780968bb0022315ff1ef04999157c19cfdfa63cbeb47c429fa14fb",
+  "notes": "[F-01] Replace the steering with one simple model; delete the rider assists (#65)"
 }
