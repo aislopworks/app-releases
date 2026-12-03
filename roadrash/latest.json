@@ -1,7 +1,7 @@
 {
-  "versionCode": 66,
-  "versionName": "0.1.66",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.66/road-rash-0.1.66.apk",
-  "sha256": "13b40c0029a35a8ccc13373c63d190c75ef97ab545204d232714e6657fbccc87",
-  "notes": "[M4-04] Runs of 3 races with a pick-1-of-3 perk between races (#100)"
+  "versionCode": 68,
+  "versionName": "0.1.68",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.68/road-rash-0.1.68.apk",
+  "sha256": "ff18e61d70b974b02c17f2b2bee7127c83457ded54fb497bcdbe7924c99c6c28",
+  "notes": "Keep the rider on the seat in turns (#104)"
 }
