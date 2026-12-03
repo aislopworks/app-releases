@@ -1,7 +1,7 @@
 {
-  "versionCode": 63,
-  "versionName": "0.1.63",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.63/road-rash-0.1.63.apk",
-  "sha256": "38cfc6e86a3542d430df91b6bc4d136df1bcfaff0bf36687939b5617c8bb1325",
-  "notes": "[M3-04] Procedural rider animation: tuck, punches, weapon swings, hit reactions (#94)"
+  "versionCode": 64,
+  "versionName": "0.1.64",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.64/road-rash-0.1.64.apk",
+  "sha256": "e4d8e90b317555ec0e1f0a162fb7f1faf6e60afe5e9a8abef3eb91d30574a126",
+  "notes": "[M4-01] Race bonuses: takedown rush, close call, clean section (#95)"
 }
