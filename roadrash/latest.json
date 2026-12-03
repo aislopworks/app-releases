@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "0.1.65",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.65/road-rash-0.1.65.apk",
-  "sha256": "159b55ef45a16541bbe6a76420db206f347960db3777119cef460b0fdfd0f48f",
-  "notes": "[M2-07] Audio pass: rival engines, traffic horns, wind, verge (#97)"
+  "versionCode": 66,
+  "versionName": "0.1.66",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.66/road-rash-0.1.66.apk",
+  "sha256": "13b40c0029a35a8ccc13373c63d190c75ef97ab545204d232714e6657fbccc87",
+  "notes": "[M4-04] Runs of 3 races with a pick-1-of-3 perk between races (#100)"
 }
