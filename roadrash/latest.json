@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "0.1.52",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.52/road-rash-0.1.52.apk",
-  "sha256": "3291c2b77530fcd22010f80786c94564a063c501d89e5279c6d81690bcf43181",
-  "notes": "[M2-06] Minimal race HUD (#73)"
+  "versionCode": 53,
+  "versionName": "0.1.53",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.53/road-rash-0.1.53.apk",
+  "sha256": "6bd3b537935b6d71438e2a40dde9b9da70454040975d6f8070570924c58c7d11",
+  "notes": "[M3-01] Basic combat: punches, hit reactions, knockdowns, rivals fight back (#75)"
 }
