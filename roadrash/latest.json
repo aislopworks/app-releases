@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "0.1.56",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.56/road-rash-0.1.56.apk",
-  "sha256": "3821718c9ecae4c7c8a2cf84ffe2a09b7c2de2f1034c4771cc1f159e113bdcda",
-  "notes": "[M3-05] Crash and knockdown presentation: tumble, camera, flash, sounds (#82)"
+  "versionCode": 58,
+  "versionName": "0.1.58",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.58/road-rash-0.1.58.apk",
+  "sha256": "d05476121b968c8a5560f04218b6bc6a7f97b80afd3f38fea479dafac8db5925",
+  "notes": "[M6-V2] Visual pass: low-poly bikes, riders and cars (#85)"
 }
