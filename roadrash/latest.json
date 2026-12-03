@@ -1,7 +1,7 @@
 {
-  "versionCode": 60,
-  "versionName": "0.1.60",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.60/road-rash-0.1.60.apk",
-  "sha256": "ffbacdc5ffb3f1dba4069142b4340971592c1837b4aec0dbc223dcf9750e2799",
-  "notes": "[M2-08b] Coast road playable: hazards, track picker, next track (#88)"
+  "versionCode": 61,
+  "versionName": "0.1.61",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.61/road-rash-0.1.61.apk",
+  "sha256": "0c3f7a054b85389edaab6fca8560d46f96c9a7fd7d5136ff50968da1b619bcee",
+  "notes": "[M3-06] Settings menu (graphics, sound, vibration, controls, track) and haptics (#90)"
 }
