@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "0.1.64",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.64/road-rash-0.1.64.apk",
-  "sha256": "e4d8e90b317555ec0e1f0a162fb7f1faf6e60afe5e9a8abef3eb91d30574a126",
-  "notes": "[M4-01] Race bonuses: takedown rush, close call, clean section (#95)"
+  "versionCode": 65,
+  "versionName": "0.1.65",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.65/road-rash-0.1.65.apk",
+  "sha256": "159b55ef45a16541bbe6a76420db206f347960db3777119cef460b0fdfd0f48f",
+  "notes": "[M2-07] Audio pass: rival engines, traffic horns, wind, verge (#97)"
 }
