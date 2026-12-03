@@ -1,7 +1,7 @@
 {
-  "versionCode": 76,
-  "versionName": "0.1.76",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.76/road-rash-0.1.76.apk",
-  "sha256": "6942e16d28871a8f8fc774d06f45a12920d9aa7ce36604e58f9b1c76c17824f3",
-  "notes": "[M3-05b] Crash ragdoll (rider thrown clear) and shorter punches (#110)"
+  "versionCode": 78,
+  "versionName": "0.1.78",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.78/road-rash-0.1.78.apk",
+  "sha256": "42e2ba76c3c55e097fd27e81ac0e025dbfa976c3e406d72711494e9072f1064d",
+  "notes": "Settings: road following default follows the bike's softer release rate (#113)"
 }
