@@ -1,7 +1,7 @@
 {
-  "versionCode": 71,
-  "versionName": "0.1.71",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.71/road-rash-0.1.71.apk",
-  "sha256": "85c348ebf088d44cb115fe7495b47c838b885015225e31ecc9e1d48024429cd8",
-  "notes": "[M2-09] Wider roads: 4 lanes plus shoulder on both tracks (#105)"
+  "versionCode": 74,
+  "versionName": "0.1.74",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.74/road-rash-0.1.74.apk",
+  "sha256": "ce6434a41e03518edb119ec9b1011073af33ef60b324026cb49b84bb02431cef",
+  "notes": "[M3-07] Feel sliders in Settings: road following, crash penalty, rival catch-up (#106)"
 }
