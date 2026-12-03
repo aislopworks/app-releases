@@ -1,7 +1,7 @@
 {
-  "versionCode": 74,
-  "versionName": "0.1.74",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.74/road-rash-0.1.74.apk",
-  "sha256": "ce6434a41e03518edb119ec9b1011073af33ef60b324026cb49b84bb02431cef",
-  "notes": "[M3-07] Feel sliders in Settings: road following, crash penalty, rival catch-up (#106)"
+  "versionCode": 76,
+  "versionName": "0.1.76",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.76/road-rash-0.1.76.apk",
+  "sha256": "6942e16d28871a8f8fc774d06f45a12920d9aa7ce36604e58f9b1c76c17824f3",
+  "notes": "[M3-05b] Crash ragdoll (rider thrown clear) and shorter punches (#110)"
 }
