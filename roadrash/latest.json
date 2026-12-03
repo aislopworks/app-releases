@@ -1,7 +1,7 @@
 {
-  "versionCode": 49,
-  "versionName": "0.1.49",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.49/road-rash-0.1.49.apk",
-  "sha256": "a510d84d8dfde3045263f9970b77a61431b08c21b28d49a333ec9d3ff37675e0",
-  "notes": "[M2-05] Race rules: countdown, positions, finish, results (#70)"
+  "versionCode": 50,
+  "versionName": "0.1.50",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.50/road-rash-0.1.50.apk",
+  "sha256": "4950f2cc5f997b81b7f0ee92e4f25260da7f0240774b63053982e6d1bec7833a",
+  "notes": "[M2-04] Rival riders: AI racing line, speed planning, avoidance, rider contact (#72)"
 }
