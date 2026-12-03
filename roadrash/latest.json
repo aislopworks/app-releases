@@ -1,7 +1,7 @@
 {
-  "versionCode": 78,
-  "versionName": "0.1.78",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.78/road-rash-0.1.78.apk",
-  "sha256": "42e2ba76c3c55e097fd27e81ac0e025dbfa976c3e406d72711494e9072f1064d",
-  "notes": "Settings: road following default follows the bike's softer release rate (#113)"
+  "versionCode": 79,
+  "versionName": "0.1.79",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.79/road-rash-0.1.79.apk",
+  "sha256": "58bbd64dbf0b15f60397073ad13d34ca79f469639a58f3aa71c2dd5af978ed03",
+  "notes": "[M6-P2] Much longer draw distance: see road, traffic and hazards far ahead (#112)"
 }
