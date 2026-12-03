@@ -1,7 +1,7 @@
 {
-  "versionCode": 53,
-  "versionName": "0.1.53",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.53/road-rash-0.1.53.apk",
-  "sha256": "6bd3b537935b6d71438e2a40dde9b9da70454040975d6f8070570924c58c7d11",
-  "notes": "[M3-01] Basic combat: punches, hit reactions, knockdowns, rivals fight back (#75)"
+  "versionCode": 54,
+  "versionName": "0.1.54",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.54/road-rash-0.1.54.apk",
+  "sha256": "a34a303b0de7bdeb577da922043bdccee3e4435927e95024b306fa70d4ca9aed",
+  "notes": "[M2-02] Fair traffic spawner (#74)"
 }
