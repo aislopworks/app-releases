@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "0.1.68",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.68/road-rash-0.1.68.apk",
-  "sha256": "ff18e61d70b974b02c17f2b2bee7127c83457ded54fb497bcdbe7924c99c6c28",
-  "notes": "Keep the rider on the seat in turns (#104)"
+  "versionCode": 69,
+  "versionName": "0.1.69",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.69/road-rash-0.1.69.apk",
+  "sha256": "93b42caea573a15d7b8f8d62f3003a05ed0418539b33e5bca3d05e78f976d68a",
+  "notes": "[M6-P1] Auto graphics quality and performance pass for the S20 (#101)"
 }
