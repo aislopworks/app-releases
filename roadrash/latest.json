@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "0.1.62",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.62/road-rash-0.1.62.apk",
-  "sha256": "e1117239637ed58318a1aa3547ea30f140838623d0fa0472802473e0da08be42",
-  "notes": "[M2-02b] Traffic: no queue behind lane squeezes, zipper merges (#91)"
+  "versionCode": 63,
+  "versionName": "0.1.63",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.63/road-rash-0.1.63.apk",
+  "sha256": "38cfc6e86a3542d430df91b6bc4d136df1bcfaff0bf36687939b5617c8bb1325",
+  "notes": "[M3-04] Procedural rider animation: tuck, punches, weapon swings, hit reactions (#94)"
 }
