@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "0.1.48",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.48/road-rash-0.1.48.apk",
-  "sha256": "36cbd049bc1387550c83d6ad38ab8ceb067a3726440dd57aed43b1149f5c3791",
-  "notes": "[F-05] Sense of speed: roadside props, road markings, speed effects (#69)"
+  "versionCode": 49,
+  "versionName": "0.1.49",
+  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.49/road-rash-0.1.49.apk",
+  "sha256": "a510d84d8dfde3045263f9970b77a61431b08c21b28d49a333ec9d3ff37675e0",
+  "notes": "[M2-05] Race rules: countdown, positions, finish, results (#70)"
 }
