@@ -1,7 +1,7 @@
 {
-  "versionCode": 82,
-  "versionName": "0.1.82",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.82.apk",
-  "sha256": "8b6d00559ff517bb5e6856b6daf6af832460309e31f6a664ca06efbe59f2846f",
-  "notes": "[M5-05] Garage: damage carries over between races, repairs and upgrades (#121)"
+  "versionCode": 83,
+  "versionName": "0.1.83",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.83.apk",
+  "sha256": "439a4fb41c017d6f58df7a16cb4b6b3e53932ddc628d132275da157ee4777faf",
+  "notes": "[M5-07] Career calendar: growing purse, rival pace that levels off, races ahead (#123)"
 }
