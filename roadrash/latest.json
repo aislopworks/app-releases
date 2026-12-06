@@ -1,7 +1,7 @@
 {
-  "versionCode": 80,
-  "versionName": "0.1.80",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.80.apk",
-  "sha256": "cedf27f2046c4568e593f9cd0d52cf9ec633eacc7eda9d7969011c085a92fc97",
-  "notes": "[M5-01] Bike damage by zone: hits weaken the bike, 100 % = wrecked (DNF) (#117)"
+  "versionCode": 81,
+  "versionName": "0.1.81",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.81.apk",
+  "sha256": "68ecfa46c0613d4747d65995ce3ddff771dfdeefc3f2143dc03965a72eb9ba2a",
+  "notes": "[M5-03] Hidden rider survival: a really big crash can end the career (#120)"
 }
