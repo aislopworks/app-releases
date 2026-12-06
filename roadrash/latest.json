@@ -1,7 +1,7 @@
 {
-  "versionCode": 79,
-  "versionName": "0.1.79",
-  "apkUrl": "https://github.com/aislopworks/app-releases/releases/download/roadrash-v0.1.79/road-rash-0.1.79.apk",
-  "sha256": "58bbd64dbf0b15f60397073ad13d34ca79f469639a58f3aa71c2dd5af978ed03",
-  "notes": "[M6-P2] Much longer draw distance: see road, traffic and hazards far ahead (#112)"
+  "versionCode": 80,
+  "versionName": "0.1.80",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.80.apk",
+  "sha256": "cedf27f2046c4568e593f9cd0d52cf9ec633eacc7eda9d7969011c085a92fc97",
+  "notes": "[M5-01] Bike damage by zone: hits weaken the bike, 100 % = wrecked (DNF) (#117)"
 }
