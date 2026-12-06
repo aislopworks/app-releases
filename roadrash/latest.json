@@ -1,7 +1,7 @@
 {
-  "versionCode": 81,
-  "versionName": "0.1.81",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.81.apk",
-  "sha256": "68ecfa46c0613d4747d65995ce3ddff771dfdeefc3f2143dc03965a72eb9ba2a",
-  "notes": "[M5-03] Hidden rider survival: a really big crash can end the career (#120)"
+  "versionCode": 82,
+  "versionName": "0.1.82",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.82.apk",
+  "sha256": "8b6d00559ff517bb5e6856b6daf6af832460309e31f6a664ca06efbe59f2846f",
+  "notes": "[M5-05] Garage: damage carries over between races, repairs and upgrades (#121)"
 }
