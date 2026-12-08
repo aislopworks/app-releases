@@ -1,7 +1,7 @@
 {
-  "versionCode": 103,
-  "versionName": "0.1.103",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.103.apk",
-  "sha256": "cfd8927fae2745efda116ed0f6ba382374b344f7c2ec2aba68c1fc64dd87d0e5",
-  "notes": "Step 4d: comic dust trails, glowing sparks, bolder speed lines (#148)"
+  "versionCode": 104,
+  "versionName": "0.1.104",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.104.apk",
+  "sha256": "b3a761e5e618420eb729347555c06fc1d8d48382ee0984a0314c2ac56a5df31d",
+  "notes": "Run loop: one-number bike damage, write-offs, police fines (D-019, D-020) (#153)"
 }
