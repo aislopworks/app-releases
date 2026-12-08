@@ -1,7 +1,7 @@
 {
-  "versionCode": 107,
-  "versionName": "0.1.107",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.107.apk",
-  "sha256": "19f24210d979d6a954e40d4a86b826015d1f4fe08bd27977d10b83a6717f8691",
-  "notes": "Scanned CC0 rocks: hoodoos, boulders, canyon walls and mesas (A-02) (#159)"
+  "versionCode": 108,
+  "versionName": "0.1.108",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.108.apk",
+  "sha256": "bbbaaae3e1e4d254d54d42c6382cebf5e512a1e394386445e6cdbecc3bdf7805",
+  "notes": "Scanned rocks within the frame budget (A-03) (#160)"
 }
