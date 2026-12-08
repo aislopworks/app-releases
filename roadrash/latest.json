@@ -1,7 +1,7 @@
 {
-  "versionCode": 122,
-  "versionName": "0.1.122",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.122.apk",
-  "sha256": "e56d610ec5a8c9b951aa78260706bc5aad82007f1c0423efcaf435dff68acdb6",
-  "notes": "Big skull-and-crossbones jackets, bandana tails, lower closer camera (R-02) (#178)"
+  "versionCode": 123,
+  "versionName": "0.1.123",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.123.apk",
+  "sha256": "42358a0afc63c6e94cb5ccbd69b4acc674e84a55d2319ffe300beb24a249b95f",
+  "notes": "Modular bikes: chassis plus parts, upgrades visible on the bike (D-026, B-01) (#179)"
 }
