@@ -1,7 +1,7 @@
 {
-  "versionCode": 118,
-  "versionName": "0.1.118",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.118.apk",
-  "sha256": "29cf0c760aa5cf2a6a3d97f5a9c76353d32d5eb37b96aa4bf578d1ae157aa2dc",
-  "notes": "One draw call per rider and per bike: rigidly skinned merge (15-rider grids) (#173)"
+  "versionCode": 119,
+  "versionName": "0.1.119",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.119.apk",
+  "sha256": "ff426283e0bc1acd8f1d0cd9996d9edaa9c6b8234f4a7a8bfbb445a57570a6eb",
+  "notes": "Race entry fees, arch rivals, 200 riders, tier money (D-024) (#174)"
 }
