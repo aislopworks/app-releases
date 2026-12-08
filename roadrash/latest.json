@@ -1,7 +1,7 @@
 {
-  "versionCode": 98,
-  "versionName": "0.1.98",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.98.apk",
-  "sha256": "1a45b77656e3d0a464f91005b141dc28118e2b4f3f5d737c33d9d8b07d0b58cf",
-  "notes": "Blender-modelled desert props: saguaro, hoodoo, sandstone, dead tree (S-08) (#139)"
+  "versionCode": 99,
+  "versionName": "0.1.99",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.99.apk",
+  "sha256": "580fd7105c3a032ec85ba1fbab4c5b5e3318714c8509f66b5d90142b6fcd23cf",
+  "notes": "Step 4a: thin ink lines, detailed models, real sun shadows, glow (#141)"
 }
