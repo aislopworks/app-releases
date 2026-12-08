@@ -1,7 +1,7 @@
 {
-  "versionCode": 92,
-  "versionName": "0.1.92",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.92.apk",
-  "sha256": "ffeff95be05b9e6cc9995e1da65d6f56f795e11fee12e5380f10be456158db8e",
-  "notes": "[H-01] Bends at race speed: higher grip limit, a bend push you can always steer against (D-015) (#132)"
+  "versionCode": 93,
+  "versionName": "0.1.93",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.93.apk",
+  "sha256": "c3ddf9c25abfeed0a02c70349a819f144f48fc928870c165faf38eec3ccb8081",
+  "notes": "Comic ink pass: inner lines and hatching on shaded sides (#134)"
 }
