@@ -1,7 +1,7 @@
 {
-  "versionCode": 126,
-  "versionName": "0.1.126",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.126.apk",
-  "sha256": "1f57e8bd18d27120e0f6d839edfc2725e9006dc58753532e910db6783e820fa8",
-  "notes": "Default bike is Hugo's rusty bobber; his six bobbers are the dealer bikes (D-026, B-02, B-03) (#182)"
+  "versionCode": 127,
+  "versionName": "0.1.127",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.127.apk",
+  "sha256": "de831a5202cb705b12f3dd2f2494d7b6e671f40463ba4442b6c635a97bf5656a",
+  "notes": "Remove constant tyre sparks; fainter asphalt dust (R-03) (#183)"
 }
