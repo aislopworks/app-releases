@@ -1,7 +1,7 @@
 {
-  "versionCode": 128,
-  "versionName": "0.1.128",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.128.apk",
-  "sha256": "7f20b9cb72e5b844f061e9bb8c17ea235fb652765cce2586e352ec96d90c99ec",
-  "notes": "Menus and run screens from Hugo's painted art kit (UX-07, D-027) (#184)"
+  "versionCode": 129,
+  "versionName": "0.1.129",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.129.apk",
+  "sha256": "ccaa5c50a6a04e7d785ba33a7322c6b4aff9d29924dd30cc744ad7823394eca2",
+  "notes": "Riders with real proportions, women riders and body builds (R-03, D-028) (#185)"
 }
