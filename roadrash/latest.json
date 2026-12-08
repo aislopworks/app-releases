@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "0.1.112",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.112.apk",
-  "sha256": "6074663c7d71b953053c6c3f66dd2cc5a0c85640be065bc54235bf58d1583f66",
-  "notes": "Quiet race start, ride on past the finish (D-025) (#164)"
+  "versionCode": 113,
+  "versionName": "0.1.113",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.113.apk",
+  "sha256": "5ba443489da158e13dc821b2088c096ab3019c9ca446cc5c389cf3eb699dbc2e",
+  "notes": "Modern main menu with a live 3D bike showroom; rounded modern panels everywhere (UI-10) (#166)"
 }
