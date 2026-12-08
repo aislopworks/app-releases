@@ -1,7 +1,7 @@
 {
-  "versionCode": 129,
-  "versionName": "0.1.129",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.129.apk",
-  "sha256": "ccaa5c50a6a04e7d785ba33a7322c6b4aff9d29924dd30cc744ad7823394eca2",
-  "notes": "Riders with real proportions, women riders and body builds (R-03, D-028) (#185)"
+  "versionCode": 130,
+  "versionName": "0.1.130",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.130.apk",
+  "sha256": "8958591741210ac45e38a074dab56ccdb41221a718669a0e0c446b467d48381d",
+  "notes": "Events between races and night races with pink slips (Z-09) (#186)"
 }
