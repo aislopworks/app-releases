@@ -1,7 +1,7 @@
 {
-  "versionCode": 115,
-  "versionName": "0.1.115",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.115.apk",
-  "sha256": "abb3b30235f4a51e98992bfd047cf980bcb355201af19e4ac1d9e5f0dcad7f9a",
-  "notes": "Sweep menu leftovers; give e2e tests room for the showroom boot (#169)"
+  "versionCode": 116,
+  "versionName": "0.1.116",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.116.apk",
+  "sha256": "b87bc96e678ae456203c55879c75ddaa8252209f87cf3329c007f723eb427987",
+  "notes": "Perf pass for High: detail levels, shadow-box culling, no shader hitches, faster race start (#171)"
 }
