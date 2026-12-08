@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "0.1.100",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.100.apk",
-  "sha256": "4ebdde9b257f43d0cec1a6240e690285269e3e53d6e395a83431b7a599910c08",
-  "notes": "Step 4b: painted sunset clouds (#143)"
+  "versionCode": 101,
+  "versionName": "0.1.101",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.101.apk",
+  "sha256": "f39b18f23f8cd899e055bbbc6388b62ea3ca6a2f9f736042f1b4fac82ed19c9a",
+  "notes": "Step 4c: canyon walls and mesas (#145)"
 }
