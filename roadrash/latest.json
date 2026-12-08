@@ -1,7 +1,7 @@
 {
-  "versionCode": 102,
-  "versionName": "0.1.102",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.102.apk",
-  "sha256": "8d197253bac6d9dce039d1322b050da2e0f7886e533ba2bd6d38709a6da4e859",
-  "notes": "UI from Hugo's playtest: one HIT button, full-screen garage, crisp UI (UI-09) (#147)"
+  "versionCode": 103,
+  "versionName": "0.1.103",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.103.apk",
+  "sha256": "cfd8927fae2745efda116ed0f6ba382374b344f7c2ec2aba68c1fc64dd87d0e5",
+  "notes": "Step 4d: comic dust trails, glowing sparks, bolder speed lines (#148)"
 }
