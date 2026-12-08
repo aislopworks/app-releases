@@ -1,7 +1,7 @@
 {
-  "versionCode": 86,
-  "versionName": "0.1.86",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.86.apk",
-  "sha256": "e63599bafb85e466c5dadec233131bd921f7724a79c67c427ab19bbf00ae0c69",
-  "notes": "[UI-01..06] Themed main menu, pause menu, pad navigation and instant loading (#126)"
+  "versionCode": 87,
+  "versionName": "0.1.87",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.87.apk",
+  "sha256": "593ad0a00ddc6152d3f7099573e4cdc46326cecbede602dbbbfda48e1aff1c9d",
+  "notes": "[UI-07] App icon in the menu theme (#127)"
 }
