@@ -1,7 +1,7 @@
 {
-  "versionCode": 94,
-  "versionName": "0.1.94",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.94.apk",
-  "sha256": "ef83a2846095bd211f9d06ea67c34fb79779a29c493d62b821e132e3fd1a127b",
-  "notes": "Painted surfaces: cracked, patched asphalt and rippled sand (#135)"
+  "versionCode": 95,
+  "versionName": "0.1.95",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.95.apk",
+  "sha256": "1122a62fe11ccea43d3320190869efec47c2513c2555735de0e351319f86cbf4",
+  "notes": "Blender-modelled naked street bike (S-08) (#136)"
 }
