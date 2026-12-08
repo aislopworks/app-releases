@@ -1,7 +1,7 @@
 {
-  "versionCode": 91,
-  "versionName": "0.1.91",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.91.apk",
-  "sha256": "8dcf2f7014f7e8e14507d967a1460c9ed69aa2735938fc08eb3171b85d509b88",
-  "notes": "[FIX] Survive a graphics crash instead of closing the app; crash log (#130)"
+  "versionCode": 92,
+  "versionName": "0.1.92",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.92.apk",
+  "sha256": "5dfa7034a72ff8a44fbca17959ce1d735ca7915006b61042470b61d0663108d6",
+  "notes": "Land follows the road's hills so dips and crests stop hiding the road (#133)"
 }
