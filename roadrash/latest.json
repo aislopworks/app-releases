@@ -1,7 +1,7 @@
 {
-  "versionCode": 90,
-  "versionName": "0.1.90",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.90.apk",
-  "sha256": "1d6e2031c0657cc66763ca0123dd6c9da3ba27ba6e4c52a7a491c4197f410b63",
-  "notes": "[S-02/S-03] Desert roadside set and leather riders (#131)"
+  "versionCode": 91,
+  "versionName": "0.1.91",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.91.apk",
+  "sha256": "8dcf2f7014f7e8e14507d967a1460c9ed69aa2735938fc08eb3171b85d509b88",
+  "notes": "[FIX] Survive a graphics crash instead of closing the app; crash log (#130)"
 }
