@@ -1,7 +1,7 @@
 {
-  "versionCode": 124,
-  "versionName": "0.1.124",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.124.apk",
-  "sha256": "fb3f47bc7febf2fd32f16293f27284289100ad4a03d7c55dfb570dd397744ee0",
-  "notes": "Camp between races over a live 3D scene, ink-panel run screens, logo (RIG-01, UX-02/05/06, D-027) (#180)"
+  "versionCode": 125,
+  "versionName": "0.1.125",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.125.apk",
+  "sha256": "36da90f8fc90ba5a78cef3f6389ac2bcf0875d5c99823b553a9ef027cea3cccc",
+  "notes": "Riders as portrait cards, portraits in Standings (3D rider portraits, D-027) (#181)"
 }
