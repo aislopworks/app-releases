@@ -1,7 +1,7 @@
 {
-  "versionCode": 117,
-  "versionName": "0.1.117",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.117.apk",
-  "sha256": "31129e2111a84389e55b6600148ea67e1abfb81b1312ee57fe521a85987e3f96",
-  "notes": "Rival traits and mood on the road, zone bonuses, Riders tab and rider news (Z-03, Z-05, Z-06) (#172)"
+  "versionCode": 118,
+  "versionName": "0.1.118",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.118.apk",
+  "sha256": "29cf0c760aa5cf2a6a3d97f5a9c76353d32d5eb37b96aa4bf578d1ae157aa2dc",
+  "notes": "One draw call per rider and per bike: rigidly skinned merge (15-rider grids) (#173)"
 }
