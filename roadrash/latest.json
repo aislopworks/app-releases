@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "0.1.95",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.95.apk",
-  "sha256": "1122a62fe11ccea43d3320190869efec47c2513c2555735de0e351319f86cbf4",
-  "notes": "Blender-modelled naked street bike (S-08) (#136)"
+  "versionCode": 96,
+  "versionName": "0.1.96",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.96.apk",
+  "sha256": "113422a142da94eebb2a9d2293df33331551c204656af663e3d786e6989be109",
+  "notes": "Blender-modelled rider in a leather race jacket (S-08) (#137)"
 }
