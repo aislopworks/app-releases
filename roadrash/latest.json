@@ -1,7 +1,7 @@
 {
-  "versionCode": 137,
-  "versionName": "0.1.137",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.137.apk",
-  "sha256": "9073a1cc859504d25193a59fa6dfd23d0d7cc2b3e2c792165101cb69de242799",
-  "notes": "Riders read from the chase camera: broader builds, jeans, big ponytails (RID-02, D-028) (#194)"
+  "versionCode": 138,
+  "versionName": "0.1.138",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.138.apk",
+  "sha256": "e03fa8987c7c43d4e113cc6dcf2b8b0a8e462d855c12437ae11872042ee80455",
+  "notes": "Rider matches Hugo's turnaround sheet: cropped jacket, lapels, neck bandana, brown boots and gloves (RID-03) (#195)"
 }
