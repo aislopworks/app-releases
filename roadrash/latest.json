@@ -1,7 +1,7 @@
 {
-  "versionCode": 133,
-  "versionName": "0.1.133",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.133.apk",
-  "sha256": "f01550bbdf78cd3cd4f8d699c3d8f0147195f37f0bf40322330a0c9e8955cc4d",
-  "notes": "One UI system: type, flat panels, slanted buttons, one accent (D-027 design pass) (#190)"
+  "versionCode": 134,
+  "versionName": "0.1.134",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.134.apk",
+  "sha256": "1e52b5ce1991b4d77951e5d6b62207618e4e08fc20e6e5bda728dcf7ecf5d58e",
+  "notes": "Showroom-hub layout: slim menu column, one camp card, dock tabs, Gear sheet (UX-07) (#191)"
 }
