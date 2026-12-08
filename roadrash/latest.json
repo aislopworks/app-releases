@@ -1,7 +1,7 @@
 {
-  "versionCode": 135,
-  "versionName": "0.1.135",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.135.apk",
-  "sha256": "cfc3b33341a8854110c77c9d3cf2a65463260b2f5d511b85badbfc1fc59ee18d",
-  "notes": "Headlight beam comes on inside tunnels by day; smashed lamp throws no beam (#192)"
+  "versionCode": 136,
+  "versionName": "0.1.136",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.136.apk",
+  "sha256": "d3d91432cd62a7d427106abbd67a3128f4711a371c8f7a6115dc4cc9018ebbb8",
+  "notes": "Bike upgrades read from the chase camera and the garage shows the bike big (D-026) (#193)"
 }
