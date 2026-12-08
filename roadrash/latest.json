@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "0.1.106",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.106.apk",
-  "sha256": "410dbce850049ec67de112036559fa4d357b427c397dfb492588817d7ac2a132",
-  "notes": "Smooth cloud edges (B-spline + fwidth AA); whole-frame render stats and deliberate tri budgets (#158)"
+  "versionCode": 107,
+  "versionName": "0.1.107",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.107.apk",
+  "sha256": "19f24210d979d6a954e40d4a86b826015d1f4fe08bd27977d10b83a6717f8691",
+  "notes": "Scanned CC0 rocks: hoodoos, boulders, canyon walls and mesas (A-02) (#159)"
 }
