@@ -1,7 +1,7 @@
 {
-  "versionCode": 119,
-  "versionName": "0.1.119",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.119.apk",
-  "sha256": "ff426283e0bc1acd8f1d0cd9996d9edaa9c6b8234f4a7a8bfbb445a57570a6eb",
-  "notes": "Race entry fees, arch rivals, 200 riders, tier money (D-024) (#174)"
+  "versionCode": 120,
+  "versionName": "0.1.120",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.120.apk",
+  "sha256": "020abb19169132af4a6070239436dabc9570c29d2f22f2f833dee347e9b21426",
+  "notes": "Knocked-off riders tumble as a body, not a seated rider on his side (#175)"
 }
