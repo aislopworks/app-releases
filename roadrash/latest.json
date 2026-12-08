@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "0.1.89",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.89.apk",
-  "sha256": "ec2d4f64c110036014cb6e32cb6eef071d9ebbb137919672d25b5295c4168fb9",
-  "notes": "[UI-08] Comic-ink restyle from Hugo's concept art; game renamed Road Bash (#129)"
+  "versionCode": 90,
+  "versionName": "0.1.90",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.90.apk",
+  "sha256": "1d6e2031c0657cc66763ca0123dd6c9da3ba27ba6e4c52a7a491c4197f410b63",
+  "notes": "[S-02/S-03] Desert roadside set and leather riders (#131)"
 }
