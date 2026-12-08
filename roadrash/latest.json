@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
-  "versionName": "0.1.110",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.110.apk",
-  "sha256": "f3db96d490a46b95852ef9c90faecebac3ffdcff329bb2e7f99eef8c581dc358",
-  "notes": "Rewrite the design docs for Road Bash and sweep dead code (#162)"
+  "versionCode": 111,
+  "versionName": "0.1.111",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.111.apk",
+  "sha256": "e9fc4040e6d0f8adf5048cd3f4f81abc4f66d6f559b8bc6a52b6cace4b590d04",
+  "notes": "Spatial audio and an engine voice per bike (D-023) (#163)"
 }
