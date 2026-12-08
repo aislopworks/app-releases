@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "0.1.85",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.85.apk",
-  "sha256": "c8e889d2193404b1e09d28dfcaacc2492fe1177a544182f89b33b0b53e715b0a",
-  "notes": "[R-05/R-06] Art pass: rounded cars, vans, trucks, bikes and riders; gable-roof farmhouses (#125)"
+  "versionCode": 86,
+  "versionName": "0.1.86",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.86.apk",
+  "sha256": "e63599bafb85e466c5dadec233131bd921f7724a79c67c427ab19bbf00ae0c69",
+  "notes": "[UI-01..06] Themed main menu, pause menu, pad navigation and instant loading (#126)"
 }
