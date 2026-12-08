@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "0.1.97",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.97.apk",
-  "sha256": "9cc94c69fc831e174f52d2c31b9e69b9784e08d21968bd73595265df215a1471",
-  "notes": "Blender-modelled traffic: muscle car, panel van, long-nose semi (S-08) (#138)"
+  "versionCode": 98,
+  "versionName": "0.1.98",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.98.apk",
+  "sha256": "1a45b77656e3d0a464f91005b141dc28118e2b4f3f5d737c33d9d8b07d0b58cf",
+  "notes": "Blender-modelled desert props: saguaro, hoodoo, sandstone, dead tree (S-08) (#139)"
 }
