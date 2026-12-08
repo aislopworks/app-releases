@@ -1,7 +1,7 @@
 {
-  "versionCode": 93,
-  "versionName": "0.1.93",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.93.apk",
-  "sha256": "c3ddf9c25abfeed0a02c70349a819f144f48fc928870c165faf38eec3ccb8081",
-  "notes": "Comic ink pass: inner lines and hatching on shaded sides (#134)"
+  "versionCode": 94,
+  "versionName": "0.1.94",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.94.apk",
+  "sha256": "ef83a2846095bd211f9d06ea67c34fb79779a29c493d62b821e132e3fd1a127b",
+  "notes": "Painted surfaces: cracked, patched asphalt and rippled sand (#135)"
 }
