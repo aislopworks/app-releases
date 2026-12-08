@@ -1,7 +1,7 @@
 {
-  "versionCode": 127,
-  "versionName": "0.1.127",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.127.apk",
-  "sha256": "de831a5202cb705b12f3dd2f2494d7b6e671f40463ba4442b6c635a97bf5656a",
-  "notes": "Remove constant tyre sparks; fainter asphalt dust (R-03) (#183)"
+  "versionCode": 128,
+  "versionName": "0.1.128",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.128.apk",
+  "sha256": "7f20b9cb72e5b844f061e9bb8c17ea235fb652765cce2586e352ec96d90c99ec",
+  "notes": "Menus and run screens from Hugo's painted art kit (UX-07, D-027) (#184)"
 }
