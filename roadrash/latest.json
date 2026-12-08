@@ -2,6 +2,6 @@
   "versionCode": 104,
   "versionName": "0.1.104",
   "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.104.apk",
-  "sha256": "b3a761e5e618420eb729347555c06fc1d8d48382ee0984a0314c2ac56a5df31d",
-  "notes": "Run loop: one-number bike damage, write-offs, police fines (D-019, D-020) (#153)"
+  "sha256": "0ffd6bef05d89ae23098c4c8e56f81cdab812dd45362290883175918efdc5772",
+  "notes": "Tunnel and bridge set pieces on route splits (G-04) (#154)"
 }
