@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "0.1.108",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.108.apk",
-  "sha256": "bbbaaae3e1e4d254d54d42c6382cebf5e512a1e394386445e6cdbecc3bdf7805",
-  "notes": "Scanned rocks within the frame budget (A-03) (#160)"
+  "versionCode": 109,
+  "versionName": "0.1.109",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.109.apk",
+  "sha256": "252f8956187ec1926fe3b5cbe7b9e23d7df7bbbdce5080c6acc16c563a7c30e5",
+  "notes": "Police round 2: cops chase the nearest rider, baton hits, busted = stopped beside a cop, much rarer (P-08) (#161)"
 }
