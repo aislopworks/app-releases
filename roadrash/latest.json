@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "0.1.116",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.116.apk",
-  "sha256": "b87bc96e678ae456203c55879c75ddaa8252209f87cf3329c007f723eb427987",
-  "notes": "Perf pass for High: detail levels, shadow-box culling, no shader hitches, faster race start (#171)"
+  "versionCode": 117,
+  "versionName": "0.1.117",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.117.apk",
+  "sha256": "31129e2111a84389e55b6600148ea67e1abfb81b1312ee57fe521a85987e3f96",
+  "notes": "Rival traits and mood on the road, zone bonuses, Riders tab and rider news (Z-03, Z-05, Z-06) (#172)"
 }
