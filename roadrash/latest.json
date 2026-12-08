@@ -1,7 +1,7 @@
 {
-  "versionCode": 134,
-  "versionName": "0.1.134",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.134.apk",
-  "sha256": "1e52b5ce1991b4d77951e5d6b62207618e4e08fc20e6e5bda728dcf7ecf5d58e",
-  "notes": "Showroom-hub layout: slim menu column, one camp card, dock tabs, Gear sheet (UX-07) (#191)"
+  "versionCode": 135,
+  "versionName": "0.1.135",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.135.apk",
+  "sha256": "cfc3b33341a8854110c77c9d3cf2a65463260b2f5d511b85badbfc1fc59ee18d",
+  "notes": "Headlight beam comes on inside tunnels by day; smashed lamp throws no beam (#192)"
 }
