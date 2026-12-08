@@ -1,7 +1,7 @@
 {
-  "versionCode": 105,
-  "versionName": "0.1.105",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.105.apk",
-  "sha256": "92625be5e67071d4c40754f4b7bcdb68b9d482c410627ea0ab18ad33d295e0c6",
-  "notes": "Ramp jumps on route splits (G-05) (#156)"
+  "versionCode": 106,
+  "versionName": "0.1.106",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.106.apk",
+  "sha256": "410dbce850049ec67de112036559fa4d357b427c397dfb492588817d7ac2a132",
+  "notes": "Smooth cloud edges (B-spline + fwidth AA); whole-frame render stats and deliberate tri budgets (#158)"
 }
