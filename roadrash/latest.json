@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "0.1.113",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.113.apk",
-  "sha256": "5ba443489da158e13dc821b2088c096ab3019c9ca446cc5c389cf3eb699dbc2e",
-  "notes": "Modern main menu with a live 3D bike showroom; rounded modern panels everywhere (UI-10) (#166)"
+  "versionCode": 114,
+  "versionName": "0.1.114",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.114.apk",
+  "sha256": "89bcea06f42fdd5d0ecb71c6e0d15eaee4d63549c42764bf0823cd485c58d03c",
+  "notes": "Set-piece variety: tunnels, bridges and ramps in every run, with variants (G-07) (#168)"
 }
