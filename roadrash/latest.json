@@ -1,7 +1,7 @@
 {
-  "versionCode": 84,
-  "versionName": "0.1.84",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.84.apk",
-  "sha256": "f585bf5b01b6ddc283804f6a79476060858e7bf82a0aba5a2714b23ae5209857",
-  "notes": "[R-01..R-04] Long view on every quality level, View distance slider, 18 m roads, half the traffic (#124)"
+  "versionCode": 85,
+  "versionName": "0.1.85",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.85.apk",
+  "sha256": "c8e889d2193404b1e09d28dfcaacc2492fe1177a544182f89b33b0b53e715b0a",
+  "notes": "[R-05/R-06] Art pass: rounded cars, vans, trucks, bikes and riders; gable-roof farmhouses (#125)"
 }
