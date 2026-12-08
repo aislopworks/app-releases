@@ -1,7 +1,7 @@
 {
-  "versionCode": 121,
-  "versionName": "0.1.121",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.121.apk",
-  "sha256": "c926bd6ede7314971770b5551433b3f9f7b090cba85f6defe568be07b9c3427b",
-  "notes": "Weekends: injury layoffs, off-screen races, a weekend for a new bike (Z-08) (#176)"
+  "versionCode": 122,
+  "versionName": "0.1.122",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.122.apk",
+  "sha256": "e56d610ec5a8c9b951aa78260706bc5aad82007f1c0423efcaf435dff68acdb6",
+  "notes": "Big skull-and-crossbones jackets, bandana tails, lower closer camera (R-02) (#178)"
 }
