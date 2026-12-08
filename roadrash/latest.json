@@ -1,7 +1,7 @@
 {
-  "versionCode": 131,
-  "versionName": "0.1.131",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.131.apk",
-  "sha256": "815ba0f4182cd54857fc8598dd1cb6bf412eb27da419dd88408b59c6e03d8d6f",
-  "notes": "Night look for night races; sun and moon disc visible again (R-04) (#188)"
+  "versionCode": 132,
+  "versionName": "0.1.132",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.132.apk",
+  "sha256": "d9ab387151d36426997a0178bdb48b2bbae9ec5bf7798fd43d7171e5238b91b1",
+  "notes": "Fields of 10 from zone 3, per-run last names, two bikes per rider, four road offers (Z-10) (#189)"
 }
