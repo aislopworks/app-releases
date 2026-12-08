@@ -1,7 +1,7 @@
 {
-  "versionCode": 114,
-  "versionName": "0.1.114",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.114.apk",
-  "sha256": "89bcea06f42fdd5d0ecb71c6e0d15eaee4d63549c42764bf0823cd485c58d03c",
-  "notes": "Set-piece variety: tunnels, bridges and ramps in every run, with variants (G-07) (#168)"
+  "versionCode": 115,
+  "versionName": "0.1.115",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.115.apk",
+  "sha256": "abb3b30235f4a51e98992bfd047cf980bcb355201af19e4ac1d9e5f0dcad7f9a",
+  "notes": "Sweep menu leftovers; give e2e tests room for the showroom boot (#169)"
 }
