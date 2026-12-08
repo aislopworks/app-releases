@@ -1,7 +1,7 @@
 {
-  "versionCode": 125,
-  "versionName": "0.1.125",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.125.apk",
-  "sha256": "36da90f8fc90ba5a78cef3f6389ac2bcf0875d5c99823b553a9ef027cea3cccc",
-  "notes": "Riders as portrait cards, portraits in Standings (3D rider portraits, D-027) (#181)"
+  "versionCode": 126,
+  "versionName": "0.1.126",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.126.apk",
+  "sha256": "1f57e8bd18d27120e0f6d839edfc2725e9006dc58753532e910db6783e820fa8",
+  "notes": "Default bike is Hugo's rusty bobber; his six bobbers are the dealer bikes (D-026, B-02, B-03) (#182)"
 }
