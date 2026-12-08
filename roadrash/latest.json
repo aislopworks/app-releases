@@ -1,7 +1,7 @@
 {
-  "versionCode": 111,
-  "versionName": "0.1.111",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.111.apk",
-  "sha256": "e9fc4040e6d0f8adf5048cd3f4f81abc4f66d6f559b8bc6a52b6cace4b590d04",
-  "notes": "Spatial audio and an engine voice per bike (D-023) (#163)"
+  "versionCode": 112,
+  "versionName": "0.1.112",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.112.apk",
+  "sha256": "6074663c7d71b953053c6c3f66dd2cc5a0c85640be065bc54235bf58d1583f66",
+  "notes": "Quiet race start, ride on past the finish (D-025) (#164)"
 }
