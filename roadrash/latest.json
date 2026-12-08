@@ -1,7 +1,7 @@
 {
-  "versionCode": 130,
-  "versionName": "0.1.130",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.130.apk",
-  "sha256": "8958591741210ac45e38a074dab56ccdb41221a718669a0e0c446b467d48381d",
-  "notes": "Events between races and night races with pink slips (Z-09) (#186)"
+  "versionCode": 131,
+  "versionName": "0.1.131",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.131.apk",
+  "sha256": "815ba0f4182cd54857fc8598dd1cb6bf412eb27da419dd88408b59c6e03d8d6f",
+  "notes": "Night look for night races; sun and moon disc visible again (R-04) (#188)"
 }
