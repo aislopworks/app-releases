@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "0.1.83",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.83.apk",
-  "sha256": "439a4fb41c017d6f58df7a16cb4b6b3e53932ddc628d132275da157ee4777faf",
-  "notes": "[M5-07] Career calendar: growing purse, rival pace that levels off, races ahead (#123)"
+  "versionCode": 84,
+  "versionName": "0.1.84",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.84.apk",
+  "sha256": "f585bf5b01b6ddc283804f6a79476060858e7bf82a0aba5a2714b23ae5209857",
+  "notes": "[R-01..R-04] Long view on every quality level, View distance slider, 18 m roads, half the traffic (#124)"
 }
