@@ -1,7 +1,7 @@
 {
-  "versionCode": 101,
-  "versionName": "0.1.101",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.101.apk",
-  "sha256": "f39b18f23f8cd899e055bbbc6388b62ea3ca6a2f9f736042f1b4fac82ed19c9a",
-  "notes": "Step 4c: canyon walls and mesas (#145)"
+  "versionCode": 102,
+  "versionName": "0.1.102",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.102.apk",
+  "sha256": "8d197253bac6d9dce039d1322b050da2e0f7886e533ba2bd6d38709a6da4e859",
+  "notes": "UI from Hugo's playtest: one HIT button, full-screen garage, crisp UI (UI-09) (#147)"
 }
