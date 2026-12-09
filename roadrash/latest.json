@@ -1,7 +1,7 @@
 {
-  "versionCode": 173,
-  "versionName": "0.2.33-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.33-beta.apk",
-  "sha256": "994813b5af3a24aeaef8a2f0d5e3aa9efb26800efff9fea07bc255c20ae109c0",
-  "notes": "Merge pull request #326 from aislopworks/claude/project-thread-7ajgyo"
+  "versionCode": 174,
+  "versionName": "0.2.34-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.34-beta.apk",
+  "sha256": "2760ae18ef0bff7b0e1ee9c991c7d040ebc62058c5db7f4ee71abcdb07ca07b4",
+  "notes": "World map per Hugo: whole island first, tap a zone to zoom in, no panning, no locked-zone shading (#328)"
 }
