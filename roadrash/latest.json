@@ -1,7 +1,7 @@
 {
-  "versionCode": 140,
-  "versionName": "0.2.0-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.0-beta.apk",
-  "sha256": "62b1c6675c4f44d07f3cbe68e1e62b8f1fd72e7cb17da2f85f748b8d38958913",
-  "notes": "Adaptive music with placeholder songs; builds named 0.2.x beta (D-029) (#199)"
+  "versionCode": 141,
+  "versionName": "0.2.1-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.1-beta.apk",
+  "sha256": "3712451b3939e3fb6e55cec53228a740e21663373404567bf1db870eee608fa4",
+  "notes": "Meshy bobber and rider from Hugo's art (D-030) (#201)"
 }
