@@ -1,7 +1,7 @@
 {
-  "versionCode": 143,
-  "versionName": "0.2.3-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.3-beta.apk",
-  "sha256": "d44ce8f8b73f0fbda0e03b23b40b167f6bee6801967946f6f24a4442964ace69",
-  "notes": "Camp page: rider and bike are the picture; bike plate top left, small race card above RIDE (UX-07) (#211)"
+  "versionCode": 144,
+  "versionName": "0.2.4-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.4-beta.apk",
+  "sha256": "56800f1975b8e217c65d2e418a8d76b5f9b18e5107ef0972b27941f500ba9499",
+  "notes": "Sound effects rework: designed menu sounds and countdown, loudness mastering, better takes (D-029) (#213)"
 }
