@@ -1,7 +1,7 @@
 {
-  "versionCode": 149,
-  "versionName": "0.2.9-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.9-beta.apk",
-  "sha256": "47da669edce994eed2f71866b9e59190af49e1268af0b213745de6b497d1ae7a",
-  "notes": "Smooth jumps, wheels on the road, sand drifts with dust and grip, frame pacing (D-035) (#240)"
+  "versionCode": 150,
+  "versionName": "0.2.10-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.10-beta.apk",
+  "sha256": "d4f0c7b72ba87eaaadd638502687168c832ae504dd9efebb1ffb6ea9ea451346",
+  "notes": "Merge pull request #247 from aislopworks/claude/helper-round5-1796808698"
 }
