@@ -1,7 +1,7 @@
 {
-  "versionCode": 141,
-  "versionName": "0.2.1-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.1-beta.apk",
-  "sha256": "3712451b3939e3fb6e55cec53228a740e21663373404567bf1db870eee608fa4",
-  "notes": "Meshy bobber and rider from Hugo's art (D-030) (#201)"
+  "versionCode": 142,
+  "versionName": "0.2.2-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.2-beta.apk",
+  "sha256": "59f03e8fe768a9ad04c0ce91f3b1bce0d9be81fa72ea1f2b0ae41d751a5d5851",
+  "notes": "Camp camera: camp sits left of the race card so the bike is visible (UX-07) (#210)"
 }
