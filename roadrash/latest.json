@@ -1,7 +1,7 @@
 {
-  "versionCode": 166,
-  "versionName": "0.2.26-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.26-beta.apk",
-  "sha256": "8651c83943545c00be20281bc1c8bb6d6bbb661e03f144b28cba7a2005c778ac",
-  "notes": "Merge pull request #310 from aislopworks/claude/project-thread-7ajgyo"
+  "versionCode": 167,
+  "versionName": "0.2.27-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.27-beta.apk",
+  "sha256": "058c4771c47bded8bf64f8adcb32d4da985564152d0460544058b72162731d1a",
+  "notes": "Settings: player page plus Advanced (name tags off by default, Feel sliders, debug tools); km/h or mph; View distance removed, always max with a softer haze (#313)"
 }
