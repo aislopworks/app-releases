@@ -1,7 +1,7 @@
 {
-  "versionCode": 161,
-  "versionName": "0.2.21-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.21-beta.apk",
-  "sha256": "606ddfa65f2c49ec4f000cee55ace805ef1ffd94d982cbf93c2bfd74681ac6fc",
-  "notes": "Brake turns, highside and picking a split branch by steering (D-037) (#292)"
+  "versionCode": 162,
+  "versionName": "0.2.22-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.22-beta.apk",
+  "sha256": "1be1f0c4b7684c7e718e6d8f26e85f0fd79da2e620c06307aca0ef72999fca94",
+  "notes": "Merge pull request #293 from aislopworks/claude/project-thread-fmpcod"
 }
