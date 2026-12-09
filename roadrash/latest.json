@@ -1,7 +1,7 @@
 {
-  "versionCode": 158,
-  "versionName": "0.2.18-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.18-beta.apk",
-  "sha256": "b93e221d77b639026f293b08032bb0a7a45ea922fc0a4f94eb6b8975b644cafa",
-  "notes": "Smooth menus: freeze the camp under sheets, build it behind results, prewarm portraits, tab slide-in, tidy scroll edges (#282)"
+  "versionCode": 159,
+  "versionName": "0.2.19-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.19-beta.apk",
+  "sha256": "b9007c9cbf6f5d51a32c5a20f47f2265bb079421119cc210bdbde9e9af258d03",
+  "notes": "Merge pull request #285 from aislopworks/claude/project-thread-7ajgyo"
 }
