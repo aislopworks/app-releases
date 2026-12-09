@@ -1,7 +1,7 @@
 {
-  "versionCode": 147,
-  "versionName": "0.2.7-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.7-beta.apk",
-  "sha256": "da615578efaf2fcd1e4580cc4f4c341a01a905920ef395215a4a3280ad3bf53c",
-  "notes": "The rider picked at New Run rides the race, camp and portraits (#227)"
+  "versionCode": 148,
+  "versionName": "0.2.8-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.8-beta.apk",
+  "sha256": "412157fecdc9d468dceeaf65483c0aa2166029970ab5035c27fcfb8798775445",
+  "notes": "feat(race): name tags over nearby rivals (Z-06); zone bonus cap applied to Bounty (#234)"
 }
