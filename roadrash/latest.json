@@ -1,7 +1,7 @@
 {
-  "versionCode": 177,
-  "versionName": "0.2.37-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.37-beta.apk",
-  "sha256": "9024c83a3a31a37c0114ddb100bf1e5fe88f0033f8893d479fc2ee9ea4c96d77",
-  "notes": "Merge pull request #334 from aislopworks/claude/project-thread-7ajgyo"
+  "versionCode": 178,
+  "versionName": "0.2.38-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.38-beta.apk",
+  "sha256": "d49c18c4ad280928e43887af7a4d1d01bc2e691ef8b698e384165559a1c64b46",
+  "notes": "Merge pull request #336 from aislopworks/claude/project-thread-nb0vwd"
 }
