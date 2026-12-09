@@ -1,7 +1,7 @@
 {
-  "versionCode": 160,
-  "versionName": "0.2.20-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.20-beta.apk",
-  "sha256": "5a7ebe4c2051bf40bf0f4abe6869cf036dc3a958bc0c0921987aa0d66da649d1",
-  "notes": "Camp home like the mock-up: bike left, rider centre, tent and fire right, open desert; one-strip top bar, RIDE with flag and fee (#288)"
+  "versionCode": 161,
+  "versionName": "0.2.21-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.21-beta.apk",
+  "sha256": "606ddfa65f2c49ec4f000cee55ace805ef1ffd94d982cbf93c2bfd74681ac6fc",
+  "notes": "Brake turns, highside and picking a split branch by steering (D-037) (#292)"
 }
