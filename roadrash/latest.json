@@ -1,7 +1,7 @@
 {
-  "versionCode": 154,
-  "versionName": "0.2.14-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.14-beta.apk",
-  "sha256": "a3b360d00687f9047285db571e1c562090cb00cef5ea1a3f08aeba44bcbdb7c7",
-  "notes": "Merge pull request #272 from aislopworks/claude/pad-test-polls"
+  "versionCode": 155,
+  "versionName": "0.2.15-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.15-beta.apk",
+  "sha256": "b9f9923ff44e5b4e042f4ae5f42ab386d45843f700b7f7b9893599f9b22f18ad",
+  "notes": "Menu redesign R3: one red primary fill on every screen, docs updated (#273)"
 }
