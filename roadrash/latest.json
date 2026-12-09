@@ -1,7 +1,7 @@
 {
-  "versionCode": 145,
-  "versionName": "0.2.5-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.5-beta.apk",
-  "sha256": "a1a799787389f0124c317c098b0d087fad0c12dfea9beec7e9b0ce33263c4830",
-  "notes": "Meshy dealer bikes, women and heavy riders, standing pose, roadside props (D-030) (#215)"
+  "versionCode": 146,
+  "versionName": "0.2.6-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.6-beta.apk",
+  "sha256": "9c3f425fbc02edeb28f24b4ad4529645f12cfd4af0c3dda6bc902c4090df3e64",
+  "notes": "Six rider bodies and modular outfits from Meshy retextures (D-032) (#222)"
 }
