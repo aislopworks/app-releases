@@ -1,7 +1,7 @@
 {
-  "versionCode": 155,
-  "versionName": "0.2.15-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.15-beta.apk",
-  "sha256": "b9f9923ff44e5b4e042f4ae5f42ab386d45843f700b7f7b9893599f9b22f18ad",
-  "notes": "Menu redesign R3: one red primary fill on every screen, docs updated (#273)"
+  "versionCode": 156,
+  "versionName": "0.2.16-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.16-beta.apk",
+  "sha256": "db32502b7986987638f1d27627253c6ce8d522d7b19875af92b05bc75f0e21e7",
+  "notes": "Merge pull request #278 from aislopworks/claude/project-thread-q89vej"
 }
