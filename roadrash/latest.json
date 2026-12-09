@@ -1,7 +1,7 @@
 {
-  "versionCode": 148,
-  "versionName": "0.2.8-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.8-beta.apk",
-  "sha256": "412157fecdc9d468dceeaf65483c0aa2166029970ab5035c27fcfb8798775445",
-  "notes": "feat(race): name tags over nearby rivals (Z-06); zone bonus cap applied to Bounty (#234)"
+  "versionCode": 149,
+  "versionName": "0.2.9-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.9-beta.apk",
+  "sha256": "47da669edce994eed2f71866b9e59190af49e1268af0b213745de6b497d1ae7a",
+  "notes": "Smooth jumps, wheels on the road, sand drifts with dust and grip, frame pacing (D-035) (#240)"
 }
