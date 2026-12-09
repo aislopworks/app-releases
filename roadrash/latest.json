@@ -1,7 +1,7 @@
 {
-  "versionCode": 162,
-  "versionName": "0.2.22-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.22-beta.apk",
-  "sha256": "1be1f0c4b7684c7e718e6d8f26e85f0fd79da2e620c06307aca0ef72999fca94",
-  "notes": "Merge pull request #293 from aislopworks/claude/project-thread-fmpcod"
+  "versionCode": 163,
+  "versionName": "0.2.23-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.23-beta.apk",
+  "sha256": "8f53980d7b06fa7c144ff36d74fb01c1df0f952153d5d942ebdada97685b9748",
+  "notes": "World map from Hugo's map art: Map tab in the camp, 4 track spots per zone (a run rides 3), locked zones, drag to pan; 44 px tap targets (layout audit cases now plain tests) (#298)"
 }
