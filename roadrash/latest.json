@@ -1,7 +1,7 @@
 {
-  "versionCode": 146,
-  "versionName": "0.2.6-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.6-beta.apk",
-  "sha256": "9c3f425fbc02edeb28f24b4ad4529645f12cfd4af0c3dda6bc902c4090df3e64",
-  "notes": "Six rider bodies and modular outfits from Meshy retextures (D-032) (#222)"
+  "versionCode": 147,
+  "versionName": "0.2.7-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.7-beta.apk",
+  "sha256": "da615578efaf2fcd1e4580cc4f4c341a01a905920ef395215a4a3280ad3bf53c",
+  "notes": "The rider picked at New Run rides the race, camp and portraits (#227)"
 }
