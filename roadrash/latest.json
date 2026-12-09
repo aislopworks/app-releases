@@ -1,7 +1,7 @@
 {
-  "versionCode": 152,
-  "versionName": "0.2.12-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.12-beta.apk",
-  "sha256": "9a3a0755c5dc55b84dc6c8e16a348ece739fcbea3fe5004cdb62af8d102115ff",
-  "notes": "Menu redesign R2: results with finishing order, perk and road-stop screens, run over (#253)"
+  "versionCode": 153,
+  "versionName": "0.2.13-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.13-beta.apk",
+  "sha256": "f447d809e15d16bd095e152007e486a3b4c7825fdc6c278406a327c06326975d",
+  "notes": "Merge pull request #263 from aislopworks/claude/helper-round6-1796818054"
 }
