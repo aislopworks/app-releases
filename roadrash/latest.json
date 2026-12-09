@@ -1,7 +1,7 @@
 {
-  "versionCode": 159,
-  "versionName": "0.2.19-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.19-beta.apk",
-  "sha256": "b9007c9cbf6f5d51a32c5a20f47f2265bb079421119cc210bdbde9e9af258d03",
-  "notes": "Merge pull request #285 from aislopworks/claude/project-thread-7ajgyo"
+  "versionCode": 160,
+  "versionName": "0.2.20-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.20-beta.apk",
+  "sha256": "5a7ebe4c2051bf40bf0f4abe6869cf036dc3a958bc0c0921987aa0d66da649d1",
+  "notes": "Camp home like the mock-up: bike left, rider centre, tent and fire right, open desert; one-strip top bar, RIDE with flag and fee (#288)"
 }
