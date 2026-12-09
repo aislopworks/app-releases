@@ -1,7 +1,7 @@
 {
-  "versionCode": 187,
-  "versionName": "0.2.47-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.47-beta.apk",
-  "sha256": "ce3542b6f8fa4bddb7cb7b978c7ba5b261c950fac904d5afe22901bcf91191db",
-  "notes": "Merge pull request #351 from aislopworks/claude/project-thread-q89vej"
+  "versionCode": 188,
+  "versionName": "0.2.48-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.48-beta.apk",
+  "sha256": "6946b0c85ce27355ad2bde7f0418f5bb052017fae235ed7431e1b8ce94118bb3",
+  "notes": "Traffic: Meshy car, van, semi and civilian motorcyclist (D-030) (#352)"
 }
