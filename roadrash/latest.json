@@ -1,7 +1,7 @@
 {
-  "versionCode": 151,
-  "versionName": "0.2.11-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.11-beta.apk",
-  "sha256": "996d029b81d08d013dab1200562087357762868b348d1f48efe3378d62c259d6",
-  "notes": "Menu redesign R1: camp hub, sheets, garage and dealer in Look v2; startup intro plays fully (#251)"
+  "versionCode": 152,
+  "versionName": "0.2.12-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.12-beta.apk",
+  "sha256": "9a3a0755c5dc55b84dc6c8e16a348ece739fcbea3fe5004cdb62af8d102115ff",
+  "notes": "Menu redesign R2: results with finishing order, perk and road-stop screens, run over (#253)"
 }
