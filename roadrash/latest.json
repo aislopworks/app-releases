@@ -1,7 +1,7 @@
 {
-  "versionCode": 176,
-  "versionName": "0.2.36-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.36-beta.apk",
-  "sha256": "e20d8be8471eeb57f1f520e87a01361fa1e6de26facd745dd87656858a0d2284",
-  "notes": "Rider outfits from Hugo's equipment pack: 10 sets on every body (D-032) (#332)"
+  "versionCode": 177,
+  "versionName": "0.2.37-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.37-beta.apk",
+  "sha256": "9024c83a3a31a37c0114ddb100bf1e5fe88f0033f8893d479fc2ee9ea4c96d77",
+  "notes": "Merge pull request #334 from aislopworks/claude/project-thread-7ajgyo"
 }
