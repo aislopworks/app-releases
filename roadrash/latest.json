@@ -1,7 +1,7 @@
 {
-  "versionCode": 139,
-  "versionName": "0.1.139",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.1.139.apk",
-  "sha256": "e1387774d4ec142aff557088c1230b72644210b83dcfc6d1a4951a610a201346",
-  "notes": "Recorded sound effects (ElevenLabs) and menu sound (D-029) (#196)"
+  "versionCode": 140,
+  "versionName": "0.2.0-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.0-beta.apk",
+  "sha256": "62b1c6675c4f44d07f3cbe68e1e62b8f1fd72e7cb17da2f85f748b8d38958913",
+  "notes": "Adaptive music with placeholder songs; builds named 0.2.x beta (D-029) (#199)"
 }
