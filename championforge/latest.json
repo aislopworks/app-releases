@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.4",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-1.4.apk",
-  "sha256": "c178628c6d4810cff7eda65e0cd1f0b317c280a36ad87537d89688801828daa9",
-  "notes": "One Create button builds abilities, concept art and icons together on a live page. Works in the background. GPT and Gemini both paint the concept. Clear messages when a picture fails."
+  "versionCode": 10,
+  "versionName": "1.5",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-1.5.apk",
+  "sha256": "baa902455b6c646b3a696c784036e707e2a997257620f1bff63fffdaddcd092c",
+  "notes": "New roster and champion page that writes itself in while Claude builds. Pictures: waits out the per-minute limit, shows each service's exact answer, and Settings can test with a real picture."
 }
