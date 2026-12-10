@@ -1,7 +1,7 @@
 {
-  "versionCode": 215,
-  "versionName": "0.3.4-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.3.4-beta.apk",
-  "sha256": "503c4d60427ae8eef5c6ae0564bafeafb57b59207f16e2e1473b65b4b2c043b5",
-  "notes": "Merge pull request #398 from aislopworks/claude/project-thread-1gm28s"
+  "versionCode": 216,
+  "versionName": "0.3.5-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.3.5-beta.apk",
+  "sha256": "9e1d63cbf33d1f5f3f34697722654cc5bb3c5f765f57941a08ec289baf9f080b",
+  "notes": "[chatgpt] Illustrate the post-race story cards (#396)"
 }
