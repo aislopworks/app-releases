@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.3.3",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-1.3.3.apk",
-  "sha256": "14b2b9285b194fc2f9e581c6c053243062c08f5457262e4fdcefc6bbcde265ad",
-  "notes": "Shows the app version on the roster screen"
+  "versionCode": 9,
+  "versionName": "1.4",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-1.4.apk",
+  "sha256": "c178628c6d4810cff7eda65e0cd1f0b317c280a36ad87537d89688801828daa9",
+  "notes": "One Create button builds abilities, concept art and icons together on a live page. Works in the background. GPT and Gemini both paint the concept. Clear messages when a picture fails."
 }
