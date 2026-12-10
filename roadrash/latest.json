@@ -1,7 +1,7 @@
 {
-  "versionCode": 194,
-  "versionName": "0.2.54-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.54-beta.apk",
-  "sha256": "38f85f493def082ee7b17b00ad02ec2b471cae97119add17e545294cfcb91b93",
-  "notes": "Traffic: civilian motorcyclists on the road (weight 2) (#360)"
+  "versionCode": 195,
+  "versionName": "0.2.55-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.2.55-beta.apk",
+  "sha256": "973e88bee519404fc74a82bc8af05e5e324b27dc776a99273f783078127e802a",
+  "notes": "Merge pull request #361 from aislopworks/claude/sides-backdrop-1796861039"
 }
