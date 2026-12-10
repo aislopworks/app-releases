@@ -1,7 +1,7 @@
 {
-  "versionCode": 219,
-  "versionName": "0.3.8-beta",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.3.8-beta.apk",
-  "sha256": "3b552631c4ed21f6913cc69a9f1d5e53f90dad6b55e872fe439ed3afc8f6b33e",
-  "notes": "Merge pull request #410 from aislopworks/claude/helper-r15-1796918979"
+  "versionCode": 220,
+  "versionName": "0.3.9-beta",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/roadrash/apk/road-rash-0.3.9-beta.apk",
+  "sha256": "86ab90562fc271c364fd09c444e056c66db3c564a9c4e8ff124a2831c4cd4e0a",
+  "notes": "Helper round 16: road event and story card fixes, pad audit, lifecycle tests, reports (#423)"
 }
