@@ -1,7 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "2.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-2.0.3.apk",
-  "sha256": "6446ee73d6972144ad2886125be432cd453aca7afd3b2cb45fd3bdc5bc6ed973",
-  "notes": "Tap an ability to see what it does and its numbers. Pictures are made in ChatGPT by hand with the ChatGPT pack. New versions now show up right away."
+  "versionCode": 15,
+  "versionName": "2.1",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-2.1.apk",
+  "htmlUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/Champion_Forge.html",
+  "sha256": "b98ee234e6de5cf5beeeeb590ad67c1930d46bdf6299dc126a1062089801bb47",
+  "notes": "Same app now also runs on PC (Champion_Forge.html). Knows the newest game abilities."
 }
