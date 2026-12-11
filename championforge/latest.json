@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.5",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-1.5.apk",
-  "sha256": "baa902455b6c646b3a696c784036e707e2a997257620f1bff63fffdaddcd092c",
-  "notes": "New roster and champion page that writes itself in while Claude builds. Pictures: waits out the per-minute limit, shows each service's exact answer, and Settings can test with a real picture."
+  "versionCode": 11,
+  "versionName": "2.0",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-2.0.apk",
+  "sha256": "381a9ecad7783a2740b2cf6ce4c5eac1d2181404e2090c1329b7ba65a82acc89",
+  "notes": "Pictures are now made in ChatGPT by hand: the app gives one zip with your drawing and all requests, and you add the character picture and the icon sheet back. The GPT and Gemini keys are gone from the app."
 }
