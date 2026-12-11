@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.0.1",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-2.0.1.apk",
-  "sha256": "636c7fdee8cfad70f32858e2e3b297b7b63965c738c69ba0a774786962d0ba80",
-  "notes": "Pictures are made in ChatGPT by hand: one zip with your drawing and all requests, then add the character picture and icon sheet back. Picture frame no longer crops."
+  "versionCode": 13,
+  "versionName": "2.0.2",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-2.0.2.apk",
+  "sha256": "56b8aed51e8b33655cd19fc4af51c4a53834e4700b1aeb75022f59f97bf31529",
+  "notes": "Tap an ability on the champion page to see what it does and its numbers. Pictures are made in ChatGPT by hand with the ChatGPT pack."
 }
