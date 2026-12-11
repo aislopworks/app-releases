@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-2.0.apk",
-  "sha256": "381a9ecad7783a2740b2cf6ce4c5eac1d2181404e2090c1329b7ba65a82acc89",
-  "notes": "Pictures are now made in ChatGPT by hand: the app gives one zip with your drawing and all requests, and you add the character picture and the icon sheet back. The GPT and Gemini keys are gone from the app."
+  "versionCode": 12,
+  "versionName": "2.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-2.0.1.apk",
+  "sha256": "636c7fdee8cfad70f32858e2e3b297b7b63965c738c69ba0a774786962d0ba80",
+  "notes": "Pictures are made in ChatGPT by hand: one zip with your drawing and all requests, then add the character picture and icon sheet back. Picture frame no longer crops."
 }
