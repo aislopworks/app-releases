@@ -1,8 +1,0 @@
-{
-  "versionCode": 15,
-  "versionName": "2.1",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-2.1.apk",
-  "htmlUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/Champion_Forge.html",
-  "sha256": "b98ee234e6de5cf5beeeeb590ad67c1930d46bdf6299dc126a1062089801bb47",
-  "notes": "Same app now also runs on PC (Champion_Forge.html). Knows the newest game abilities."
-}
