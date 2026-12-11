@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-2.0.2.apk",
-  "sha256": "56b8aed51e8b33655cd19fc4af51c4a53834e4700b1aeb75022f59f97bf31529",
-  "notes": "Tap an ability on the champion page to see what it does and its numbers. Pictures are made in ChatGPT by hand with the ChatGPT pack."
+  "versionCode": 14,
+  "versionName": "2.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/aislopworks/app-releases/main/championforge/apk/champion-forge-2.0.3.apk",
+  "sha256": "6446ee73d6972144ad2886125be432cd453aca7afd3b2cb45fd3bdc5bc6ed973",
+  "notes": "Tap an ability to see what it does and its numbers. Pictures are made in ChatGPT by hand with the ChatGPT pack. New versions now show up right away."
 }
