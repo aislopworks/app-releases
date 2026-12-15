@@ -1,0 +1,76 @@
+# Keeps lobrc/roster/ (read by the LOBRC Champion Forge when it opens) in step with the game: every 30 minutes it
+# looks at the main branch of the private aislopworks/LOBRC and, when it moved, rebuilds the roster from that commit
+# with its own tools/champion-creator/roster/publish.sh. Runs here because Actions minutes are free on a public repository.
+# Needs the secret LOBRC_READ_TOKEN: a fine-grained token with Contents read-only on aislopworks/LOBRC.
+name: LOBRC roster
+
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: lobrc-roster
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  roster:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Has the game moved?
+        id: look
+        env:
+          TOKEN: ${{ secrets.LOBRC_READ_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then echo "::error::Secret LOBRC_READ_TOKEN is not set."; exit 1; fi
+          sha=$(git ls-remote "https://x-access-token:${TOKEN}@github.com/aislopworks/LOBRC" refs/heads/main | cut -f1)
+          [ -n "$sha" ] || { echo "::error::Could not read LOBRC main."; exit 1; }
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          if [ "$(cat lobrc/roster/source_commit 2>/dev/null)" = "$sha" ]; then
+            echo "Roster already from LOBRC ${sha::8}."; echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - if: steps.look.outputs.skip != '1'
+        uses: actions/checkout@v4
+        with:
+          repository: aislopworks/LOBRC
+          ref: ${{ steps.look.outputs.sha }}
+          token: ${{ secrets.LOBRC_READ_TOKEN }}
+          path: lobrc-src
+          persist-credentials: false
+
+      - if: steps.look.outputs.skip != '1'
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - if: steps.look.outputs.skip != '1'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - if: steps.look.outputs.skip != '1'
+        name: Write the roster
+        run: |
+          python3 -m pip install --quiet pillow
+          bash lobrc-src/tools/champion-creator/roster/publish.sh "$GITHUB_WORKSPACE"
+          echo "${{ steps.look.outputs.sha }}" > lobrc/roster/source_commit
+
+      - if: steps.look.outputs.skip != '1'
+        name: Push it
+        run: |
+          git add -A lobrc/roster
+          if git diff --cached --quiet; then echo "Roster unchanged."; exit 0; fi
+          git -c user.name="LOBRC roster" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "LOBRC roster for Champion Forge ($(cat lobrc-src/VERSION), LOBRC $(cut -c1-8 lobrc/roster/source_commit))"
+          for i in 1 2 3 4; do
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 5)); git pull -q --rebase origin main
+          done
+          exit 1
