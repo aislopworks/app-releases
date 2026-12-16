@@ -8,6 +8,9 @@ on:
   schedule:
     - cron: "17,47 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/lobrc-roster.yml"]
 
 concurrency:
   group: lobrc-roster
