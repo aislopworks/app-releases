@@ -32,17 +32,18 @@ jobs:
           TOKEN: ${{ secrets.LOBRC_READ_TOKEN }}
         run: |
           if [ -z "$TOKEN" ]; then echo "::error::Secret LOBRC_READ_TOKEN is not set."; exit 1; fi
-          sha=$(git ls-remote "https://x-access-token:${TOKEN}@github.com/aislopworks/LOBRC" refs/heads/main | cut -f1)
-          if [ -z "$sha" ]; then
-            code=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer ${TOKEN}" https://api.github.com/repos/aislopworks/LOBRC)
-            case "$code" in
-              401) why="the token is not valid (expired, deleted or pasted wrong)";;
-              403|404) why="the token cannot see aislopworks/LOBRC (add LOBRC under Repository access, Contents read-only)";;
-              200) why="the token sees LOBRC but cannot read its code (set Contents to Read-only)";;
-              *) why="GitHub answered $code";;
+          api() { curl -s -o /tmp/answer -w '%{http_code}' -H "Authorization: Bearer ${TOKEN}" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/aislopworks/LOBRC$1"; }
+          code=$(api /commits/main)
+          if [ "$code" != 200 ]; then
+            seen=$(api "")
+            case "$code/$seen" in
+              401/*) why="the token is not valid (expired, deleted or pasted wrong)";;
+              */200) why="the token sees LOBRC but may not read its code: set Contents to Read-only (GitHub answered $code)";;
+              *) why="the token cannot see aislopworks/LOBRC: add LOBRC under Repository access (GitHub answered $code)";;
             esac
             echo "::error::Could not read LOBRC main: $why."; exit 1
           fi
+          sha=$(python3 -c "import json; print(json.load(open('/tmp/answer'))['sha'])")
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
           if [ "$(cat lobrc/roster/source_commit 2>/dev/null)" = "$sha" ]; then
             echo "Roster already from LOBRC ${sha::8}."; echo "skip=1" >> "$GITHUB_OUTPUT"
