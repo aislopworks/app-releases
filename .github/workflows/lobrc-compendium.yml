@@ -1,0 +1,45 @@
+name: LOBRC Compendium Friends
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'lobrc/compendium/**'
+      - '.github/workflows/lobrc-compendium.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'lobrc/compendium/**'
+      - '.github/workflows/lobrc-compendium.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python3 lobrc/compendium/verify.py
+      - run: bash -n lobrc/compendium/release.sh
+
+  publish:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: lobrc-compendium-friends-release
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python3 lobrc/compendium/verify.py
+      - run: bash lobrc/compendium/release.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
