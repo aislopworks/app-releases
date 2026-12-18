@@ -1,4 +1,4 @@
-name: LOBRC Compendium Friends
+name: Compendium
 
 on:
   pull_request:
@@ -33,7 +33,7 @@ jobs:
     permissions:
       contents: write
     concurrency:
-      group: lobrc-compendium-friends-release
+      group: compendium-release
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
