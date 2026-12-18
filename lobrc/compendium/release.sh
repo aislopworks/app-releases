@@ -14,10 +14,10 @@ expected_checksum=$(<"$checksum_file")
 [[ $version =~ ^[0-9]+([.][0-9]+)+$ ]] || fail "Invalid Compendium version."
 [[ $expected_checksum =~ ^[a-f0-9]{64}$ ]] || fail "Invalid Compendium checksum."
 
-filename="LOBRC_Compendium_Friends_${version}.html"
+filename="Compendium_${version}.html"
 asset="$directory/$filename"
-tag="lobrc-compendium-friends-$version"
-title="LOBRC Compendium Friends $version"
+tag="compendium-$version"
+title="Compendium $version"
 commit=$(git rev-parse HEAD)
 releases="repos/${GITHUB_REPOSITORY:?}/releases"
 
@@ -93,7 +93,7 @@ case "$count" in
         release=$(gh api --method POST "$releases" \
             -f tag_name="$tag" -f target_commitish="$commit" -f name="$title" \
             -F draft=true -F prerelease=false -f make_latest=false \
-            -f body="Download $filename and open it locally. You need the access file from the owner to unlock it. Keep that file private. Champion creation and ZIP export work offline in your browser and require no authoring service.")
+            -f body="Download $filename and open it locally. Create or edit champions and export ZIPs in your browser.")
         ;;
     1)
         release=$(jq -c '.[0]' <<<"$matching")
