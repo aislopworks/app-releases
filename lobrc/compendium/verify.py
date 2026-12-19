@@ -15,6 +15,7 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parent
 FEED = "https://raw.githubusercontent.com/aislopworks/app-releases/main/lobrc/roster/"
+GEMINI = "https://generativelanguage.googleapis.com/v1beta/interactions"
 ANTHROPIC = "https://api.anthropic.com/v1/messages"
 SVG_NAMESPACE = "http://www.w3.org/2000/svg"
 FONT_INFORMATION = {
@@ -37,7 +38,7 @@ SECRET = re.compile(
     r"|(?:AKIA|ASIA)[A-Z0-9]{16}|AIza[\w-]{35}"
     r"|xox[baprs]-[A-Za-z0-9-]{12,})\b"
     r"|-----BEGIN [A-Z ]*PRIVATE KEY-----"
-    r"""|(?:["']?(?:x-api-key|anthropic[_-]?api[_-]?key|api[_-]?key|authorization|access[_-]?token)["']?)"""
+    r"""|(?:["']?(?:x-(?:goog-)?api-key|(?:gemini|google)[_-]?api[_-]?key|anthropic[_-]?api[_-]?key|api[_-]?key|authorization|access[_-]?token)["']?)"""
     r"""\s*[:=]\s*["'][^"'\r\n]{12,}["']""",
     re.IGNORECASE,
 )
@@ -193,7 +194,7 @@ class Document(HTMLParser):
         self.styles = []
         self.current = None
         self.frames = 0
-        self.key_fields = 0
+        self.key_fields = set()
         self.feed(value)
         self.close()
         require(len(self.scripts) == 1 and self.styles, f"Missing inline application or styling in {label}.")
@@ -222,9 +223,10 @@ class Document(HTMLParser):
                     f"Unexpected embedded frame in {self.label}.")
             self.frames += 1
         if tag == "input" and (attrs.get("type") or "").lower() == "password":
-            require(not self.editor and attrs.get("id") == "claude-key" and not attrs.get("value"),
+            require(not self.editor and attrs.get("id") in {"claude-key", "gemini-key"}
+                    and attrs["id"] not in self.key_fields and not attrs.get("value"),
                     f"Unexpected password prompt or populated key field in {self.label}.")
-            self.key_fields += 1
+            self.key_fields.add(attrs["id"])
 
     def handle_endtag(self, tag):
         if self.current == tag:
@@ -318,25 +320,35 @@ def verify_snapshot(value, version):
 
 
 def verify_script(script, label, editor):
-    verify_text(script, label, {ANTHROPIC} if editor else {FEED})
+    verify_text(script, label, {ANTHROPIC, GEMINI} if editor else {FEED})
     require(not NETWORK_API.search(script), f"Unexpected browser network or script loading API in {label}.")
     for match in SCRIPT_PAYLOAD.finditer(script):
         # A URL prefix alone is used when accepting an image selected in the editor.
         require(match[1] is None and not re.match(r"[\w.+/;-]*,(?:[A-Za-z0-9+/]{32}|%[0-9a-f]{2})",
                     script[match.end():], re.IGNORECASE), f"Unexpected bundled data in {label}.")
-    calls = FETCH.findall(script)
-    require(len(calls) == 1, f"Unexpected number of requests in {label}.")
+    calls = list(FETCH.finditer(script))
+    require(len(calls) == (2 if editor else 1), f"Unexpected number of requests in {label}.")
     if editor:
-        target = calls[0].strip()
-        require(re.fullmatch(r"[\w$]+", target) and re.search(
-            rf"""(?<![\w$]){re.escape(target)}\s*=\s*(["']){re.escape(ANTHROPIC)}\1""", script),
-            "The embedded editor request must use the official Anthropic messages endpoint.")
-        require(re.search(r"""\bmethod\s*:\s*["']POST["']""", script)
-                and re.search(r"""\bcredentials\s*:\s*["']omit["']""", script)
-                and re.search(r"""\bredirect\s*:\s*["']error["']""", script),
-                "Unexpected Anthropic request options.")
+        endpoints = {ANTHROPIC: "x-api-key", GEMINI: "x-goog-api-key"}
+        for call in calls:
+            target = call[1].strip()
+            require(re.fullmatch(r"[\w$]+", target), "Expected a constant API destination.")
+            bindings = re.findall(
+                rf"""(?<![\w$]){re.escape(target)}\s*=\s*["']([^"']+)["']""", script)
+            require(len(bindings) == 1 and bindings[0] in endpoints,
+                    "Unexpected, repeated or missing image or writing provider.")
+            header = endpoints.pop(bindings[0])
+            options = re.match(r"""\s*,\s*\{([^{}]*)headers\s*:\s*\{([^{}]*)\}""", script[call.end():])
+            require(options and all(re.search(rf"""\b{k}\s*:\s*["']{v}["']""", options[1])
+                                    for k, v in (("method", "POST"), ("credentials", "omit"),
+                                                 ("redirect", "error"), ("cache", "no-store"),
+                                                 ("referrerPolicy", "no-referrer"))),
+                    "Unexpected editor request options.")
+            require(re.findall(r"""["'](x-(?:goog-)?api-key)["']\s*:""", options[2], re.I) == [header]
+                    and re.search(rf"""["']{header}["']\s*:\s*[\w$]+(?:,|$)""", options[2]),
+                    "Unexpected credential header for this provider.")
     else:
-        require(re.fullmatch(r"""feed\s*\+\s*(["'])roster\.json\1\s*""", calls[0])
+        require(re.fullmatch(r"""feed\s*\+\s*(["'])roster\.json\1\s*""", calls[0][1])
                 and re.search(rf"""\bconst\s+feed\s*=\s*(["']){re.escape(FEED)}\1""", script),
                 "The collection request must use the official public roster.")
 
@@ -345,7 +357,8 @@ def verify_html(html, version):
     require(html.lstrip().lower().startswith("<!doctype html>"), "Expected a standalone HTML document.")
     require(f"<h1>Compendium <small>{version}</small></h1>" in html, "The Compendium version label is missing.")
     main = Document(html, "Compendium")
-    require(main.frames == main.key_fields == 1, "Missing embedded editor or empty Claude key field.")
+    require(main.frames == 1 and main.key_fields == {"claude-key", "gemini-key"},
+            "Missing embedded editor or empty provider key field.")
     require(not UNBUILT.search(html), "Unprocessed Compendium build placeholder.")
     for style in main.styles:
         verify_style(style, "Compendium styles")
@@ -362,7 +375,7 @@ def verify_html(html, version):
     require(not UNBUILT.search(forge), "Unprocessed embedded editor build placeholder.")
     for style in nested.styles:
         verify_style(style, "editor styles")
-    verify_text(forge, "embedded editor", {ANTHROPIC, SVG_NAMESPACE, *FONT_INFORMATION})
+    verify_text(forge, "embedded editor", {ANTHROPIC, GEMINI, SVG_NAMESPACE, *FONT_INFORMATION})
     boot = re.match(r"\s*Object\.assign\(window,", nested.scripts[0])
     require(boot is not None, "Missing embedded editor metadata.")
     try:
