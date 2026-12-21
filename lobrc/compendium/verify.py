@@ -27,6 +27,13 @@ MODEL_LISTS = {
 # Recheck both providers before approving a source change to this block.
 KEY_CHECK_SHA256 = "09833e5eb8f694167c897c4f3a443566f0c6eb428c14b15f1be69fbe6e71ccf5"
 SVG_NAMESPACE = "http://www.w3.org/2000/svg"
+# Bloodrite v1.001 may be embedded only in the two documents of this single HTML.
+# Keep the raw fonts out of the public tree and disallow arbitrary font payloads.
+BLOODRITE = {
+    "d50b7844866786fa7b1cccc249637d49bcd2d2480d1ddf92922d8144db4eca80",
+    "90c44882325752a98102b46ac3a4c044d8e134d8e944b2bd5b823cac715408f9",
+}
+BLOODRITE_NOTICE = "05f3244d8a11be75d86fc1ca51aacd633e1aea8a075ebf4d47736bcabf68807b"
 FONT_INFORMATION = {
     "http://scripts.sil.org/OFL",
     "https://scripts.sil.org/OFL",
@@ -249,12 +256,20 @@ class Document(HTMLParser):
             self.styles[-1] += data
 
 
-def verify_style(style, label):
+def verify_style(style, label, fonts=None):
     require(not re.search(r"@import\b", style, re.IGNORECASE), f"Unexpected stylesheet import in {label}.")
     for match in ASSET_URL.finditer(style):
         url = match[2].strip()
+        font = re.fullmatch(rf"data:font/ttf;base64,({BASE64})", url)
+        if font:
+            require(fonts is not None, f"Unexpected font in {label}.")
+            digest = hashlib.sha256(decode_base64(font[1], "Bloodrite")).hexdigest()
+            require(digest in BLOODRITE and digest not in fonts, f"Unknown or repeated typeface in {label}.")
+            fonts.add(digest)
+            continue
         image = re.fullmatch(rf"data:(image/(?:png|webp)|font/woff2);base64,({BASE64})", url)
         if image:
+            require(fonts is None or image[1] != "font/woff2", f"Unexpected legacy font in {label}.")
             if label == "Compendium styles":
                 require(image[1] in {"image/png", "font/woff2"}, "Unexpected asset type in Compendium styles.")
             if label == "editor styles" and image[1] != "font/woff2":
@@ -267,6 +282,17 @@ def verify_style(style, label):
             require(url.startswith("data:image/svg+xml,") and re.fullmatch(
                 r"""<svg xmlns=['"]http://www\.w3\.org/2000/svg['"] viewBox=['"][\d .-]+['"]>(?:<path [\w .,#'="\-]+/>)+</svg>""", svg
             ), f"Unexpected stylesheet resource in {label}.")
+
+
+def verify_styles(styles, label, version):
+    fonts = set() if tuple(map(int, version.split("."))) >= (1, 8) else None
+    for style in styles:
+        verify_style(style, label, fonts)
+    if fonts is not None:
+        require(fonts == BLOODRITE, f"Missing Bloodrite font in {label}.")
+        comments = (m[1] for style in styles for m in re.finditer(r"/\*(.*?)\*/", style, re.DOTALL))
+        require(any(hashlib.sha256(c.replace("\r\n", "\n").encode("utf-8")).hexdigest() == BLOODRITE_NOTICE
+                    for c in comments), f"Missing Bloodrite notice in {label}.")
 
 
 def verify_snapshot(value, version):
@@ -396,8 +422,7 @@ def verify_html(html, version):
     require(main.frames == 1 and main.key_fields == fields,
             "Missing embedded editor or empty provider key field.")
     require(not UNBUILT.search(html), "Unprocessed Compendium build placeholder.")
-    for style in main.styles:
-        verify_style(style, "Compendium styles")
+    verify_styles(main.styles, "Compendium styles", version)
     allowed = {FEED, SVG_NAMESPACE, *FONT_INFORMATION}
     if has_key_check(version):
         allowed.update(MODEL_LISTS)
@@ -413,8 +438,7 @@ def verify_html(html, version):
     require(forge.lstrip().lower().startswith("<!doctype html>"), "Expected a standalone HTML editor.")
     nested = Document(forge, "embedded editor", editor=True)
     require(not UNBUILT.search(forge), "Unprocessed embedded editor build placeholder.")
-    for style in nested.styles:
-        verify_style(style, "editor styles")
+    verify_styles(nested.styles, "editor styles", version)
     verify_text(forge, "embedded editor", {ANTHROPIC, GEMINI, SVG_NAMESPACE, *FONT_INFORMATION})
     boot = re.match(r"\s*Object\.assign\(window,", nested.scripts[0])
     require(boot is not None, "Missing embedded editor metadata.")
