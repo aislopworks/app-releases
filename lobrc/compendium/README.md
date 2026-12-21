@@ -1,8 +1,12 @@
 # LOBRC Compendium
 
-Download `Compendium_1.6.html` from the [Compendium 1.6 release](https://github.com/aislopworks/app-releases/releases/tag/compendium-1.6) and open it in your browser. The file includes the collection and champion editor. You can browse the offline collection, create and edit champions, import drafts, and export ZIPs without a key.
+Download `Compendium_1.7.html` from the [Compendium 1.7 release](https://github.com/aislopworks/app-releases/releases/tag/compendium-1.7) and open it in your browser. The file includes the collection and champion editor. You can browse the offline collection, create and edit champions, import drafts, and export ZIPs without a key.
 
 The collection checks for updates from the public LOBRC roster feed. Optionally add your own keys in **Settings**. Use **Claude** to develop a champion or polish existing spells. Apply the changes you want. Choose **Artwork** to generate one image with **Gemini**, inspect the preview and select **Use image** to add it to your ZIP. To revise one picture, enter a correction and choose **Redo image**. Check the high-resolution interface sheet against the layout guide before using the crops.
+
+To bring in artwork without an API key, choose **Copy prompt** in **Artwork**, then **Add my own picture**. Review the image and choose **Use image** to include it in the ZIP.
+
+In **Settings**, **Check key** lists models without sending a draft or generating an image. It cannot confirm remaining quota. After a refusal or rate limit, the app may try an eligible alternative. If you configure a Gemini backup key, its project may be charged. Check provider usage before retrying a cancelled request.
 
 Each writing or image request may cost credits. Review what will be sent before generating. Anthropic receives your writing request. Google receives your image brief and the pictures indicated in the preview. Your browser can remember each key locally on a trusted device or keep it for one tab. Keep ZIPs private. They can contain your uploaded references. Settings keys stay out of exports.
 

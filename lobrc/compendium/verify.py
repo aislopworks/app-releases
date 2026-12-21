@@ -17,6 +17,15 @@ ROOT = Path(__file__).resolve().parent
 FEED = "https://raw.githubusercontent.com/aislopworks/app-releases/main/lobrc/roster/"
 GEMINI = "https://generativelanguage.googleapis.com/v1beta/interactions"
 ANTHROPIC = "https://api.anthropic.com/v1/messages"
+KEY_FIELDS = {"claude-key", "gemini-key", "gemini-key-backup"}
+MODEL_LISTS = {
+    "https://api.anthropic.com/v1/models?limit=1000",
+    "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000",
+}
+# Pin the reviewed unminified provider table and checkKey through its closing brace.
+# This binds GET, per-provider headers, redirect policy, no body and cancellation.
+# Recheck both providers before approving a source change to this block.
+KEY_CHECK_SHA256 = "09833e5eb8f694167c897c4f3a443566f0c6eb428c14b15f1be69fbe6e71ccf5"
 SVG_NAMESPACE = "http://www.w3.org/2000/svg"
 FONT_INFORMATION = {
     "http://scripts.sil.org/OFL",
@@ -222,8 +231,9 @@ class Document(HTMLParser):
             require(not self.editor and attrs.get("title") == "Champion editor" and "hidden" in attrs,
                     f"Unexpected embedded frame in {self.label}.")
             self.frames += 1
-        if tag == "input" and (attrs.get("type") or "").lower() == "password":
-            require(not self.editor and attrs.get("id") in {"claude-key", "gemini-key"}
+        password = tag == "input" and (attrs.get("type") or "").lower() == "password"
+        if password or attrs.get("id") in KEY_FIELDS:
+            require(password and not self.editor and attrs.get("id") in KEY_FIELDS
                     and attrs["id"] not in self.key_fields and not attrs.get("value"),
                     f"Unexpected password prompt or populated key field in {self.label}.")
             self.key_fields.add(attrs["id"])
@@ -319,13 +329,38 @@ def verify_snapshot(value, version):
     require(champions and owners <= ids, "Missing champions or unresolved skill owner in snapshot.")
 
 
-def verify_script(script, label, editor):
-    verify_text(script, label, {ANTHROPIC, GEMINI} if editor else {FEED})
+def has_key_check(version):
+    return tuple(map(int, version.split("."))) >= (1, 7)
+
+
+def verify_key_check(script):
+    # The outer document only lists models. The embedded editor sends generation requests.
+    script = script.replace("\r\n", "\n")
+    start = script.find("const keyChecks = {")
+    end = script.find("\n// One line for the Settings status.", start)
+    require(0 <= start < end, "Missing model-list check.")
+    block = script[start:end]
+    require(hashlib.sha256(block.encode("utf-8")).hexdigest() == KEY_CHECK_SHA256,
+            "The reviewed model-list destinations, headers or check logic changed.")
+    rest = script[:start] + script[end:]
+    require("keyChecks" not in rest and all(url not in rest for url in MODEL_LISTS),
+            "Unexpected provider configuration outside the model-list check.")
+    return rest
+
+
+def verify_script(script, label, editor, version="1.6"):
+    checking = not editor and has_key_check(version)
+    allowed = {ANTHROPIC, GEMINI} if editor else {FEED}
+    if checking:
+        allowed.update(MODEL_LISTS)
+    verify_text(script, label, allowed)
     require(not NETWORK_API.search(script), f"Unexpected browser network or script loading API in {label}.")
     for match in SCRIPT_PAYLOAD.finditer(script):
         # A URL prefix alone is used when accepting an image selected in the editor.
         require(match[1] is None and not re.match(r"[\w.+/;-]*,(?:[A-Za-z0-9+/]{32}|%[0-9a-f]{2})",
                     script[match.end():], re.IGNORECASE), f"Unexpected bundled data in {label}.")
+    if checking:
+        script = verify_key_check(script)
     calls = list(FETCH.finditer(script))
     require(len(calls) == (2 if editor else 1), f"Unexpected number of requests in {label}.")
     if editor:
@@ -357,17 +392,22 @@ def verify_html(html, version):
     require(html.lstrip().lower().startswith("<!doctype html>"), "Expected a standalone HTML document.")
     require(f"<h1>Compendium <small>{version}</small></h1>" in html, "The Compendium version label is missing.")
     main = Document(html, "Compendium")
-    require(main.frames == 1 and main.key_fields == {"claude-key", "gemini-key"},
+    fields = KEY_FIELDS if has_key_check(version) else {"claude-key", "gemini-key"}
+    require(main.frames == 1 and main.key_fields == fields,
             "Missing embedded editor or empty provider key field.")
     require(not UNBUILT.search(html), "Unprocessed Compendium build placeholder.")
     for style in main.styles:
         verify_style(style, "Compendium styles")
-    verify_text(html, "Compendium", {FEED, SVG_NAMESPACE, *FONT_INFORMATION})
+    allowed = {FEED, SVG_NAMESPACE, *FONT_INFORMATION}
+    if has_key_check(version):
+        allowed.update(MODEL_LISTS)
+        require(all(html.count(url) == 1 for url in MODEL_LISTS), "Unexpected model-list destination count.")
+    verify_text(html, "Compendium", allowed)
     snapshot = re.search(r'^const data=([^\r\n]+);\r?\nconst forgeBytes="([^"\r\n]+)";$', main.scripts[0], re.MULTILINE)
     require(snapshot is not None and not main.scripts[0][:snapshot.start()].strip(),
             "Missing the offline snapshot or embedded editor payload at the start of the application.")
     verify_snapshot(snapshot[1], version)
-    verify_script(main.scripts[0][snapshot.end():], "Compendium script", editor=False)
+    verify_script(main.scripts[0][snapshot.end():], "Compendium script", editor=False, version=version)
 
     forge = decode_utf8(decode_base64(snapshot[2], "editor"), "Editor")
     require(forge.lstrip().lower().startswith("<!doctype html>"), "Expected a standalone HTML editor.")
