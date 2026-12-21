@@ -1,6 +1,6 @@
 # LOBRC Compendium
 
-Download `Compendium_1.5.html` from the [Compendium 1.5 release](https://github.com/aislopworks/app-releases/releases/tag/compendium-1.5) and open it in your browser. The file includes the collection and champion editor. You can browse the offline collection, create and edit champions, import drafts, and export ZIPs without a key.
+Download `Compendium_1.6.html` from the [Compendium 1.6 release](https://github.com/aislopworks/app-releases/releases/tag/compendium-1.6) and open it in your browser. The file includes the collection and champion editor. You can browse the offline collection, create and edit champions, import drafts, and export ZIPs without a key.
 
 The collection checks for updates from the public LOBRC roster feed. Optionally add your own keys in **Settings**. Use **Claude** to develop a champion or polish existing spells. Apply the changes you want. Choose **Artwork** to generate one image with **Gemini**, inspect the preview and select **Use image** to add it to your ZIP. To revise one picture, enter a correction and choose **Redo image**. Check the high-resolution interface sheet against the layout guide before using the crops.
 
