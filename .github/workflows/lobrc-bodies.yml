@@ -1,0 +1,69 @@
+# Keeps the branch lobrc-bodies (read by the LOBRC Compendium's Body tab) in step with the game: champion bodies, skeletons
+# and moves, rebuilt from LOBRC main with its own tools/posing/publish.sh. Only changed champions are rebuilt.
+# The branch is replaced each time and holds one commit. Uses the same secret as lobrc-roster.yml.
+name: LOBRC bodies
+
+on:
+  schedule:
+    - cron: "27,57 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/lobrc-bodies.yml"]
+
+concurrency:
+  group: lobrc-bodies
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  bodies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Has the game moved?
+        id: look
+        env:
+          TOKEN: ${{ secrets.LOBRC_READ_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then echo "::error::Secret LOBRC_READ_TOKEN is not set."; exit 1; fi
+          api() { curl -s -o /tmp/answer -w '%{http_code}' -H "Authorization: Bearer ${TOKEN}" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/aislopworks/LOBRC$1"; }
+          code=$(api /commits/main)
+          if [ "$code" != 200 ]; then echo "::error::Could not read LOBRC main (GitHub answered $code)."; exit 1; fi
+          sha=$(python3 -c "import json; print(json.load(open('/tmp/answer'))['sha'])")
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          code=$(api "/contents/tools/posing/publish.sh?ref=$sha")
+          case "$code" in
+            200) ;;
+            404) echo "LOBRC main has no tools/posing yet."; echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0;;
+            *) echo "::error::Could not read LOBRC main (GitHub answered $code)."; exit 1;;
+          esac
+          if git fetch -q --depth 1 origin lobrc-bodies 2>/dev/null && [ "$(git show FETCH_HEAD:v1/source_commit 2>/dev/null)" = "$sha" ]; then
+            echo "Bodies already from LOBRC ${sha::8}."; echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - if: steps.look.outputs.skip != '1'
+        uses: actions/checkout@v4
+        with:
+          repository: aislopworks/LOBRC
+          ref: ${{ steps.look.outputs.sha }}
+          token: ${{ secrets.LOBRC_READ_TOKEN }}
+          path: lobrc-src
+          persist-credentials: false
+
+      - if: steps.look.outputs.skip != '1'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - if: steps.look.outputs.skip != '1'
+        name: Build and push the bodies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3
+          python3 -m pip install --quiet "bpy==5.3.1" numpy pillow
+          bash lobrc-src/tools/posing/publish.sh "$GITHUB_WORKSPACE"
