@@ -1,4 +1,4 @@
-# Keeps lobrc/roster/ (read by the LOBRC Champion Forge when it opens) in step with the game: every 30 minutes it
+# Keeps lobrc/roster/ (read by the LOBRC Compendium when it opens) in step with the game: every 30 minutes it
 # looks at the main branch of the private aislopworks/LOBRC and, when it moved, rebuilds the roster from that commit
 # with its own tools/champion-creator/roster/publish.sh. Runs here because Actions minutes are free on a public repository.
 # Needs the secret LOBRC_READ_TOKEN: a fine-grained token with Contents read-only on aislopworks/LOBRC.
@@ -81,7 +81,7 @@ jobs:
           git add -A lobrc/roster
           if git diff --cached --quiet; then echo "Roster unchanged."; exit 0; fi
           git -c user.name="LOBRC roster" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -q -m "LOBRC roster for Champion Forge ($(cat lobrc-src/VERSION), LOBRC $(cut -c1-8 lobrc/roster/source_commit))"
+            commit -q -m "LOBRC roster for Compendium ($(cat lobrc-src/VERSION), LOBRC $(cut -c1-8 lobrc/roster/source_commit))"
           for i in 1 2 3 4; do
             git push -q origin HEAD:main && exit 0
             sleep $((i * 5)); git pull -q --rebase origin main
