@@ -61,6 +61,11 @@ jobs:
           python-version: "3.13"
 
       - if: steps.look.outputs.skip != '1'
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - if: steps.look.outputs.skip != '1'
         name: Build and push the bodies
         run: |
           sudo apt-get update -qq
