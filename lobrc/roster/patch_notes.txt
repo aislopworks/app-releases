@@ -4,6 +4,34 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 5 · Build 4 | 2026-12-23
+Runs go on for as long as your team lives, and every enemy fights in its own way.
+- Endless Runs :: A Run has no last level. After the twentieth homeland the way up goes on in another order, and enemies get stronger the higher you climb.
+- The Ferryman :: He waits behind every boss, from the first one on. Climb on, or let him take your team home with all its Blood. Whoever dies brings none home.
+- Leaving a Run :: Your Run saves itself after every room and every boss. Leave in the middle of a fight, in whatever way, and you come back to where you stood before you went in. A death stays a death.
+- The end of a Run :: One page shows who went, how far you came, level by level, and the Blood that comes home with you.
+- Enemies :: 23 enemies and 8 bosses have attacks of their own, each with its own move. All 76 creatures of the twenty homelands have finished bodies that walk, strike and fall like living beings, every kind at its own speed.
+- Bosses :: Eight bosses change at half health: another stance, another walk, other attacks. Between two attacks a boss now comes after you instead of standing still.
+- Eight more starts :: Start a Run in the homeland of Espechron, Iago, José, Squid Verne, Beauty, Crow Clan, Holobiont or Xerox.
+- Wounds :: You see where a champion was hit and by what. Blades cut, fists bruise, fire chars and acid melts, on skin, wool, wood or metal. The lower the health, the more of the inside shows, and healing closes it again.
+- Blood :: Hurt champions drip in bursts, leave a pool where they stand and a broken streak where they are thrown. The gore setting turns it down or off.
+- Spells :: Every champion's spells are made of what he is made of: sand, wax, bones, china, ink, feathers, real fire. No more glowing balls and rings, and nobody turns blue or red because a spell is cast. The thin edge in your team's colour stays, with its slider in the settings.
+- The Apparition :: When he sits in somebody you see him behind that one's shoulders. Before Hollow Burst more of him pushes out on both sides.
+- Velvet Calibre's mine :: It is a brass ball with horns, and the floor splits as far as it will reach.
+- Obtas' held blow :: The longer he holds it, the more sweat springs off his fists and the more dust jumps at his feet.
+- Squid Verne's ultimate :: A real kraken lies in the pool and looks at whoever it means to bite.
+- Guards and states :: A guard stands round you in its giver's own material and falls apart as it is used up. Who burns has flames on his limbs, who is poisoned drips, and a root comes out of the floor and holds your ankles.
+- Healing :: Whoever gets health lights up in green, and the health he got back shows green on his bar. Abilities show it clearly, passives only a little. The amounts are the same.
+- Healing orbs :: Orbs are dark glass with green light inside. Strikes knock pieces off, then it bursts and its light flies to everyone it heals. Leave one alone for 20 seconds and it breaks and heals nobody; a new one comes 30 seconds later.
+- Wet feet :: Step in a puddle and you leave footprints, only with the foot that was in it. Water is gone after a few steps, blood, oil and tar go a long way. It changes nothing about how you move.
+- One look for every menu :: Start screen, save files, settings, lobby, champion select and Roster are dark stone in one frame. What you chose is stamped in blood wax.
+- Save files :: Every save has its own blood stamp. It grows with every champion you unlock, and no two are alike.
+- Settings :: The five groups stand down the left side. Point at a line and the foot of the window tells you what it does.
+- Portraits :: All 28 champions have new pictures of their bodies as they are now, and each stands in his own frame in the Roster.
+- Squid Verne, Beauty and Xerox :: They move for every spell instead of making the same gesture each time.
+- Computer teammates :: They keep out of the areas a boss marks before he strikes.
+- Starting a Run :: A new Run and a saved one open much faster than before.
+
 ## Beta 5 · Build 3 | 2026-12-23
 A slimmer fight screen, real running dashes and weapons held the way real people hold them.
 - Fight screen :: Health and energy share one slim bar. An oval on each side fills and lights up with one half of your energy, and glows quietly when it is full.
