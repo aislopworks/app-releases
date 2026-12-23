@@ -4,10 +4,32 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 5 · Build 3 | 2026-12-23
+A slimmer fight screen, real running dashes and weapons held the way real people hold them.
+- Fight screen :: Health and energy share one slim bar. An oval on each side fills and lights up with one half of your energy, and glows quietly when it is full.
+- Own bars for everybody :: The twelve newer champions, from Squid Verne to Mr. John California, have their own bars, buttons and windows now.
+- Dashes :: Dagger, Obtas, Espechron, Pester Gordon, Bill del'Holme, Mr. John California, Beauty and Malakor's demon really run when they dash. They used to slide along in one pose.
+- Stitch :: Every spell of his is made of his own wool. Spring Fist is a real spring, his counter winds him into a ball of yarn, and in his ultimate he comes undone: only his head and his hands stay. Who he ties up is wrapped in thread, and small threads stay on the arena floor.
+- Weapons in hand :: Bill holds his axe, Brine his swordfish and Vesper his pistol the way real people hold things that heavy. Fourteen more champions, from Stitch to Velvet Calibre, move their arms from the shoulder, without jerks or bent hands.
+- Guns :: The shots of Vesper, Velvet Calibre and Iago leave from the end of the barrel, and Velvet's wrist guns point at whoever she shoots.
+- Arms :: Mr. John California lets his arms hang instead of holding them away from his body, and Gulvara and Velvet no longer snap back after a blow.
+- Better versions :: You can have two on your bar at a time. Put one away and its normal spell is back on the same key at once, for free.
+- Ground spells :: Strong ones are smaller and easier to walk out of. Healing and weak ones are bigger. The uneven edge now shows exactly how far they hit.
+- Marks on the ground :: Fire scorches the arena floor and glows until it cools. Ink, slime and blood splash over it, acid eats holes, heavy slams crack it and frost melts. No two marks look the same, and they stay for the whole match.
+- Cover in a Run :: The six newest homelands have cover of their own instead of grey blocks: jousting lances, fish barrels, temple stones, crucibles, chopping blocks and beach tubs.
+- Kallizk :: His boots stay on his feet. Half of each used to hang back with his cloak when he moved.
+- Feet :: Champions lift their feet when a hit or a shove moves them. Before, a foot could still slide along the floor.
+- Memory :: The game keeps only the arena you play on loaded, not all five. That leaves your graphics card much more room.
+- Karabasan :: The eyes of his Nightmare, the moon over a sleeper and the lines from his hands have a new look. What they tell you is the same.
+- Turning camera :: You can turn the view with a key or let the camera follow from behind. It is off until you switch it on under Settings, Controls.
+- Notes while you play :: Press F11 to stop the game, take a picture and write one line about what is wrong.
+- New opening :: The game starts with the new AI Slopworks film. Any key, click or controller button skips it.
+- New names :: Obtas's company is the Holdline Exchange now, and Espechron's home the Twilight Stages of Esp.
+
 ## Beta 5 · Build 2 | 2026-12-22
 Meet six new champions and walk like a real person.
 - Six new champions :: Sir Flan-Boyant rides, Brine Kessler hauls, Gulvara, Velvet Calibre, Bill del'Holme and Mr. John California join the roster. Each has seven spells and two extra ones to find in a Run.
-- Six new homelands :: Start a Run in Marseille, Gallowmere, Maw Fen, Vael-Morrow, Holme or California. Each has its own enemies and a boss.
+- Six new homelands :: Start a Run in Marseille, Gallowmere, Maw Fen, Vael Morrow, Holme or California. Each has its own enemies and a boss.
 - Walking :: Champions step, bend their knees and turn their hips like real people. Heavy ones walk slower, light ones faster. Obtas slows down a little as he grows.
 - Close hits :: Swings land and recover on a new timing. When two close hits meet, neither lands.
 - Better versions :: The Shift key for stronger spells is gone. In a Run you can get a better version of E or R and put it on your bar.
