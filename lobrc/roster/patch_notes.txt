@@ -1,0 +1,457 @@
+// LOBRC patch notes, as the game shows them under Settings > Patch notes. Newest build first.
+// Written for players, not developers: what changed in the game and what it does, in plain words. No issue or decision numbers,
+// no pull requests, no file names. The developers' history is CHANGELOG.md; this file is its player-facing summary.
+// Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
+// The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
+
+## Beta 5 · Build 2 | 2026-12-22
+Meet six new champions and walk like a real person.
+- Six new champions :: Sir Flan-Boyant rides, Brine Kessler hauls, Gulvara, Velvet Calibre, Bill del'Holme and Mr. John California join the roster. Each has seven spells and two extra ones to find in a Run.
+- Six new homelands :: Start a Run in Marseille, Gallowmere, Maw Fen, Vael-Morrow, Holme or California. Each has its own enemies and a boss.
+- Walking :: Champions step, bend their knees and turn their hips like real people. Heavy ones walk slower, light ones faster. Obtas slows down a little as he grows.
+- Close hits :: Swings land and recover on a new timing. When two close hits meet, neither lands.
+- Better versions :: The Shift key for stronger spells is gone. In a Run you can get a better version of E or R and put it on your bar.
+- Bodies :: No more glowing lines over Stitch in his ultimate or over fallen champions. Obtas opened his eyes and his face tans with him.
+- Ground spells :: Puddles, mists and broken ground have uneven edges. They spread out when they start and dry up when they end. The area that hits is the same as before.
+
+## Beta 5 · Build 1 | 2026-12-21
+Follow rival teams through the Hive and build your spell bar as you go.
+- Save files :: Choose one of three files. Each keeps its own Run, Blood, champions and Compendium discoveries.
+- Spiral :: Pick Spiral in Single player to see rival teams on paths above and below yours. Open the map to check your route.
+- Spell book :: Drag a learned spell onto your bar or store it in the book. Look for an extra chalice at the start of Act 2.
+- Xerox :: Steal an enemy’s spell. Further hits let you keep your copies longer, but each enemy gets their spell back after five seconds.
+- Combat :: Karabasan’s fog rises higher, reaching hands react to nearby fighters and fallen champions linger on the ground.
+
+## Beta 4 · Build 13 | 2026-12-18
+Climb the Hive with your party and pick up your Run where you left off.
+- Continue Run :: Check your champion, team size and progress in Single player. Starting another Run asks before replacing your only save. If you leave during the intro, it starts again with the same party.
+- The Hive :: New routes wind through seven fights before the boss. Follow the ramps and bridges. Earlier saves keep their original maps.
+- Single player :: Go straight to your Run menu. Choose Continue Run to load your save or New Run to pick a different team.
+- Catch your breath :: After a win, standing allies heal up to their current health limit. Clear the act to restore everyone's full health and original limit.
+- Read the boss :: Watch the windup and move clear of the marked ground. In the second phase, look for a second strike before you move back in.
+
+## Beta 4 · Build 12 | 2026-12-18
+Follow the fire line in the Crossing and time your next cast.
+- The Crossing :: Dark crust and flowing seams surround the last safe ground. Look for the bright rim and inward arrows to stay clear of the fire.
+- Queued spells :: Press a spell up to 0.2 seconds before it becomes ready. Holding the key does not restart that window.
+- Footwork :: Champions shift their weight as they attack. Sequoia stays in place for the first two hits and steps forward on the third.
+
+## Beta 4 · Build 11 | 2026-12-18
+Take your party through the first level on foot in a new Solo Run.
+- Find a path :: Start a new map in 2v2 or 3v3. Learn a spell at the opening chalice and head east. After your first trial, choose an ultimate and cross a bridge. Crossed blades mark a trial and a compass marks exploration.
+- Return to your party :: Save between fights. Continue brings you back to the last settled room with the health and energy you had there. Earlier saves keep their original routes.
+- Watch the ground :: All five arenas have new hazards. Look for the warning before the strike. Watch the safe ground shrink in the Crossing, Gallery and Crucible.
+
+## Beta 4 · Build 10 | 2026-12-17
+Try the first connected rooms and the Mercy Wards theatre in the developer menu.
+- Walk the first fork :: Choose Act 1 in 2v2 or 3v3. Head east with your allies and survive the trial. When both gates lift, lead your party to the crossed swords or the compass. The preview ends inside the next room.
+- Mercy Wards :: Fight beside an ally for 40 seconds. Use the four copper vats for cover and watch the attack warnings on the flooded tiles.
+- Keep your Run :: These playtests use separate parties. They grant no Blood and leave your saved Run untouched.
+
+## Beta 4 · Build 9 | 2026-12-17
+Build your own spell bar and carry unspent Blood home.
+- Find your playstyle :: Browse Melee and Ranged champions by Bruiser, Damage or Support. A champion can suit more than one playstyle.
+- Compare both forms :: Look for the split icon on a paired spell. Hover over it or highlight it with the keyboard to read both versions. One choice teaches both.
+- Meet your team :: Play your solo intro with the default kit, then meet one ally in 2 v 2 or two in 3 v 3. Replaying the intro earns no Blood.
+- Choose your spells :: Equip the opening spell or keep it in your book. Choose an ultimate after the first trial. At the start of Act 2, the extra spell chalice opens a third slot for any learned spell.
+- Check your kit :: Pause for descriptions or hold Tab during combat. Rebind the key under Controls and adjust the background under Gameplay. Online matches continue while you read.
+- Grow your Roster :: Spend Blood during a Run or keep it for your next unlock. Progress increases how much carries over. Defeating entire rival or invading parties adds a bonus. Your unlocked champions are available across modes.
+- Defend your party :: Eliminate the invading team yourselves to earn a free service at the Blacksmith.
+
+## Beta 4 · Build 8 | 2026-12-17
+Build your Roster with collected blood from Solo Runs.
+- Start a Solo Run :: Stitch, Slagathor and Dagger start unlocked. Your party can still include other champions as bots.
+- Raise your Roster level :: See your balance, next champion and price in the Roster. Each level unlocks one champion. A champion needs a homeland before they can enter a Run.
+- Read their Story :: Origin opens with the champion. A full Solo Run victory opens Run Victory. A portrait stands in for films still in production.
+- Practice freely :: Practice Runs, old development saves and test profiles earn no collected blood. Quick fights, training and friend lobbies keep their full selection.
+
+## Beta 4 · Build 7 | 2026-12-17
+Watch the enemies in each homeland prepare to strike.
+- Read the attack :: Enemies brace and swing. Bosses can warn you about the next attack while the first one lands. Hiding markers keeps the spell effects visible.
+- Watch your footing :: Bot teammates try to get clear of incoming attacks and trial hazards.
+- Look around the room :: Drifting petals, sparks and other signs of each homeland move beyond the walls.
+
+## Beta 4 · Build 6 | 2026-12-17
+The six homelands have their own floors, landmarks and enemies.
+- Explore the homelands :: Fight among Tallow Fen's reels, the mine lifts of the Nine Shafts and the clocks of the Undersleep. Each boss has a distinct silhouette.
+- Read the trial :: Doors show the room type. Once inside, follow the goal at the top of the screen and watch the floor for relics, capture circles or exit arrows.
+- Regroup :: See your party at the chalice, the forge and the doors. Each forward path has its own gate.
+- José's Origin :: Open José's page in the Roster to learn why the bells still ring in San Juan de los Cenotes.
+
+## Beta 4 · Build 5 | 2026-12-17
+Try a Run with bot teammates and choose the spells you take through each door.
+- New Run :: Under Single player, choose 2v2 or 3v3. Stitch, Slagathor, Dagger, Karabasan, Malakor and Obtas each have a homeland lesson and a boss.
+- Spell controls :: The lesson teaches your seven regular spells. Shift no longer casts extra spells in any mode.
+- First chalice :: You start the Run with two attacks and movement. Choose a fourth spell for R. Later you can keep a spell in the book or swap it onto your bar.
+- Save and continue :: Save between rooms and return through New Run. You can skip a champion’s lesson once you have finished it.
+
+## Beta 4 · Build 4 | 2026-12-17
+The Developer menu is simpler, and Swarm has an Origin story.
+- Developer menu :: Tournament has been removed. Quick Match and the arena testing tools are still available.
+- Roster :: Open Swarm's Origin page to read about the Rotfen and Quin-Bea.
+
+## Beta 4 · Build 3 | 2026-12-17
+Choose a smaller combat bar and which spell warnings you see.
+- Combat bar :: In Settings under Gameplay, choose Compact for smaller icons and narrower bars. Text keeps its size.
+- Spell markers :: In Settings under Controls, show guides for your team, enemies or both. Off hides spell guides and boss warnings. Spell effects remain visible.
+- Karabasan :: Fogbank now rolls across the ground and thins as the spell ends. Its reach and the way it affects shots stay the same.
+- Arenas :: The Pit floor is easier to see at night. Stone textures are back on the tall columns in the Pit and Gallery. Fallen columns and roots sit clear of the fighting floor. Stone bases under the Crossing signs show where you stop.
+- Roster :: Malakor and Obtas have new backstories on their Origin pages.
+
+## Beta 4 · Build 2 | 2026-12-17
+The first steps toward the run, and backstories on the Roster.
+- Menus :: Single player opens Quick match, with New run shown as coming soon. Multiplayer opens the friend lobby straight away.
+- Roster :: Stitch, Slagathor, Dagger, Karabasan and Espechron have an Origin page with their backstory.
+- Malakor :: Ring of Fellfire burns as a layered green flame wall that shows its true size.
+- Status effects :: Every status in the game shows its own effect again.
+
+## Beta 4 · Build 1 | 2026-12-17
+A new look for the whole roster: how champions move, how their spells look and how they sound when they land.
+- Animation :: Every champion moves with new detail: Iago's legs hold the line he walks while his hull turns, Slagathor's jaw, neck, hips and tail follow his bites, rolls and charges, and Kallizk's summons turn properly.
+- Spell effects :: Shots leave from the hand, mouth or weapon that throws them, fly with their own look and land with their own impact: José's warm wax, Karabasan's claws, Dagger's black water, Malakor's flame, the Swarm's insects and more.
+- Sound :: Spell sounds start where the spell is and stop when it is cancelled.
+- Fights :: Shields, floor residue and contact cues read more clearly in a crowded fight. The rules of the fight are unchanged.
+
+## Beta 3 · Build 11 | 2026-12-16
+Omnis, the Cosmic Archivist, joins the roster.
+- Omnis :: A new champion: a void mage with a three-star combo, a portal triangle his allies can use, a comet shower, a rooting orb and a black hole that swallows shots. He has his own sounds and icons. Pick him from the roster. When he falls his stacked power is gone, and a black hole he opened stays and still collapses.
+- First fight :: The first fight of a session no longer freezes for half a second as it starts.
+- Iago :: His ability buttons show his own icons.
+- Practice bot :: The bot playing the Apparition now fights properly from inside a possessed body.
+- Slagathor :: Killed just after a roll, he no longer lies rolled over and floating.
+
+## Beta 3 · Build 10 | 2026-12-15
+Shorter fights and Slagathor on two legs.
+- Fights :: Fights are shorter: basic attacks no longer win back health, healing orbs heal less (25 and 12), and every champion has 10% less health.
+- Slagathor :: He stands on two legs now, like the battle film: a new body, his own clips, and a round body that is hit where you see him. His bites reach as far as before.
+- Iago :: His legs keep to the way he walks and stop flipping between walking forward and backing up.
+- Line of sight :: Low cover no longer darkens the floor behind it.
+- The Swarm :: As he is hurt his insects thin out the right way round, keeping their colour.
+- Sequoia :: His blows leave amber sap stains on whoever he hits.
+- Tournament :: The whole roster plays now; a team left without an opponent gets a free pass to round two. Faces on the board stay square at every size, on a plain dark background.
+
+## Beta 3 · Build 9 | 2026-12-15
+Sequoia joins the roster, effects that suit each champion, a calmer Iago and an interface dressed for whoever is on screen.
+- Sequoia :: The treant can be picked: he takes blows meant for his allies, slows with sap and grows back once from his seed.
+- Effects :: Each champion's sparks, dust and smoke now come from what he is made of: Malakor's fell fire is back, the others lose the shared fire and smoke, and footsteps sound and look like their feet.
+- The Swarm :: His S-Strike shows its whole S as one band before the cast, and his bursts are goo and insects instead of a ring of chips.
+- Iago :: His upper body and legs turn much slower, like a heavy machine.
+- Interface :: In a fight the menus and bars wear the look of the champion you play or watch.
+- Deaths :: Every champion has his own fall.
+- Arenas :: The Gallery, the Crossing and the Crucible get cover of their own theme.
+
+## Beta 3 · Build 8 | 2026-12-15
+Release balance, a slower and more deliberate fight, deaths of their own and a battle film to open the game.
+- Battle film :: A short anime battle of the champions plays after the studio logo. Any key or click skips it.
+- Rally :: A basic attack that lands wins back up to a third of the damage you took in the last two seconds, shown pale on your health bar. A miss ends it.
+- Speed classes :: Swift champions (Dagger, Vesper, the Swarm, the Apparition) walk faster and strike a little lighter; heavy ones (Slagathor, Obtas, Iago, José) walk slower, wind up longer and hit harder.
+- Health :: Every champion's health is tuned on its own instead of one flat raise.
+- Release balance :: Espechron's damage is doubled. Iago hits a third harder, and bots now use his Plasma Beam. Karabasan's Nightmare comes only from his third Dreamline and hurts less. Kallizk's plague comes only from his third bolt, and Necrotic Blast hits for 18. The Apparition fades slower outside a host, half of his damage feeds his timer, his wail hits harder and flies faster, and his ward stuns.
+- Healing orbs :: They first appear at 0:45. Bots rest a second between attacks.
+- Deaths :: Every champion dies in a way of his own; Dagger turns to a blood statue that breaks into a pool that splashes whoever stands close.
+- Marks on bodies :: Fire chars, acid and bile etch, blood spatters from the side it came from, and frost settles on the champion hit, then fades slowly over the round.
+- Iago :: His legs walk on their own under his upper body, which turns to the aim like a turret instead of spinning round.
+- Slagathor's bite :: His own round worm maw snaps shut on the bite.
+- Lettering :: The game's lettering is new: Pirata One for headings and Alegreya Sans for text.
+
+## Beta 3 · Build 7 | 2026-12-15
+The Swarm joins, fire that burns, and sculpted spell props.
+- The Swarm :: The insect swarm champion can be picked: crawlers, maggots and nests, a body of thousands of insects, its own look and sounds.
+- Fire :: Rings of fire and burning ground are filled with hundreds of flames, big fireballs explode, and lightning branches sharply. Spell areas get glowing crack sigils.
+- Sculpted spell props :: Kallizk's and Karabasan's hands, Espechron's stones, José's candles, censer and sacred heart, Dolor's church candles, Stitch's needles and yarn ball, Slagathor's jaws and Kallizk's gravestone are real models now.
+- Vesper's raven :: It sits crouched on his shoulder, flinches at his shots, caws and hops with his spells and flies up when he is stunned. Vesper, Dolor, José and Espechron walk upright and breathe when idle.
+- Crazy Santa :: A new body that moves with every attack, holding his real guns in both hands.
+- Your champion :: The start screen shows a champion of your own with a bigger logo, each Roster page wears its champion's look, and Choose makes them yours.
+
+## Beta 3 · Build 6 | 2026-12-15
+New cover in the arenas and area spells you can read from their whole area.
+- Arenas :: The Pit, Gallery, Crossing and Crucible get new statues, chain pillars and stumps inside the walls, so fewer long open shots and fighters start a duel out of each other's sight. Walls, spawns and orbs stay where they were.
+- The Pit's own props :: Its breakable cover is now a gibbet and a chopping block, with a guillotine standing by.
+- The Pit's sudden death :: The stands are packed with prisoners in guillotines. When the clock runs out the blades fall in a wave and blood pours over the wall into the closing flood, which is deeper and glossier. Looks only: the closing works as before.
+- Area spells :: Kallizk's hands are skeletal arms bursting up across the whole area, Karabasan's pool has shadow arms, José's candles and smoke and Dolor's candles are real, Iago's rain splashes all over its circle, Espechron's lifts tear stones free, liquid pools bubble and heave at their true edge, and the Apparition's ward is ghosts circling the body.
+- Hits and casts :: Every champion's casts and hits get sparks, a glowing core and a wisp that lingers, on Medium and High.
+
+## Beta 3 · Build 5 | 2026-12-15
+Spells that show where they hit, a richer tournament and a calmer Iago.
+- Spell effects :: The newer champions' spells and every area spell are redrawn to the standard of the rest: feathers, smoke, fire and dust fill the real area instead of plain circles and blobs.
+- Tournament board :: A vertical bracket with each team's faces, a draw that fills the slots one by one, Spectate or Simulate for bot matches, and Give up to start a new tournament.
+- Roster :: Each champion's page shows a still picture of their face; click it to turn the 3D figure by dragging. It no longer follows your mouse.
+- Iago walking sideways :: His legs keep one side when you walk across your aim, instead of swinging round and back.
+- Champion select :: Two roles on a card fit on small screens.
+
+## Beta 3 · Build 4 | 2026-12-15
+Every champion gets their own interface look, and attacks keep their speed.
+- Champion interface looks :: The menus and the fight interface wear the look of the champion you play, from your own painted plates for all fourteen. Settings > Gameplay > Interface look switches it.
+- Cleaner interface :: One set of colours, text sizes and team colours across every screen, and fighters' names no longer show behind the menus.
+- Attacks at full speed :: Some of José's and Obtas's attacks played a quarter slower than their timing. They now match it.
+
+## Beta 3 · Build 3 | 2026-12-15
+José El Paladino joins, and fixes from Build 2.
+- José El Paladino :: The Sacred Heart paladin can be picked: sword and shield, a spinning third strike, two jumps, a counter and a shield for his allies. He speaks Spanish, now and then.
+- Obtas's slam :: His release punch no longer sinks into the floor in his giant form.
+- Menus :: The Tournament screen's Back button sits where it does on every other screen, and arena names fit at 720p.
+
+## Beta 3 · Build 2 | 2026-12-15
+The four new champions can be picked.
+- Pick the new champions :: Vesper Rook, Sister Dolor, the Apparition and Iago are in champion select, quick fights, tournaments and bot lists. Build 1 showed them on the Roster but would not let you pick them.
+- Menus :: Single player and Multiplayer each lead to Quick match or Tournament; every menu has a Back button and the same layout.
+- Fighting stance, finished :: Karabasan's second basic attack and Obtas's release punch in his thin form get the fighting stance too.
+- Crazy Santa has a body :: The secret winter arena's surprise guest is drawn with his own model and weapons.
+
+## Beta 3 · Build 1 | 2026-12-15
+Four new champions on screen, healing orbs, tournaments, and weightier fights.
+- Four new champions :: Vesper Rook with his crow, Sister Dolor who turns into a demon, the Apparition who haunts other champions, and Iago the walking reactor can now be picked and played.
+- Dagger and Karabasan attack again :: Their attack animations had stopped playing. They swing, slash and step again.
+- Fighting stance :: Stitch, Dagger, Karabasan, Kallizk and Obtas attack from a lower, leaning-in stance with bent knees, like fighters.
+- Weightier spells :: Spells take longer to wind up and slow you while you cast, cooldowns are a little longer, and big spells and ultimates take longest. Fights reward timing over spamming.
+- Spells travel by what they are :: Bullets and blades fly fast, fireballs, globs and hooks fly slower, so you can see and dodge them.
+- Spells leave the hand :: Every shot and cast effect starts at the hand, weapon or mouth that makes it, not the middle of the body.
+- Healing orbs :: A Blood orb appears in the middle of every arena after 30 seconds, and each arena has its own way to take it: break it, walk over it, hold its circle or carry it unhurt. Two small orbs heal whoever takes them. No orbs in sudden death.
+- Longer fights :: Champions have more health, basic attacks hit a little lighter and bots pause between attack strings, so rounds last about twice as long.
+- Tournament mode :: Play a full bracket of 1v1, 2v2 or 3v3 against bots from the start screen, every champion at most once, up to the final. A new Brutal bot level for the hardest fights.
+- Fewer markers :: Settings > Controls > Spell markers: show aim and area markers only before the cast (the default), always, or never. Effects now show their true area, and the yellow inner ring of the closing arena is gone.
+- Better small spells :: Small spell effects fade out instead of crumbling into pixels.
+- Roster :: A page for every champion with every ability's numbers and what each effect does, with the champion turning in 3D.
+- Patch notes :: This page.
+- Menu music :: An ominous song plays on the menus and pauses when the game is not on screen.
+- F12 takes a picture :: Saved in Pictures\LOBRC and copied to the clipboard.
+- A secret winter arena :: Somewhere in the arena list there is a snowy stage with a surprise guest in sudden death.
+- Kallizk's caster floats :: His Spectral Mage hovers clearly above the floor.
+
+## Beta 2 · Build 5 | 2026-12-14
+Spell effects you can finally see, and fire that lights the arena.
+- Simulated effects draw :: Liquids, gases, flames and energy made by our own effects simulation were missing in the last builds. They now show in every fight.
+- Spells light their surroundings :: Fire and glowing spells cast real light on champions, the floor and walls on Medium and High, and the flames flicker steadily instead of popping.
+- Better fire :: Flames were simulated again with ragged bases, varied tongues and ember streaks, so they look like fire and not like a painted cone.
+- Swing trails :: Slagathor's and Dagger's strikes leave a short smear along the swing, so you can read where the blow went.
+- Burning arena edge :: When the arena closes in, flame tongues run along the closing edge of the Crossing.
+
+## Beta 2 · Build 4 | 2026-12-14
+Fixes for what Build 3 showed.
+- Crash fixed :: A knockback that interrupted a lunge or a charge (Malakor's demon leap, Obtas's ram, Espechron's dash strike) could crash a fight. It no longer does.
+- No more gliding :: Karabasan's attack steps and the Abomination's walk no longer slide over the floor.
+- Obtas keeps his body :: A defeated Obtas stays on the floor instead of vanishing, and his body bends better at the arms and wrists.
+- Obtas grows slower :: His Evolution meter fills more slowly, so his biggest shape is a reward for long fights.
+- One Abomination :: Kallizk has at most one Abomination at a time. A new one makes the older one crumble; the rest of his army stays.
+- Effects polish :: Many effects were tidied after looking at every one of them from the game camera.
+
+## Beta 2 · Build 3 | 2026-12-14
+Effects for every champion and much cleaner fight text.
+- Cleaner damage numbers :: You only see the numbers you deal and the damage you take. Fast hits merge into one number that counts up instead of a stack of small ones.
+- Status shown once :: A stun or slow shows once, on the health bar of whoever has it, instead of five times across the screen.
+- Fight log in the test arena only :: The scrolling list of who hit whom stays in the test arena and is gone from real matches.
+- New effects for every champion :: Liquid pools and splashes, impacts and cast bursts, gases and rings, energy comets and slashes for all eight champions.
+- Burning bodies :: Flames on a burning champion keep their shape and stay in front of the body.
+- Stun sparks :: A stunned champion shows sparks above the head.
+- Smoother attacks :: Dagger's and Karabasan's attack moves are back, and hips turn less sharply while walking.
+
+## Beta 2 · Build 2 | 2026-12-14
+Feet stay on the ground and heavy champions are harder to push.
+- No gliding :: Champions plant their feet while casting and take real steps while walking, pulled or pushed, so nobody slides across the floor.
+- Knockback by weight :: How far a push or knockback sends someone depends on the hitter's strength and the target's weight. Small champions fly farther, big ones barely move.
+- Obtas hits harder as he grows :: Obtas's knockbacks grow with his Evolution meter.
+- New fire :: Fire and smoke use new simulated animations with true colours.
+- Obtas's voice :: Obtas has a new voice line.
+- Smaller fangs :: Slagathor's bite fangs are about half their old size.
+
+## Beta 2 · Build 1 | 2026-12-14
+The start of Beta 2: blood that stays, fair hit boxes and a round clock.
+- Blood that sticks :: Blood and marks stick to the raised floor pieces, get smeared and carried as footprints, and splash according to how hard and from where the blow came.
+- Hit outline :: Champions are hit on an outline across the shoulders that turns with them, so what you see is what gets hit.
+- Round clock :: A round lasts 2 minutes. Then the arena closes in over 60 seconds to a last ring that hurts more and more, and healing there is halved. Each arena closes in its own style.
+- Simulated fire and smoke :: Fire and smoke are animations made by our own simulation instead of flat pictures.
+
+## Beta 1 · Build 6 | 2026-12-14
+Espechron joins the fight.
+- Espechron, the Soulless Child :: A ranged caster with floating shards, finger beams, lifts and a pull. He can be picked and is marked unfinished.
+- Knockbacks you can see :: Every champion stumbles from a knockback, or hops, lands and gets up from a big one.
+- Fixes :: Your friend's pick is kept after a rematch, Kallizk's cloak stays above the floor, and restored pillars no longer turn invisible.
+
+## Beta 1 · Build 5 | 2026-12-14
+Obtas joins the fight, and team matches with a friend.
+- Obtas :: A bruiser who grows through four shapes as his Evolution meter fills. He can be picked and is marked unfinished.
+- Team matches with a friend :: Host a lobby, your friend joins and picks a champion, and you play 2v2 or 3v3 with bots filling the other seats. The host picks size, sides and arena; the friend votes.
+- Kallizk's escape :: His Space bursts him into bone pieces that build him back from the feet up.
+- Malakor's wounds :: His cloak tears and his demon hide burns as he takes damage, and his blood turns to soot.
+- New title and logo :: A new painting of the champions on the title screen and the game's logo on the start menu.
+
+## Beta 1 · Build 4 | 2026-12-13
+Malakor joins the fight.
+- Malakor :: A burn mage who can make a deal and become a demon. Both forms can be played; he is marked unfinished.
+- Loading screen :: The title painting is the loading screen. The menu no longer flashes before it.
+- Multiplayer freeze fixed :: The game leaves exclusive full screen before hosting or joining, so the Windows network question cannot hide behind it and freeze the game.
+
+## Beta 1 · Build 3 | 2026-12-13
+A title screen and cleaned-up settings.
+- Title screen :: After the studio intro the game shows its title painting with "Press any key".
+- Settings tidied :: One Gore setting instead of two, Aim preview moved to Controls, and Frame limit is greyed out while vertical sync is on.
+
+## Beta 1 · Build 2 | 2026-12-13
+A sharp picture at your screen's own resolution.
+- Full resolution :: The game sets the window and the picture size together, so it no longer starts as a small blurry 1280 x 720 picture.
+- Resolution setting :: Settings offers Native, the sharpest, and up to three smaller sizes if the game runs slowly.
+- Fair camera :: Every match uses one of three camera framings; the free camera tools work only in the test arena.
+
+## Beta 1 · Build 1 | 2026-12-13
+Builds get beta names.
+- Beta names :: Builds are now called "Beta 1 · Build 1" and so on, in the corner of the screen, the window title and the setup file.
+- Cleanup :: Old unused parts of the game were removed.
+
+## 0.9.8 | 2026-12-13
+Arenas are prepared while you pick.
+- Faster fight starts :: The chosen arena is built behind the menu, so changing arenas and starting a fight no longer stutter.
+- Karabasan's link line :: The line from his hand follows him while he strafes.
+
+## 0.9.7 | 2026-12-13
+Footwork and fixes.
+- Footwork :: In Dagger's cross, Kallizk's throws and Karabasan's Dreamline one foot stays planted while the other steps, and knees only bend the way knees do.
+- Slagathor's head :: His head no longer passes through a target up close.
+- Kallizk's wounds :: His deepest tears read clearly at full damage.
+
+## 0.9.6 | 2026-12-13
+All four arenas dressed.
+- Three new arena looks :: The Gallery (a ruined cathedral), the Crossing (an execution courtyard) and the Crucible (an overgrown ossuary), each with its own lighting, fires and breakable pillars.
+- Faster later fights :: Champions are built behind the menu, so fights after the first start without a hitch.
+- Stitch's slaps :: His first slap reaches from the hips and lands where it hits.
+
+## 0.9.5 | 2026-12-13
+A new start screen and much more.
+- Start screen :: Single player (1v1, 2v2 or 3v3 with bots), Multiplayer and Test arena, with a match menu.
+- Interface pass :: Easier to read, new headings, painted buttons, switches and sliders, and portraits made from the 3D models.
+- Cloth that moves :: Kallizk's cloak, Dagger's gown and hair and Karabasan's mane fold and swing on their own.
+- Champion sizes :: Stitch, Slagathor and Dagger have new sizes that match each other.
+- Marker settings :: Team glow, marker opacity and marker colour can be set, with softer defaults.
+- Better bots :: Sparring bots were reworked, and close-range bots chase throwers.
+- Pace and damage :: The pace of every fight and the first damage balance were adjusted.
+
+## 0.9.4 | 2026-12-12
+The clean pass.
+- The Pit looks deeper :: Better floor relief, real shadows on High and a darker floor where you cannot see.
+- Weighted impacts :: Shots land with impacts in the shooter's colours and material.
+- Varied strikes :: Every swing of a combo plays a slightly different take.
+- Pick your own champion :: In a friend match each player picks a champion.
+
+## 0.9.3 | 2026-12-12
+Karabasan can be played.
+- Karabasan :: The sleep demon can be picked, marked unfinished, in his matte ink look.
+
+## 0.9.2 | 2026-12-12
+Karabasan on screen.
+- Karabasan's body and powers :: His model, moves, links, fog, the wave, Nightmare eyes and the sleep moon, with his own sounds and icons.
+
+## 0.9.1 | 2026-12-12
+A farther camera.
+- Camera :: The camera sits 12% farther away by default, so you see more of the arena.
+
+## 0.9.0 | 2026-12-12
+A heavier rhythm and the first real arena.
+- Slower, heavier fights :: Abilities take longer and hit harder, like a souls-like game.
+- The Pit :: The first real arena, with lighting, haze and walls that cut away around fighters.
+- New moves :: Redone animations for all four champions, new projectiles and a flinch when hit.
+- Sound :: Remastered sounds, placed by where they happen on screen.
+- Pillars crumble :: Pillars break in stages, unseen enemies fade out and low cover never hides anyone.
+
+## 0.8.6 | 2026-12-12
+Effects for every champion.
+- Designed effects :: All four champions have their own designed ability effects, and Dagger and the undead leave residue.
+
+## 0.8.5 | 2026-12-12
+Dagger and Kallizk can be played.
+- Dagger and Kallizk :: Both can be picked, marked unfinished; Kallizk brings his summoned undead.
+- Damage you can see :: Every champion shows wear and wounds as health drops and leaves residue and marks on the arena.
+- Slagathor's sounds :: Slagathor has his own sounds.
+- Studio intro :: A short studio sting at start.
+
+## 0.8.3 | 2026-12-11
+The painted interface.
+- Butcher's rite :: Bone, stitched leather and brass on the health and energy bars, ability slots, score plate, menus and champion select.
+- Easier to read :: Taller energy bar with a bead at each full bar, larger EX marks over E and R, and no tiny text.
+
+## 0.8.2 | 2026-12-11
+The Stitch build.
+- Death Thread :: E pulls Stitch to whatever it hits, and he can walk sideways and jump while pulled.
+- Reverse Thread :: The stun-and-drag pull is now the one-bar EX version of E.
+- Slower basic attacks :: Stitch's slaps take a little longer.
+- Needlework :: R is a rain of needles.
+- Only your own aim :: You see only your own aim marker.
+
+## 0.8.1 | 2026-12-11
+What you see is what is hit.
+- Slagathor's long body :: He is drawn and hit along his long body and turns toward the cursor at his own pace.
+- Stitch's slaps :: Stitch's basic attack is three open-handed slaps, with a new relaxed idle, walk and run.
+
+## 0.8.0 | 2026-12-11
+Slagathor's new tricks.
+- Glue Spit :: Lands at the cursor and leaves a sticky puddle that slows.
+- Poison bonus :: Bite and Gullet Ram hurt a poisoned enemy more.
+- Bigger Slagathor :: He is drawn 1.3 times as big, with a new six-legged body and smoother moves.
+
+## 0.7.2 | 2026-12-11
+Slagathor moves calmly.
+- Real steps :: His feet stand on the ground and take real steps, and his body follows the aim head first instead of snapping.
+
+## 0.7.1 | 2026-12-11
+Bots play Slagathor.
+- Bot champion :: The bot can play Stitch or Slagathor, on either side.
+
+## 0.7.0 | 2026-12-11
+Slagathor joins the fight.
+- Slagathor, the Wormdog :: All nine of his abilities, with his model, moves and icons.
+- New statuses :: Poison, anti-heal and untargetable (underground).
+- EX pictures :: While Shift is held, E and R show the EX abilities.
+
+## 0.6.1 | 2026-12-11
+More test floors.
+- New floors :: "Small duel" and "Wide" test floors, each with a wall, a breakable pillar and a pushable crate.
+- Spring Fist :: The charged punch touches crates exactly where its preview shows.
+
+## 0.6.0 | 2026-12-11
+Fight a bot.
+- Fight a bot :: Stitch against Stitch in rounds, on Easy, Normal or Hard, without a network.
+- Play a friend :: A Copy invitation button and clearer help when a connection does not answer.
+- Training dummy :: The dummy can be immune to hits or to stuns and can start elsewhere.
+
+## 0.5.1 | 2026-12-10
+Quicker friend matches.
+- Remembers your friend :: Play a friend remembers the last address, port and delay, so next time it is just Host or Connect.
+- Tidier tools :: Switches say On or Off and sliders line up.
+
+## 0.5.0 | 2026-12-10
+New menus.
+- Menus :: A menu on Esc with Play, your champion, training tools, Settings in four groups and Quit, and a controls card on first start.
+- Keyboard everywhere :: Arrow keys, Tab and Enter work in every menu.
+- Double Stitch :: Moved to Shift + R.
+
+## 0.4.3 | 2026-12-10
+More sounds.
+- Sounds :: 13 more sounds, and the ultimate's whirl loops without a seam.
+
+## 0.4.2 | 2026-12-10
+New sounds.
+- Sounds :: Nine new sounds, and combat sounds vary slightly in pitch.
+
+## 0.4.1 | 2026-12-10
+Version on screen.
+- Version label :: The build's name is always in the bottom right corner, so two players can tell which build each has.
+
+## 0.4.0 | 2026-12-10
+New fight screen and play with a friend.
+- New HUD :: A new heads-up display for health, energy and abilities.
+- Play a friend :: Host or join a 1v1 over the network.
+
+## 0.3.1 | 2026-12-10
+Easier updates.
+- Installer :: Installing over an older version works, and a desktop shortcut always starts the latest build.
+
+## 0.3.0 | 2026-12-10
+Stitch moves.
+- Animations :: Walking and running swing the arms, the combo is three different moves, and jump, guard, cast, throw, hit and defeat have their own moves.
+- Smooth turning :: Turning is smooth instead of stepping.
+
+## 0.2.0 | 2026-12-10
+The first build you played.
+- Clearer hits :: Heavy hits no longer hide the target, and the right wall is lit.
+
+## 0.1.0 | 2026-12-10
+The first build.
+- Stitch in the test arena :: Stitch with all nine abilities against a training dummy, with walls, cover that breaks and crates that slide.
