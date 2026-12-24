@@ -4,6 +4,33 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 5 · Build 6 | 2026-12-24
+A second real place for your Runs, Tallow Fen. What a Run offers you stands in the world, and the Chalice opens new things step by step.
+- Tallow Fen :: Stitch's home is one large bog now, grown anew each time: ways cut through black peat, plank roads, drying yards, tallow kettles and the dolls' turf huts. A new Run begins here or in Lohrmere. The red yarn runs along the ways that lead on.
+- Tallow Fen's creatures :: The Rag Crow, the Bog Doll and the Snag Weaver have new moves of their own, and Mother Hesk changes how she fights at half health.
+- Four more homes :: The Maw Fen, Holme, the Fester Reach and the Scorched Front have ground, walls, light and mist of their own, with a stranded raft, a fallen sphinx, stacked logs and a broken pine to hide behind.
+- Boss spells :: Marshal Grieve, Mother Hesk, Halden Mourne, Vael Chron and Absolom Grin fight with real fire, earth, thread, souls and barbed wire.
+- Enemies :: 58 enemies and bosses stand, walk and strike more like people: no arms through their own clothes, no flickering hands, no floating feet.
+- Obtas :: His shoulders are round and his arms hang at his sides, however big he has grown.
+- No more outlines :: The coloured shadows under shots, the rings under feet and the blue and red edges are gone. Health bars show who is on your side. Whoever your mouse is on gets a soft light, which you can turn off under Settings.
+- Margrave Prollogue :: The master of Lohrmere strikes with real ink. It tears into strings, splashes and leaves blots on the floor.
+- The raft :: Behind the boss of Tallow Fen a raft waits. Step on with your whole team and it glides out over the black water to the next place.
+- Choices on pedestals :: On grown ground every spell stands on a pedestal of its own. Click one to read what it does, then choose it or walk away. Nothing covers your screen and the walk never stops.
+- The Blacksmith :: He sells round his anvil and burns what you want to forget in his fire. Your spell book lies open on a lectern beside him.
+- The spell book :: One book shows every spell you carry, ordinary and extra, with your bar below it.
+- Niles S. Wilde :: A small guide made of light. He climbs out of a basin of blood the first time you meet something new, says what it is, and has very little patience.
+- The Chalice :: Blood you bring home fills it. Every full Chalice is a level that opens something: new champions, more Blood, and Kept Blood, which saves a part of it when your team dies.
+- A new save :: It starts with three champions of its own. Each Run shows you one or two new faces and new things until you know them all. Saves you already have keep everyone and everything.
+- The Ferryman :: A new save meets him once it has lost three Runs. He waits behind each of the first five bosses, then less and less often, in the end behind every tenth. He tells you when he comes again.
+- Ay-Ber :: The new training dummy. He is tied to his stake another way every time, and he has something to say about being hit.
+- Energy in a Run :: You see your energy fill from the first fight on, not only once you carry a spell that costs it.
+- Fear :: Champions who flee in fear or are dragged by a pull run or stumble on their own feet and no longer slide.
+- Energy from groups :: One spell gives at most half a bar of energy. The first enemy it hits pays in full, each further one a quarter.
+- Hits you can feel :: Enemies and champions lean away from every blow, bits fly from where it lands, and every hit is heard. Shots and spells too.
+- No more team colours :: The coloured shadows, rings and outlines are gone from everybody. Health bars tell friend from foe, and whoever is under your mouse gets a soft light. You can switch that off in Settings.
+- Follow camera :: The camera that follows from behind starts right behind you in every round, room and restart, and your mouse no longer gets stuck.
+- Allies :: Allies no longer stay behind on the way: Squid Verne pulls in his anchor after a fight, and long bodies make room.
+
 ## Beta 5 · Build 5 | 2026-12-24
 A Run begins in a real place, the drowned graveyard of Lohrmere, and three new champions arrive.
 - Lohrmere :: The first part of every new Run is one large graveyard instead of single rooms, grown anew each time: winding ways, clearings, burial yards and boards over black ink. A way closes behind you once you are through, so there is nothing to walk back for.
@@ -56,12 +83,12 @@ Runs go on for as long as your team lives, and every enemy fights in its own way
 ## Beta 5 · Build 3 | 2026-12-23
 A slimmer fight screen, real running dashes and weapons held the way real people hold them.
 - Fight screen :: Health and energy share one slim bar. An oval on each side fills and lights up with one half of your energy, and glows quietly when it is full.
-- Own bars for everybody :: The twelve newer champions, from Squid Verne to Mr. John California, have their own bars, buttons and windows now.
-- Dashes :: Dagger, Obtas, Espechron, Pester Gordon, Bill del'Holme, Mr. John California, Beauty and Malakor's demon really run when they dash. They used to slide along in one pose.
+- Own bars for everybody :: The twelve newer champions, from Squid Verne to John California, have their own bars, buttons and windows now.
+- Dashes :: Dagger, Obtas, Espechron, Pester Gordon, Bill del'Holme, John California, Beauty and Malakor's demon really run when they dash. They used to slide along in one pose.
 - Stitch :: Every spell of his is made of his own wool. Spring Fist is a real spring, his counter winds him into a ball of yarn, and in his ultimate he comes undone: only his head and his hands stay. Who he ties up is wrapped in thread, and small threads stay on the arena floor.
 - Weapons in hand :: Bill holds his axe, Brine his swordfish and Vesper his pistol the way real people hold things that heavy. Fourteen more champions, from Stitch to Velvet Calibre, move their arms from the shoulder, without jerks or bent hands.
 - Guns :: The shots of Vesper, Velvet Calibre and Iago leave from the end of the barrel, and Velvet's wrist guns point at whoever she shoots.
-- Arms :: Mr. John California lets his arms hang instead of holding them away from his body, and Gulvara and Velvet no longer snap back after a blow.
+- Arms :: John California lets his arms hang instead of holding them away from his body, and Gulvara and Velvet no longer snap back after a blow.
 - Better versions :: You can have two on your bar at a time. Put one away and its normal spell is back on the same key at once, for free.
 - Ground spells :: Strong ones are smaller and easier to walk out of. Healing and weak ones are bigger. The uneven edge now shows exactly how far they hit.
 - Marks on the ground :: Fire scorches the arena floor and glows until it cools. Ink, slime and blood splash over it, acid eats holes, heavy slams crack it and frost melts. No two marks look the same, and they stay for the whole match.
@@ -77,7 +104,7 @@ A slimmer fight screen, real running dashes and weapons held the way real people
 
 ## Beta 5 · Build 2 | 2026-12-22
 Meet six new champions and walk like a real person.
-- Six new champions :: Sir Flan-Boyant rides, Brine Kessler hauls, Gulvara, Velvet Calibre, Bill del'Holme and Mr. John California join the roster. Each has seven spells and two extra ones to find in a Run.
+- Six new champions :: Sir Flan-Boyant rides, Brine Kessler hauls, Gulvara, Velvet Calibre, Bill del'Holme and John California join the roster. Each has seven spells and two extra ones to find in a Run.
 - Six new homelands :: Start a Run in Marseille, Gallowmere, Maw Fen, Vael Morrow, Holme or California. Each has its own enemies and a boss.
 - Walking :: Champions step, bend their knees and turn their hips like real people. Heavy ones walk slower, light ones faster. Obtas slows down a little as he grows.
 - Close hits :: Swings land and recover on a new timing. When two close hits meet, neither lands.
