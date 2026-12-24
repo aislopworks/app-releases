@@ -4,6 +4,42 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 5 · Build 8 | 2026-12-24
+Wide ground to explore instead of narrow ways, the Lake of Lacquer, a Ferryman with a boat for every mood, and somebody who sells your friends back to you.
+- Wide ground :: The places of a Run are nearly twice as large and open into each other. Roam, try another route, go back for more Blood. Somewhere on the way lies a place past which there is no return, and nobody tells you where.
+- Edges you can trust :: You are stopped where the edge of the ground looks to be, and you no longer get caught on corners when you run along it.
+- The Blood's own place :: The basin where a Run gives you Blood stands in a cistern with a beating heart now, or beside a press that turns by itself.
+- Under a roof :: Go into Lohrmere's crypts, skinning houses and cellars, or the dolls' root cellars and turf houses in Tallow Fen, and the land outside is gone but for what a door or a window lets you see. The door shuts behind the last of you, and another opens further on once the guards are dead. Look through the gap in a closed window, or climb down where the graves fell in.
+- The gambling den :: The house of the bone darts lies behind a low door in a mound now, with a wheel as wide as two men are tall. Behind the red door is the pawn room, and what the losers left in it.
+- Whose turn is it :: Somebody in black leather hangs upside down on a stake early in a Run and calls you over. Cut Ay-Ber loose and he goes home with you, to be beaten in the hub from then on.
+- While you wait :: Your own stamp is made on the stone while a place gets ready: blood runs out from the chalice, and your marks are pressed in. Somebody who lives there keeps you company, and there is a tip to read.
+- The Blacksmith at work :: Toga has his own place in a Run now. He hammers at his anvil, the fire burns in a giant's helmet, and round him stand hammers with names and the graves of burned spells.
+- Snow on the lake :: Dagger's home is one wide map now: red lacquered bridges, red leaves in the snow, a high cold moon and a barge that carries you out. The masks and the lanterns still lie where the girls left them.
+- Who waits on the lake :: The Drowned Villager, the Reed Wraith and the Unfinished Doll each fight in a way of their own, and Lady Kagehime strikes with her lake: black lacquer with gold in it, carved masks that sing, a fan and hairpins.
+- Mixed company :: Every group of enemies has a tough one, a close fighter, one that shoots and one that roots or drags you. Somebody in it is always from another homeland.
+- Heavy hits break them :: Hit an enemy hard in a short time and it loses the attack it is winding up and stands open for a moment. Bosses take a good deal more. Champions keep their feet.
+- A little slower :: Enemies take more time to wind up and to recover, so you can read a blow before it lands.
+- One kind of map :: Every Run grows on the new wide maps, so there is no route to pick any more. A small map stays on the screen, and M opens the large one.
+- Turning camera :: It stays right on you now instead of drifting off near walls. While its key is on, the mouse also tilts the view a little, and the wheel brings it nearer. As a toggle it stays on until you press it again.
+- Menus :: The stamp on the big buttons goes when your mouse leaves them. The Controls card has its stone background back, and you see the caret where you type. From the save files you can go back to the title or quit.
+- Rare prey :: In every act one kind of enemy is rare and carries far more Blood. A drop of blood hangs at its health bar.
+- Quick is worth it :: The faster you beat a boss, the more Blood it pays. A fuse under your Blood burns down with it, and rests while you choose.
+- A fallen friend :: Nobody gets up for free any more. When the fight is over a pale light blinks beside the body, and Fughia Ronha, who died because he never slept, names his price. Or wait until the boss is beaten. That is for your friends. When you die yourself, the Run is over.
+- On their own feet :: Enemies and bosses no longer slide over the floor. They step back, turn and walk on like something with weight.
+- Ready when you are :: Loading now prepares everything that can turn up in a place, down to the effects, and shows how far it really is, so the first fight should not stutter.
+- Corrado de Vileiria :: The Ferryman is somebody now, and sure that he saves everybody. Each time he stayed away he comes back with another boat. There are 19 of them, from planks and barrels to gold.
+- The wall of faces :: Where a way stays shut until you have chosen, two hundred faces tell you to make up your mind.
+- Spell markers :: They have a new look, and you pick one under Settings: Shade, Strewn or Carved. The outer edge is still exactly where a spell hits.
+- Thirteen more homes :: The Drowned Crown lies on the floor of the sea, Gallowmere is a harbour in the rain, Vael Morrow a palace over its own foundry, California a beach in the last hour of the day, Marseille a tourney ground in a marsh, and San Juan de los Cenotes a mission town over hollow ground. Vesperhallow is a city of theatres on black canals, the Holdline Exchange an office without an end, the Glassburn a battlefield of dark glass, the Twilight Stages of Esp a burnt theatre, the Mercy Wards a palace that became a hospital, the Sirkus a fairground nobody came to take down, and Ysca rafts of living shell on a sea as blue as ink. Every home has about sixteen more things in it, so you hardly see the same one twice.
+- Marseille's tourney yard :: The Peasant Spearman, the Marsh Cultist and the Marsh Guard fight like themselves now, and so does Lady Ysolde.
+- Sleepers, actors, clerks and the drowned :: The enemies of the Undersleep, Vesperhallow, the Holdline Exchange, Gallowmere, Vael Morrow, Holme and the Maw Fen have attacks of their own, bosses included. With them every home in the game has.
+- Shots and blows :: What ordinary enemies throw and strike with in fourteen homes is made of what their home is made of: live rounds and barbed wire at the Front, hands that clap out of the boards in the Twilight Stages, glass that tears open in the Glassburn.
+- California's crowd :: The Beach Brawler and the Shark Floatie have three attacks each now, and the Boardwalk Boss four before half health and four after it, bat included.
+- Big spells :: The area spells of eighteen champions, Dagger's scream, Iago's rebuild, Pester Gordon's waltz and Malakor's change burst out of the floor in what each of them is made of.
+- Boss spells :: The Grafter, the Nacre Sovereign, Madame Eleven, Ner'Dhaan, Morvaine, Vorrask, Mister Ferro, the Drowned Shelf Leviathan, Lady Ysolde, the Boardwalk Boss, Duchess Ilse Morrow, the Hollow Elder and the Brood Mother Sphinx fight with what they and their homes are made of, from living bone and steel wire to shell, pearls and copies of everything.
+- Rivals below :: From a dead end high up in Lohrmere, Tallow Fen, Nine Shafts or the Lake of Lacquer, or from the back window of a house, you may see another team walk past far below you.
+- Your team :: Two teammates no longer block each other in a narrow place.
+
 ## Beta 5 · Build 7 | 2026-12-24
 Down into Nine Shafts, the flooded mine where Slagathor was kept. Every kill pays Blood, and a house beside the road takes bets.
 - Nine Shafts :: Slagathor's home is one large mine now, grown anew each time: blasted rock and timbered walls, rails over black water, pumps, kennels and the rooms where he was put together. Lamps, carts, kegs and racks break.
