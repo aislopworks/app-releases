@@ -4,6 +4,20 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 5 · Build 7 | 2026-12-24
+Down into Nine Shafts, the flooded mine where Slagathor was kept. Every kill pays Blood, and a house beside the road takes bets.
+- Nine Shafts :: Slagathor's home is one large mine now, grown anew each time: blasted rock and timbered walls, rails over black water, pumps, kennels and the rooms where he was put together. Lamps, carts, kegs and racks break.
+- Who works down there :: The Shaft Skitterer, the Stitch-Cur and the Lantern Thrall each have attacks of their own, and Doctor Vogel puts his careful hands away at half health.
+- The lift :: You ride into the mine with your whole team, and behind the boss another lift takes you deeper.
+- Below the map :: Some lifts lead down into a small maze and come up again further on. Nobody tells you which, and one or two of them are a joke.
+- Blood from kills :: Every enemy pays Blood the moment it falls, a boss most of all, and a champion of another team gives up everything they carry. Your team shares it.
+- The line of Blood :: It runs along the top of the fight and fills as you kill. How much you can carry grows with your Chalice.
+- Boss bars :: A boss has a bar of its own with a stone where it changes how it fights.
+- The house by the road :: Throw three bones at a turning wheel for a share of your health. Or go through the red door: you come out whole, with a curse you have to find out about yourself.
+- Curses and boons :: Seven curses, each with something good and something bad. A boon has only the good half. They hang in the corner of your screen and stay for the whole Run.
+- They talk :: The Blacksmith, the Ferryman, the dealer and the others have a great deal to say. What you hear depends on your save and on what you have done.
+- Kept Blood :: It opens at Chalice level 15 now and saves at most 30 percent when your team dies. Saves that have it already keep it.
+
 ## Beta 5 · Build 6 | 2026-12-24
 A second real place for your Runs, Tallow Fen. What a Run offers you stands in the world, and the Chalice opens new things step by step.
 - Tallow Fen :: Stitch's home is one large bog now, grown anew each time: ways cut through black peat, plank roads, drying yards, tallow kettles and the dolls' turf huts. A new Run begins here or in Lohrmere. The red yarn runs along the ways that lead on.
