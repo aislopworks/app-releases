@@ -4,6 +4,27 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 5 · Build 5 | 2026-12-24
+A Run begins in a real place, the drowned graveyard of Lohrmere, and three new champions arrive.
+- Lohrmere :: The first part of every new Run is one large graveyard instead of single rooms, grown anew each time: winding ways, clearings, burial yards and boards over black ink. A way closes behind you once you are through, so there is nothing to walk back for.
+- The way on :: Behind the boss of Lohrmere lies a stone slab on chains. Step on with your whole team and it carries you down to the next place, with no loading page in between.
+- Kallizk's introduction :: He wakes beside the fallen belfry of Lohrmere and walks to both lessons and his nemesis, with no loading in between.
+- Sleeping enemies :: In Lohrmere enemies lie in groups and wake when you come near.
+- The crypt :: In about half of the graveyards a gate leads under the earth. You cannot see what is inside until you are in.
+- Things that break :: Jars, crates, coffins, lamps and headstones fly apart, and the pieces tumble, float or sink. Heaps of books and tombs give cover until the fight breaks them.
+- What a fight leaves :: Blood, burns, ink, ice and cracks stay on the ground of a Run until you go on. Grass burns, withers or is pressed flat.
+- Lohrmere's dead :: The graveyard's three enemies and Margrave Prollogue have new bodies and attacks of their own. Every blow of the old knight comes twice, a lady's shadow strikes before she does, and the Margrave reads slowly until he has seen how many pages are left.
+- Wounded enemies :: Enemies and bosses show where you hit them and lose what they are made of: blood, oil, ink, splinters or rags. They fall the way your last blow sends them.
+- Hard blows :: A hard blow knocks a rag, a chip of armour or a tuft off a champion.
+- Sambucus Nigra :: A botanist who died in his grove and lives on in it. His seeds heal your team or poison the others, and every cast that lands makes the next ones stronger.
+- Sargent Steve :: A veteran with a homemade rifle. He marks an enemy for the whole team to see through walls, jams their spells and calls in bombs.
+- Vorrel, The Misgrown :: Sewn together from the dead, with one great arm that reaches far. He cuts off healing and punishes whoever stays close.
+- The Scorched Front :: Sargent Steve's home joins the Run: a trench crossroads with a burnt-out tank, three enemies of its own and Marshal Grieve, who tells the guns where to fire.
+- The Fester Reach :: Vorrel's home joins the Run: a drowned fen with a leaning chapel and an operating table, three enemies of its own and Halden Mourne, a surgeon who opens himself at half health.
+- Deep in a Run :: Enemies stop getting stronger at level 15. From level 4 on more of them come at once, a few more on every level. Teams of three meet more enemies from the start, and their bosses last longer.
+- Menus in a Run :: Rewards, the Blacksmith, your spell book, the route, the pause and the end of a Run are the same dark stone as the other menus. Every room has its own sign.
+- Dragging a spell :: The place it would land in turns to warm wax.
+
 ## Beta 5 · Build 4 | 2026-12-23
 Runs go on for as long as your team lives, and every enemy fights in its own way.
 - Endless Runs :: A Run has no last level. After the twentieth homeland the way up goes on in another order, and enemies get stronger the higher you climb.
