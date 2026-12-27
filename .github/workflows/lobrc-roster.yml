@@ -1,6 +1,7 @@
-# Keeps lobrc/roster/ (read by the LOBRC Compendium when it opens) in step with the game: every 30 minutes it
-# looks at the main branch of the private aislopworks/LOBRC and, when it moved, rebuilds the roster from that commit
-# with its own tools/champion-creator/roster/publish.sh. Runs here because Actions minutes are free on a public repository.
+# Keeps lobrc/roster/ (read by the LOBRC Compendium when it opens) in step with the build of the game that is being played: every
+# 30 minutes it asks the private aislopworks/LOBRC which build that is (tools/compendium/builds.mjs there reads it from the game's
+# records) and, when that build or its album changed, rebuilds the roster from it with the build's own
+# tools/champion-creator/roster/publish.sh. Runs here because Actions minutes are free on a public repository.
 # Needs the secret LOBRC_READ_TOKEN: a fine-grained token with Contents read-only on aislopworks/LOBRC.
 name: LOBRC roster
 
@@ -26,37 +27,37 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Has the game moved?
+      - name: Which build is played?
         id: look
         env:
           TOKEN: ${{ secrets.LOBRC_READ_TOKEN }}
         run: |
           if [ -z "$TOKEN" ]; then echo "::error::Secret LOBRC_READ_TOKEN is not set."; exit 1; fi
-          api() { curl -s -o /tmp/answer -w '%{http_code}' -H "Authorization: Bearer ${TOKEN}" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/aislopworks/LOBRC$1"; }
-          code=$(api /commits/main)
-          if [ "$code" != 200 ]; then
-            seen=$(api "")
-            case "$code/$seen" in
-              401/*) why="the token is not valid (expired, deleted or pasted wrong)";;
-              */200) why="the token sees LOBRC but may not read its code: set Contents to Read-only (GitHub answered $code)";;
-              *) why="the token cannot see aislopworks/LOBRC: add LOBRC under Repository access (GitHub answered $code)";;
-            esac
-            echo "::error::Could not read LOBRC main: $why."; exit 1
+          # Only the git calls of this step can read LOBRC. The token is not written to any file.
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"; export GIT_CONFIG_VALUE_0
+          echo "::add-mask::${GIT_CONFIG_VALUE_0##* }"
+          game=https://github.com/aislopworks/LOBRC; work="$RUNNER_TEMP/lobrc"; tools="$RUNNER_TEMP/tools"; mkdir -p "$tools"
+          git init -q --bare "$tools/git"; g() { git --git-dir="$tools/git" "$@"; }; g remote add origin "$game"
+          if ! heads=$(g ls-remote --heads origin 'claude/beta*-build*'); then
+            echo "::error::Could not read LOBRC: the token is not valid any more, or it may not read that repository's contents."; exit 1
           fi
-          sha=$(python3 -c "import json; print(json.load(open('/tmp/answer'))['sha'])")
-          echo "sha=$sha" >> "$GITHUB_OUTPUT"
-          if [ "$(cat lobrc/roster/source_commit 2>/dev/null)" = "$sha" ]; then
-            echo "Roster already from LOBRC ${sha::8}."; echo "skip=1" >> "$GITHUB_OUTPUT"
+          # The newest branch that has the tool. It reads the records of all of them.
+          for ref in $(grep -oE 'refs/heads/claude/beta[0-9]+-build[0-9]+$' <<< "$heads" | sort -rV | head -4) refs/heads/main; do
+            g fetch -q --depth 1 --filter=blob:none origin "$ref"
+            if [ -n "$(g ls-tree FETCH_HEAD tools/compendium/builds.mjs)" ]; then
+              for file in builds.mjs milestones.mjs; do g show "FETCH_HEAD:tools/compendium/$file" > "$tools/$file"; done
+              break
+            fi
+          done
+          if [ ! -s "$tools/builds.mjs" ]; then echo "::warning::No branch of LOBRC has tools/compendium/builds.mjs yet. The last roster stays."; echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          found=$(node "$tools/builds.mjs" "$game" "$work")
+          sha=$(jq -r .played.commit <<< "$found"); album=$(jq -r .album.print <<< "$found"); echo "Played: $(jq -c .played <<< "$found")"
+          if [ "$(cat lobrc/roster/source_commit 2>/dev/null)" = "$sha" ] && [ "$(cat lobrc/roster/source_album 2>/dev/null)" = "$album" ]; then
+            echo "Roster already from LOBRC ${sha::8}."; echo "skip=1" >> "$GITHUB_OUTPUT"; exit 0
           fi
-
-      - if: steps.look.outputs.skip != '1'
-        uses: actions/checkout@v4
-        with:
-          repository: aislopworks/LOBRC
-          ref: ${{ steps.look.outputs.sha }}
-          token: ${{ secrets.LOBRC_READ_TOKEN }}
-          path: lobrc-src
-          persist-credentials: false
+          node "$tools/builds.mjs" "$game" "$work" played > /dev/null
+          { echo "sha=$sha"; echo "album=$album"; echo "source=$work/played"; } >> "$GITHUB_OUTPUT"
 
       - if: steps.look.outputs.skip != '1'
         uses: actions/setup-dotnet@v4
@@ -70,18 +71,23 @@ jobs:
 
       - if: steps.look.outputs.skip != '1'
         name: Write the roster
+        env:
+          SOURCE: ${{ steps.look.outputs.source }}
         run: |
           python3 -m pip install --quiet pillow
-          bash lobrc-src/tools/champion-creator/roster/publish.sh "$GITHUB_WORKSPACE"
+          bash "$SOURCE/tools/champion-creator/roster/publish.sh" "$GITHUB_WORKSPACE"
           echo "${{ steps.look.outputs.sha }}" > lobrc/roster/source_commit
+          echo "${{ steps.look.outputs.album }}" > lobrc/roster/source_album
 
       - if: steps.look.outputs.skip != '1'
         name: Push it
+        env:
+          SOURCE: ${{ steps.look.outputs.source }}
         run: |
           git add -A lobrc/roster
           if git diff --cached --quiet; then echo "Roster unchanged."; exit 0; fi
           git -c user.name="LOBRC roster" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -q -m "LOBRC roster for Compendium ($(cat lobrc-src/VERSION), LOBRC $(cut -c1-8 lobrc/roster/source_commit))"
+            commit -q -m "LOBRC roster for Compendium ($(cat "$SOURCE/VERSION"), LOBRC $(cut -c1-8 lobrc/roster/source_commit))"
           for i in 1 2 3 4; do
             git push -q origin HEAD:main && exit 0
             sleep $((i * 5)); git pull -q --rebase origin main
