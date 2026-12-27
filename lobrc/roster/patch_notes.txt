@@ -4,6 +4,55 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 6 · Build 4 | 2026-12-27
+Whoever dies is gone: your champions can be lost for good now, and going home alive is worth it.
+- Whoever dies is gone :: A champion who falls with the whole party in a Run is lost, with every spell they knew. Each save has one free death first. Lose them all and the save is lost.
+- Going home is worth it :: Leave with the Ferryman and your champion keeps the spells of that Run and begins the next one with them. The boat can take them back once to the level where they left.
+- Choose what you begin with :: The spell book in your hub and "Who do you bring?" show what each champion has learned, and you pick what comes along.
+- A full island :: Seven homes at first, nineteen later. When somebody new has no home, you say who makes room.
+- Saves from before keep everybody :: They get the free death too, and a copy of the old file is kept beside them.
+- Run :: Hold Left Shift while walking and your champion runs. A hit while running knocks you down. Left Ctrl turns the camera now, for those who switched that on.
+- What hits you is what you see :: A blow lands where the weapon or the spell is seen, yours and theirs.
+- Your hits stand out :: An enemy you hurt goes pale for a moment, so you find your own blows in a crowd.
+- The cup on the Blood bar :: Friends, elites, events and invaders you beat fill it, and everything you earn in that Run is worth a little more.
+- Fill the chalice to invade :: In the torn dining room a hammered chalice stands where the machine stood. Fill it with Blood and break into somebody's home. Win, and it comes back with a share.
+- An old man answers :: The first chalice a save fills is answered by Nikolay: one arm, four claw scars, riddles. Beat him and he moves to your island.
+- Invaders are made of blood :: Whoever breaks into your fight is a champion of nothing but blood, and leaves bloody footsteps.
+- Niles :: He leaps out of the chalice when he has news, holds out a blood contract instead of a board, and moves his mouth like a person. "Better luck" shows you two better versions to choose from.
+- Companions stop stalking you :: Each keeps a place of their own around you and has a temper, but they stay in reach as a team.
+- Everybody breathes :: Champions and enemies breathe and shift their weight while they stand, also while aiming. Dagger comes up out of the water at the end of her Space and rakes with her right click.
+- Every homeland has its own song :: Slow and quiet at the way in, growing towards the boss.
+- Critters :: Rats, beetles, toads and ravens are slower, each with a pace of its own, and they are heard.
+- A closer hub :: The homes are smaller and nearer to each other, the ground changes every few steps, and what you can use glows warm when you come near. Toga has a new face.
+- Readable menus :: No word stands straight on the picture any more, every menu has a way in and out, and "Save files" has a line of its own.
+- Spells that only the arena showed :: Vesper's wings and crows, and effects of Iago, Sequoia, Espechron, José, Dolor and Slagathor are there in a Run too.
+- Repairs :: A Run could not be saved, and is again. A clearing no longer stays shut because its last enemies never came. Stitch runs with his legs under him. No chest is see-through.
+- Smoother crowds :: Enemies far off the picture cost almost nothing, and when the game gets slow it writes down why.
+
+## Beta 6 · Build 3 | 2026-12-27
+Friends come with a code, enemies learn to fight together, and the ground of some fights strikes back.
+- Play as a party :: Press P in the hub. You have a party, and its code is already copied: send it to a friend. When they have copied it, their game asks whether they want to come. No router, no address, no second program.
+- Your first Run is yours alone :: Friends can come from your second Run on, whether you won the first or not. The Arena is open to them from the start.
+- What you earn with a friend is yours :: You bring a champion of your own, and your Blood goes into your own save. If somebody has to leave, everybody keeps what they had when the last zone ended.
+- Your team at a glance :: A small panel shows the face, health and energy of everybody with you in a Run. How large it is and on which side it stands is up to you.
+- One new thing at a time :: Your first Runs are fights, spells and bosses. The Ferryman comes after the first one, then about every second Run brings somebody or something new, and in every save in another order.
+- One island :: The homes of your hub run into each other without trenches. When you swim home, all of it is there from the first stroke. And when your stamp turns into the island, its lines stay lit with hot blood until the ground has closed over them.
+- Groups that fight as a group :: Enemies take their places, some push while others wait, and then all of them take a breath. That is your opening. Every homeland has a way of its own, and when half of them have fallen they try something else, once.
+- Enemies who think :: Some only come and strike. Others step out of a blow, feint, aim where you are walking, and come when you have just spent your escape. Nearly dead, some run, some hide, and some do neither.
+- Calmer until they see you :: They stand, sit, kneel and lean, breathe, and turn their head when there is a reason. Whoever is badly hurt limps.
+- Bot teams :: The computer's champions pick a target together, turn on whoever is killing a friend, and take cover when they are badly hurt.
+- Elites :: From the fourth level on some leaders of a group have sworn an oath, and you see and hear which. Twelve of them, and each can end a Run.
+- The ground strikes back :: In about one fight in five, and in every homeland in its own way: powder kegs, lashes of tide, burning fat. No mark on the floor warns you. Look at the thing itself, and listen to it.
+- Blades meet :: Strike at the same moment as an enemy and the two weapons stop each other. Sparks, steel, and nobody is hurt.
+- Hits show what they land on :: Plate throws sparks, wood splinters, stone chips, and flesh bleeds where the blade went in.
+- You feel their blows :: Every hit on you has the weight it was swung with. A heavy one you didn't dodge or block stops you for a moment, and after it nothing can for three seconds.
+- Feet on the ground :: Nobody slides under a blow any more. Some of the heaviest blows hold you until your feet are free, for less than half a second.
+- Brine Kessler :: He carries his fish on the shoulder like the huge blade it is. All his moves are new, and his ultimate is a whirlpool that ends in a slam.
+- Spells that open the way for each other :: Stitch, Vorrel, Sargent Steve and John California get new links between their own spells. Catch a blow with Unstitched, and Death Thread is ready again.
+- Give us a hand :: An Invasion Machine stands in the torn dining room. Lay your hand in it and break into somebody else's home. Win, and all Blood of this Run is worth more. But from then on others can come for you.
+- Niles remembers something :: From chalice level 20 on he does things for you if he may drink from the chalice. Walk up to his basin and hear him out.
+- Less work for your graphics card :: What nobody can see is no longer drawn or kept ready: the fight behind the menus, and the old arenas during a Run.
+
 ## Beta 6 · Build 2 | 2026-12-25
 Hard from the first fight, and worth it: fuller maps, better chests, a Blacksmith who grows, and a ride down after a full chalice.
 - Enemies of your own champions :: A Run only goes through the homelands of champions you own, so your first one is spent at home. Strangers join the groups step by step with every champion you add.
