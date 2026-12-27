@@ -4,6 +4,90 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 6 · Build 2 | 2026-12-25
+Hard from the first fight, and worth it: fuller maps, better chests, a Blacksmith who grows, and a ride down after a full chalice.
+- Enemies of your own champions :: A Run only goes through the homelands of champions you own, so your first one is spent at home. Strangers join the groups step by step with every champion you add.
+- A second champion for your first Run :: Won or lost, Niles waits at the chalice when you come home and gives you somebody new. Their intro starts right away.
+- Hard but fair :: The first fights of a Run send more enemies, from several sides, and the next group joins in. You can't run past everybody any more. Every blow can still be dodged, and enemies hit no harder than before.
+- Heavy blows :: An enemy with a big blow raised keeps turning after you. Shortly before it lands it has made up its mind: step aside then, not before. If it hits nobody, you have a moment. Make one charge into a wall and it stands there dazed.
+- Boss fights that last :: The first boss stands about twice as long as before, and they grow from act to act. They lose their balance as often as ever, so a long fight has more openings.
+- Enemies at home :: Nobody just stands there any more. They sit at their fire, dig, talk, search the ground and look about, until they notice you. More of them live in a place, and each is weaker for it.
+- Maps full of things :: Camps with a fire and beds, posts behind a barricade, diggings, wrecks and ruins stand on the open ground, and enemies live there. The lift of the Nine Shafts goes back up once you are off.
+- Fights that come to you :: At the stone hands that hold your ultimate nobody stands around waiting. Something knocks, the ground rumbles, and they climb out, group after group.
+- Red Weather :: Sometimes the sky darkens after a fight and it rains blood. The dead get up once more. Beat them again for more Blood, or walk on.
+- Relics in dead hands :: Tear one loose and those below wake up. After three the way is open. Every further one pays more and wakes more.
+- The Neighbour Below :: It knocks three times, closer each time, and hunts whoever is loudest. Stand still, or lead it under your enemies.
+- Blood straight to your bar :: Every kill, chest and beaten event pays at that moment, a thin dark thread of Blood runs from the body to your bar. Stay about one screen together and everybody gets half as much again.
+- Better chests :: From the second act on some hold much more Blood, and at most one an act holds a spell for each of you. You can tell them apart: a monster that was a chest, and a coffin whose bell rings from inside.
+- The Blacksmith's house grows :: He begins with a rock on a stump and one spell for sale. What you buy counts from Run to Run, and he lays out more and builds on.
+- A full chalice :: When a Run has filled it, the chalice waits for you to press a key. Then you go after the Blood, down the drain to the machine nobody is meant to see, and somebody new rises.
+- The fall :: Every intro ends the same way: everything goes out, and you fall into the sea of blood and swim home to your island.
+- Obtas's intro is a story :: It opens on his punch and leads through an ordinary office that slowly comes apart.
+- Somebody is only sleeping :: And has set an alarm clock. Somebody else has hidden, badly.
+- The Crow Clan :: Their ship flies on real thrusters, shoots with its eyes, and spits its clowns out rolled up like balls. They have to unroll before they can hit you.
+- Never a statue :: Leave your champion alone for a few seconds and they find something to do. So do the others at their homes.
+- Spells from the right place :: Seventeen champions had spells that began in the air beside them, stayed silent or could not be seen in a Run. They come out of the hand, blade or chest they belong to now, and you hear them.
+- Runs no longer get stuck :: A trap that failed to shut could hold up every choice and the saving of a Run. A friend who leaves while down is played by a bot once somebody has paid for them. Next to a Xerox, better versions of your spells work again.
+
+## Beta 6 · Build 1 | 2026-12-25
+Play a Run with your friends, each on your own PC, in a world that walks, flees, breaks and hits back.
+- Runs with friends :: Choose "Play with friends" at the pier. One of you hosts, up to three play, bots take the free places. Everybody has their own champion, spells and Blood, and if somebody leaves, a bot goes on for them.
+- The Undersleep :: Karabasan's home has maps of its own now: causeways of pale stone over cold violet fog, tall clocks that all show another hour, and doors where no house is.
+- Better versions of your spells :: 72 new ones. A better version is the spell you know doing one thing more: a fan of shots instead of one, a blow that ends in a burst, a cloud that leaves a puddle. You carry two at most.
+- Space is your escape :: It no longer hurts or stuns anybody. Its small shoves stay.
+- Ultimates that are always on :: They feed on your energy now. The fuller your bars, the stronger they are.
+- A world that breaks :: Trees fall, walls come down and rocks split under heavy blows. Fire leaves soot on a rock and never breaks it, a hammer does.
+- Enemies with a life of their own :: Some groups walk a patrol, others stroll about and look round. Come from behind and you get closer. They follow further than before, look round the corner where they lost you, and call in a group that is close.
+- Critters :: Ravens, rats, crabs, toads and a few big ones live on the maps. They run from you, and the slow ones burst.
+- Companions who think :: They walk beside you and not on your heels, look about when you stop, leave the chests to you and always stand inside when an arena shuts.
+- Some places are traps :: Touch what lies in a deserted place and it may shut, and what climbs out comes from the graves, shafts and floors you see.
+- Fewer ways close behind you :: One place on a map does, and only once everybody alive can walk on. A worn road with lamps shows where the way leads.
+- Yours to find :: Nothing on the maps tells you what lies ahead, not even a fight. A place gets its sign once your party has discovered it, and keeps it. Finished places turn dull with a tick.
+- A round minimap :: It lies in the upper right corner in a ring made of your champion's own frames. Your team uncovers it with you. How solid it is and whether it turns are up to you.
+- Walk up and read :: Come close enough to touch a pedestal, the Blacksmith or the Ferryman and the card opens by itself, right above the thing. Walk off and it is gone, but the offer stays. Choosing is still a click.
+- The camera :: It looks down less steeply, so you see further ahead and more of everybody's body. The cursor stays in sight while you turn the view.
+- Look where you walk :: Your champion looks the way you go and turns to the mouse for an attack. Your aim is always the mouse. Settings, Gameplay switches it off.
+- Malakor's portal :: Hold Space inside it and the way out follows your mouse. The hole has a real depth, winds open and shut, and he leaps out of it. His spells leave his hands.
+- Health you can heal back :: On every bar slanting bone shows what healing can still return, and black what is lost for good. Your side's blue is darker.
+- Blows you feel :: You see and hear your shield take a blow, and feel what gets through it. Every enemy blow has a swing you hear just before it lands. Only heavy blows shake the view, and the setting for that works in a Run.
+- Big attacks leave an opening :: An enemy who puts everything into one blow needs a moment afterwards. That moment is yours.
+- Hits you can hear :: Each one sounds of what hits and of what is hit: flesh, cloth, wood, bone, metal, slime, paper. Xerox is much quieter.
+- Walks :: Xerox, Malakor and Beauty and the Cyst walk like real people, or like the beast they are, and Sir Flan-Boyant rides a horse of a real horse's size.
+- Places worth a stop :: The ultimate waits between two giant hands, the shrine is a stone giant who weeps what heals, the Ferryman keeps a very grand harbour, and Perdita Vance deals in the gambling house.
+- Fewer hitches :: The way to the next map after a boss, the first look at a new enemy and the Ferryman out of the blood no longer hold the game up. Loading a map may take a moment longer.
+- Straight into it :: No page stands between the pier and a Run any more. Your team rises out of the first ground as blood.
+- Your champions in one row :: Press C in the hub. Point at one and the camera flies to their home. The Roster page is gone; reading is in the Compendium.
+- Settings wait for Apply :: And a new window mode goes back by itself if you don't confirm it.
+- The first start :: It takes longer than every later one, because your graphics card learns the game. It goes on loading while you look at another window.
+- No more freezes :: Two groups of enemies near each other could stop a Run for good.
+- Old Runs :: A Run saved before this build can't be continued, because there are so many more spells to find. Your save, champions and Blood stay.
+
+## Beta 5 · Build 9 | 2026-12-25
+Your save is a place now: an island on a sea of blood that grows with every champion, reached from menus of leather and bone.
+- Your island :: Continue melts your stamp, and your island comes up out of the blood: a great chalice with a home for each of your champions. Walk around, swap with anybody at home, read at their stones, and start a Run from the pier.
+- Your first champion :: A new save has nothing but the chalice. Three figures of blood rise beside it. Point at one to see who it is, click to take them, and you are in the middle of their intro. Only that one is yours, the other two can still come later.
+- Your champions in a list :: The stone of champions, or Escape, lists everybody you have. Click a name and the camera flies to their home, click again and you walk on as them. There is no champion select before a Run any more.
+- Coming home :: After a Run your champion comes up out of the sea, each in a way of their own, and the homes of whoever is new rise one by one.
+- Who lives there :: Niles climbs out of the chalice when there is something new, Ay-Ber moves in once you cut him loose, and a rubber life raft waits at your pier until the Ferryman has seen it. The more of the game you find, the further all of them sink into it.
+- Menus of leather and blood :: The save files lie as stamps on one stone floor, and the camera glides to yours. One big frame of bone goes round the whole screen, and an Arena fight opens on a picture of both teams.
+- Two title pictures :: All 31 champions or all 27 bosses, by chance at each start. In the eclipse blood sets into the game's own stamp, never the same twice.
+- The Compendium in the game :: A painted book of champions, homelands, enemies, places, curses and effects that fills as you meet them, with one number for how much of everything you have seen.
+- Your spells, played live :: A champion's spells have a screen of their own. Choose one and it is cast in front of you, over and over. In a Run the book lies over the running game and only reads.
+- Hold Tab and point :: The list of spells opens while you hold Tab, and the one under your mouse tells you everything about it.
+- New health bars :: Thin, dark and out of the way. Foes end in thorns and friends in studs, what you just lost drains away slowly, and an enemy nobody touched shows no bar.
+- One sign for each status :: Stun, sleep, slow, poison and the others each have a sign over the head and the same one at the bottom of your screen, and its rim runs out with the time. Enemies in a Run show them too.
+- Health lost for good :: It comes back a part at a time: a fifth after a won fight, half at a shrine, all of it after a boss or behind the red door.
+- The Losing House :: One great closed house instead of a hut, with three games: bone darts, a gold tooth under one of three skulls, and a knife between a giant's fingers. The red door still heals everything, for a curse.
+- Guests :: The people of a homeland stand where a Run has its events, watch the wheel and wait for the Blacksmith. Nobody fights there.
+- Overgrown :: Trees, reeds and roots grow round the Fester Reach, and five small scenes tell what happened there.
+- Under the bog :: Steps held by logs lead down into a cellar the dolls dug under Tallow Fen, and up again further on.
+- Doors for everybody :: Every way in and out is high and wide enough for the largest champion with all he carries.
+- No more stuck Runs :: What stands beside the Blood chalice and the Blacksmith always leaves room to walk past.
+- Honest ground :: Fights in a Run no longer paint warnings on the ground where nothing is coming. What enemies and bosses warn of is unchanged.
+- Turning camera :: Its key only turns the view and never tilts it.
+- A steadier game :: The game no longer changes its window while it starts, which could crash it. The ground costs less to draw, loading prepares what this build really draws, and the game takes less room on your disk.
+- Mended bodies :: Niles, Sister Dolor, Mother Hesk and Margrave Prollogue have whole legs, the coat of Sambucus Nigra hangs right, and Lady Ysolde has a face of her own.
+
 ## Beta 5 · Build 8 | 2026-12-24
 Wide ground to explore instead of narrow ways, the Lake of Lacquer, a Ferryman with a boat for every mood, and somebody who sells your friends back to you.
 - Wide ground :: The places of a Run are nearly twice as large and open into each other. Roam, try another route, go back for more Blood. Somewhere on the way lies a place past which there is no return, and nobody tells you where.
