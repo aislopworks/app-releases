@@ -25,7 +25,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      # The newest main, not the commit this run was started for: a run that waited behind another one must see what that one wrote,
+      # or it writes the same roster again and cannot push it.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Which build is played?
         id: look
