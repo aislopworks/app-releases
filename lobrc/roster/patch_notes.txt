@@ -148,7 +148,7 @@ Wide ground to explore instead of narrow ways, the Lake of Lacquer, a Ferryman w
 - While you wait :: Your own stamp is made on the stone while a place gets ready: blood runs out from the chalice, and your marks are pressed in. Somebody who lives there keeps you company, and there is a tip to read.
 - The Blacksmith at work :: Toga has his own place in a Run now. He hammers at his anvil, the fire burns in a giant's helmet, and round him stand hammers with names and the graves of burned spells.
 - Snow on the lake :: Dagger's home is one wide map now: red lacquered bridges, red leaves in the snow, a high cold moon and a barge that carries you out. The masks and the lanterns still lie where the girls left them.
-- Who waits on the lake :: The Drowned Villager, the Reed Wraith and the Unfinished Doll each fight in a way of their own, and Lady Kagehime strikes with her lake: black lacquer with gold in it, carved masks that sing, a fan and hairpins.
+- Who waits on the lake :: The Drowned Villager, Miss Long Sleeves and the Unfinished Doll each fight in a way of their own, and Lady Kagehime strikes with her lake: black lacquer with gold in it, carved masks that sing, a fan and hairpins.
 - Mixed company :: Every group of enemies has a tough one, a close fighter, one that shoots and one that roots or drags you. Somebody in it is always from another homeland.
 - Heavy hits break them :: Hit an enemy hard in a short time and it loses the attack it is winding up and stands open for a moment. Bosses take a good deal more. Champions keep their feet.
 - A little slower :: Enemies take more time to wind up and to recover, so you can read a blow before it lands.
@@ -163,20 +163,20 @@ Wide ground to explore instead of narrow ways, the Lake of Lacquer, a Ferryman w
 - Corrado de Vileiria :: The Ferryman is somebody now, and sure that he saves everybody. Each time he stayed away he comes back with another boat. There are 19 of them, from planks and barrels to gold.
 - The wall of faces :: Where a way stays shut until you have chosen, two hundred faces tell you to make up your mind.
 - Spell markers :: They have a new look, and you pick one under Settings: Shade, Strewn or Carved. The outer edge is still exactly where a spell hits.
-- Thirteen more homes :: The Drowned Crown lies on the floor of the sea, Gallowmere is a harbour in the rain, Vael Morrow a palace over its own foundry, California a beach in the last hour of the day, Marseille a tourney ground in a marsh, and San Juan de los Cenotes a mission town over hollow ground. Vesperhallow is a city of theatres on black canals, the Holdline Exchange an office without an end, the Glassburn a battlefield of dark glass, the Twilight Stages of Esp a burnt theatre, the Mercy Wards a palace that became a hospital, the Sirkus a fairground nobody came to take down, and Ysca rafts of living shell on a sea as blue as ink. Every home has about sixteen more things in it, so you hardly see the same one twice.
+- Thirteen more homes :: Atlantisn't lies on the floor of the sea, Codswallow is a harbour in the rain, Hearsay a palace over its own foundry, California a beach in the last hour of the day, Marseille a tourney ground in a marsh, and San Juan de los Cenotes a mission town over hollow ground. Owation is a city of theatres on black canals, the Holdline Exchange an office without an end, Factory Reset a battlefield of dark glass, the Twilight Stages of Esp a burnt theatre, the Mercy Wards a palace that became a hospital, the Sirkus a fairground nobody came to take down, and Ysca rafts of living shell on a sea as blue as ink. Every home has about sixteen more things in it, so you hardly see the same one twice.
 - Marseille's tourney yard :: The Peasant Spearman, the Marsh Cultist and the Marsh Guard fight like themselves now, and so does Lady Ysolde.
-- Sleepers, actors, clerks and the drowned :: The enemies of the Undersleep, Vesperhallow, the Holdline Exchange, Gallowmere, Vael Morrow, Holme and the Maw Fen have attacks of their own, bosses included. With them every home in the game has.
-- Shots and blows :: What ordinary enemies throw and strike with in fourteen homes is made of what their home is made of: live rounds and barbed wire at the Front, hands that clap out of the boards in the Twilight Stages, glass that tears open in the Glassburn.
+- Sleepers, actors, clerks and the drowned :: The enemies of the Undersleep, Owation, the Holdline Exchange, Codswallow, Hearsay, Holme and Indigeston have attacks of their own, bosses included. With them every home in the game has.
+- Shots and blows :: What ordinary enemies throw and strike with in fourteen homes is made of what their home is made of: live rounds and barbed wire at the Front, hands that clap out of the boards in the Twilight Stages, glass that tears open in Factory Reset.
 - California's crowd :: The Beach Brawler and the Shark Floatie have three attacks each now, and the Boardwalk Boss four before half health and four after it, bat included.
 - Big spells :: The area spells of eighteen champions, Dagger's scream, Iago's rebuild, Pester Gordon's waltz and Malakor's change burst out of the floor in what each of them is made of.
-- Boss spells :: The Grafter, the Nacre Sovereign, Madame Eleven, Ner'Dhaan, Morvaine, Vorrask, Mister Ferro, the Drowned Shelf Leviathan, Lady Ysolde, the Boardwalk Boss, Duchess Ilse Morrow, the Hollow Elder and the Brood Mother Sphinx fight with what they and their homes are made of, from living bone and steel wire to shell, pearls and copies of everything.
+- Boss spells :: The Grafter, the Oystergeist, Madame Eleven, Ner'Dhaan, Matron Lights-Out, Fyneprint, Mister Ferro, The One That Got Away, Lady Ysolde, the Boardwalk Boss, Duchess Ilse of Hearsay, Grandfather Splinter and the Brood Mother Sphinx fight with what they and their homes are made of, from living bone and steel wire to shell, pearls and copies of everything.
 - Rivals below :: From a dead end high up in Lohrmere, Tallow Fen, Nine Shafts or the Lake of Lacquer, or from the back window of a house, you may see another team walk past far below you.
 - Your team :: Two teammates no longer block each other in a narrow place.
 
 ## Beta 5 · Build 7 | 2026-12-24
 Down into Nine Shafts, the flooded mine where Slagathor was kept. Every kill pays Blood, and a house beside the road takes bets.
 - Nine Shafts :: Slagathor's home is one large mine now, grown anew each time: blasted rock and timbered walls, rails over black water, pumps, kennels and the rooms where he was put together. Lamps, carts, kegs and racks break.
-- Who works down there :: The Shaft Skitterer, the Stitch-Cur and the Lantern Thrall each have attacks of their own, and Doctor Vogel puts his careful hands away at half health.
+- Who works down there :: The Shaft Skitterer, the Stitch-Cur and the Night Shift each have attacks of their own, and Doctor Vogel puts his careful hands away at half health.
 - The lift :: You ride into the mine with your whole team, and behind the boss another lift takes you deeper.
 - Below the map :: Some lifts lead down into a small maze and come up again further on. Nobody tells you which, and one or two of them are a joke.
 - Blood from kills :: Every enemy pays Blood the moment it falls, a boss most of all, and a champion of another team gives up everything they carry. Your team shares it.
@@ -191,8 +191,8 @@ Down into Nine Shafts, the flooded mine where Slagathor was kept. Every kill pay
 A second real place for your Runs, Tallow Fen. What a Run offers you stands in the world, and the Chalice opens new things step by step.
 - Tallow Fen :: Stitch's home is one large bog now, grown anew each time: ways cut through black peat, plank roads, drying yards, tallow kettles and the dolls' turf huts. A new Run begins here or in Lohrmere. The red yarn runs along the ways that lead on.
 - Tallow Fen's creatures :: The Rag Crow, the Bog Doll and the Snag Weaver have new moves of their own, and Mother Hesk changes how she fights at half health.
-- Four more homes :: The Maw Fen, Holme, the Fester Reach and the Scorched Front have ground, walls, light and mist of their own, with a stranded raft, a fallen sphinx, stacked logs and a broken pine to hide behind.
-- Boss spells :: Marshal Grieve, Mother Hesk, Halden Mourne, Vael Chron and Absolom Grin fight with real fire, earth, thread, souls and barbed wire.
+- Four more homes :: Indigeston, Holme, the Fester Reach and the Scorched Front have ground, walls, light and mist of their own, with a stranded raft, a fallen sphinx, stacked logs and a broken pine to hide behind.
+- Boss spells :: Marshal Attenshun, Mother Hesk, Halden Mourne, Evergreen Chron and Absolom Grin fight with real fire, earth, thread, souls and barbed wire.
 - Enemies :: 58 enemies and bosses stand, walk and strike more like people: no arms through their own clothes, no flickering hands, no floating feet.
 - Obtas :: His shoulders are round and his arms hang at his sides, however big he has grown.
 - No more outlines :: The coloured shadows under shots, the rings under feet and the blue and red edges are gone. Health bars show who is on your side. Whoever your mouse is on gets a soft light, which you can turn off under Settings.
@@ -229,7 +229,7 @@ A Run begins in a real place, the drowned graveyard of Lohrmere, and three new c
 - Sambucus Nigra :: A botanist who died in his grove and lives on in it. His seeds heal your team or poison the others, and every cast that lands makes the next ones stronger.
 - Sargent Steve :: A veteran with a homemade rifle. He marks an enemy for the whole team to see through walls, jams their spells and calls in bombs.
 - Vorrel, The Misgrown :: Sewn together from the dead, with one great arm that reaches far. He cuts off healing and punishes whoever stays close.
-- The Scorched Front :: Sargent Steve's home joins the Run: a trench crossroads with a burnt-out tank, three enemies of its own and Marshal Grieve, who tells the guns where to fire.
+- The Scorched Front :: Sargent Steve's home joins the Run: a trench crossroads with a burnt-out tank, three enemies of its own and Marshal Attenshun, who tells the guns where to fire.
 - The Fester Reach :: Vorrel's home joins the Run: a drowned fen with a leaning chapel and an operating table, three enemies of its own and Halden Mourne, a surgeon who opens himself at half health.
 - Deep in a Run :: Enemies stop getting stronger at level 15. From level 4 on more of them come at once, a few more on every level. Teams of three meet more enemies from the start, and their bosses last longer.
 - Menus in a Run :: Rewards, the Blacksmith, your spell book, the route, the pause and the end of a Run are the same dark stone as the other menus. Every room has its own sign.
@@ -288,7 +288,7 @@ A slimmer fight screen, real running dashes and weapons held the way real people
 ## Beta 5 · Build 2 | 2026-12-22
 Meet six new champions and walk like a real person.
 - Six new champions :: Sir Flan-Boyant rides, Brine Kessler hauls, Gulvara, Velvet Calibre, Bill del'Holme and John California join the roster. Each has seven spells and two extra ones to find in a Run.
-- Six new homelands :: Start a Run in Marseille, Gallowmere, Maw Fen, Vael Morrow, Holme or California. Each has its own enemies and a boss.
+- Six new homelands :: Start a Run in Marseille, Codswallow, Indigeston, Hearsay, Holme or California. Each has its own enemies and a boss.
 - Walking :: Champions step, bend their knees and turn their hips like real people. Heavy ones walk slower, light ones faster. Obtas slows down a little as he grows.
 - Close hits :: Swings land and recover on a new timing. When two close hits meet, neither lands.
 - Better versions :: The Shift key for stronger spells is gone. In a Run you can get a better version of E or R and put it on your bar.
@@ -369,7 +369,7 @@ Try a Run with bot teammates and choose the spells you take through each door.
 ## Beta 4 · Build 4 | 2026-12-17
 The Developer menu is simpler, and Swarm has an Origin story.
 - Developer menu :: Tournament has been removed. Quick Match and the arena testing tools are still available.
-- Roster :: Open Swarm's Origin page to read about the Rotfen and Quin-Bea.
+- Roster :: Open Swarm's Origin page to read about Maggoty-in-the-Marsh and Quin-Bea.
 
 ## Beta 4 · Build 3 | 2026-12-17
 Choose a smaller combat bar and which spell warnings you see.
