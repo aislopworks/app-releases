@@ -4,6 +4,18 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 6 · Build 5 | 2026-12-28
+Spells you can follow with your eyes, roads that part and meet again, and an arena in the old man's yard.
+- Spells you can follow :: The fastest bolts and shots fly about a third slower, so you see what they are before they land. Attacks that struck almost at once raise the arm first. Shields, counters and escapes are as quick as before.
+- Roads that part and meet again :: On the grown maps the roads fan out and come together before the arena. Take one, and the others shut for good. Shrines, stores and lifts beside your own road stay open.
+- Map on Tab :: Tab opens the map of a Run. Hold 7 for the list of your spells. Keys you have changed yourself stay as they are.
+- The arena is at Nikolay's :: Walk up to the old man in his yard and he offers a fight, two or three on a side, against the computer or with a friend. Beat him once first. Nobody is lost there.
+- A farewell :: The end of a Run says what went with a champion you lost. At home a sign leads you once to the ruin of their home, and the name stone tells you who lived there.
+- Enemies hide from all of you :: Whoever hides when nearly dead picks a place none of you can see. Once you have found them, they fight. Two to four groups walk a round on every map.
+- Stitch :: He takes quicker, shorter steps, no longer lurches forward with every slap, and jumps in a Run as he does in the arena, only lower.
+- Nikolay :: Every step, blow and gesture of the old man is new and follows a real person.
+- Repairs :: Companions no longer walk to and fro in the back door of a house. Nobody dips when they set off sideways. A party that comes back from somebody else's world can always go on.
+
 ## Beta 6 · Build 4 | 2026-12-27
 Whoever dies is gone: your champions can be lost for good now, and going home alive is worth it.
 - Whoever dies is gone :: A champion who falls with the whole party in a Run is lost, with every spell they knew. Each save has one free death first. Lose them all and the save is lost.
