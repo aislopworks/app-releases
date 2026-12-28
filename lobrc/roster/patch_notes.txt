@@ -4,6 +4,20 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 6 · Build 6 | 2026-12-28
+Fights that no longer stutter in a crowd, shots that go where you point, and new names all over the world.
+- Smooth fights in a crowd :: The slow fights of a Run had one cause, and it is gone. Nothing about the enemies, the maps or the effects was cut for it.
+- Point at the body :: With the mouse on an enemy your shot goes to that body and no longer to the floor behind it.
+- An outline under the mouse :: Set the highlight to Clear in the settings, and whoever is under your mouse gets a thin line round the body.
+- Guns that kick :: Every bullet flies straight out of the barrel, and the shooter's shoulder takes the blow. Sargent Steve looks through his scope and keeps the rifle up while you hold the button.
+- Spells begin before the hand :: A conjured spell flares up for a moment in front of the finger, palm or mouth and flies from there. Espechron's left click stands out on dark and on pale ground.
+- Nine champions' spells look better :: Omnis throws a cloud of stars that fills the cone it hits, and his black hole is in his hands before it flies. Apparition, Sister Dolor, Holobiont, Sargent Steve, Vorrel, Stitch, John California and Sambucus have smaller repairs. They hit as before.
+- New names :: 69 places, bosses, enemies and spells are called something else. Vesperhallow is Owation now, Gallowmere is Codswallow, and a Cinder Imp is Little Arson. They are the same places and creatures.
+- Champions come out of the chalice :: The way home behind a boss brings nobody along any more. Your first champion and the one Niles gives you stay as they were.
+- Nikolay and the Ferryman :: They look at you and not past you, and the old man's arm swings from the shoulder.
+- Willows :: Their boughs hang as single leaves and no longer look like a net.
+- A smoother start of a map :: The world behind the loading picture is built piece by piece, so the picture stands still for shorter moments.
+
 ## Beta 6 · Build 5 | 2026-12-28
 Spells you can follow with your eyes, roads that part and meet again, and an arena in the old man's yard.
 - Spells you can follow :: The fastest bolts and shots fly about a third slower, so you see what they are before they land. Attacks that struck almost at once raise the arm first. Shields, counters and escapes are as quick as before.
