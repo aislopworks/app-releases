@@ -4,6 +4,31 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 6 · Build 8 | 2026-12-29
+The boat behind the boss is the only safe way home, both teams of a Run's arena wait behind closed doors, and a spell pressed early waits for its turn.
+- Only the boat takes you home :: Behind every boss a boat waits and brings you and all your Blood home. Leaving a Run in any other way counts like a death, and the game asks you first. A crash costs nobody, and a Run you had already begun keeps its old rules. The more levels you win in a row, the more Blood they pay.
+- Rooms before the arena of a Run :: Your team waits behind a shut door while the other team waits behind theirs. Drink from the well to heal, see who you will meet, then the doors open.
+- A pressed spell waits :: Press a spell while a swing or another spell still runs, and it follows within a second, or for as long as you hold the key. A gold ring on its button shows that it waits, and another spell takes its place.
+- You are hit by what you see :: Areas and strips that hurt have to reach visibly into a body before they count, for you, enemies and bosses alike.
+- One spell screen on 7 :: Tap or hold 7 and drag a spell to another key. R takes a spell from the first step, as Q and E do.
+- Music in every homeland :: Homelands made of closed rooms, such as the Mercy Wards and the Scorched Front, play their own song in a Run now. They were silent before.
+- Bosses with a second half :: At half their health every boss changes in a way of its own and comes back angrier. A wax seal tells you when a boss or a trial is won.
+- Jumps are jumps everywhere :: In a Run every jump goes as high and over as much as in the arena.
+- Falls that hurt to look at :: Whoever is thrown lands, lies and gets up, or catches themselves on one knee. A long throw tumbles, and a wall stops it hard.
+- Third blows that follow the second :: Ten champions carry their weapon on into the last blow instead of starting anew. Dagger's Cutting Step and Space are smoother, and Kallizk's combo flows.
+- Dagger stabs with both hands :: Her third left click draws both arms back and drives longer nails straight ahead, soon after the second. All her left clicks now reach as far as you see her nails go, a little less than before.
+- Left clicks reach as far as you see :: The left clicks of José, Bill, John California, Pester, Slagathor, Vorrel, Gulvara and Sequoia no longer hit through air, Brine's fish hits a little farther out, and John California hits harder for it.
+- Smaller steps into a blow :: Fourteen champions no longer lunge so far with every left click.
+- Space takes its time :: Espechron, Vesper, Iago, Sequoia, Sambucus and Steve wait 9 to 11.5 seconds between two of them.
+- Better company :: In a Run the computer's champions fight as a team, stay near a healer and tremble far less at corners.
+- Shrines wait for you :: They heal the whole team, so somebody has to ask them. One key does everything you can use, and it stands on the button.
+- Markers in your colours :: Your own aiming marks are a soft grey, and you choose their colour and strength. Enemies show what they do with their bodies and with the ground, never with a mark.
+- A cursor for every champion :: Pick one of theirs or a plain one in the settings.
+- Menus that come and go :: They arrive with leather, thread and blood, quickly in a fight. Settings and the pause are sorted anew.
+- A skip skips :: One press ends a scene at once.
+- At home :: The chalice grows with your level, your loading stamp moves more evenly, and a homeland opens once you know its champion's story.
+- Run faster :: Holding Shift in a Run is quicker for everybody.
+
 ## Beta 6 · Build 6 | 2026-12-28
 Fights that no longer stutter in a crowd, shots that go where you point, and new names all over the world.
 - Smooth fights in a crowd :: The slow fights of a Run had one cause, and it is gone. Nothing about the enemies, the maps or the effects was cut for it.
