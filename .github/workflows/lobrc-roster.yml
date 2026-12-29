@@ -43,11 +43,12 @@ jobs:
           echo "::add-mask::${GIT_CONFIG_VALUE_0##* }"
           game=https://github.com/aislopworks/LOBRC; work="$RUNNER_TEMP/lobrc"; tools="$RUNNER_TEMP/tools"; mkdir -p "$tools"
           git init -q --bare "$tools/git"; g() { git --git-dir="$tools/git" "$@"; }; g remote add origin "$game"
-          if ! heads=$(g ls-remote --heads origin 'claude/beta*-build*'); then
+          if ! heads=$(g ls-remote --heads origin 'claude/beta*'); then
             echo "::error::Could not read LOBRC: the token is not valid any more, or it may not read that repository's contents."; exit 1
           fi
-          # The newest branch that has the tool. It reads the records of all of them.
-          for ref in $(grep -oE 'refs/heads/claude/beta[0-9]+-build[0-9]+$' <<< "$heads" | sort -rV | head -4) refs/heads/main; do
+          # The newest branch that has the tool. It reads the records of all of them. Since Beta 7 all builds of a beta come from one
+          # branch, claude/beta7; before that each had its own, claude/beta6-build9.
+          for ref in $(grep -oE 'refs/heads/claude/beta[0-9]+(-build[0-9]+)?$' <<< "$heads" | sort -rV | head -4) refs/heads/main; do
             g fetch -q --depth 1 --filter=blob:none origin "$ref"
             if [ -n "$(g ls-tree FETCH_HEAD tools/compendium/builds.mjs)" ]; then
               for file in builds.mjs milestones.mjs; do g show "FETCH_HEAD:tools/compendium/$file" > "$tools/$file"; done
