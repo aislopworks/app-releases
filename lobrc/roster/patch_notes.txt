@@ -4,7 +4,47 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
-## Beta 7 · 30-XII 04h | 2026-12-30
+## Beta 7 · 30-XII-26 21h | 2026-12-30
+Spells that reach farther, and five new ways between levels.
+- Niles introduces himself :: Walk up to the great chalice in a new save and the lamps go out. He tells you what this place is, with pictures made of blood and your own champion in front of him. Hold Space to end it.
+- Space skips everything :: Whatever can be skipped is skipped by holding Space, Niles in a Run as well. One hold skips a whole intro and brings you to your hub. G only uses what you stand at.
+- A cursor for every champion :: Everybody now starts with the cursor of the champion they play, a colour you pick shows at once and in every fight, and the outline of whoever is under your mouse starts red. The needle is gone. Change all of it under Settings.
+- Karabasan loosens up :: His arms hang low when he runs, he lands softly after Space instead of freezing, and he leans back and hauls when he pulls somebody in. When he lets go he tears both arms apart as it explodes, and his third left click is thrown with both arms from above his head.
+- One press, one move :: Tapping Space wildly gives you one move and keeps the second for when you want it. The same goes for every spell with several uses.
+- Nobody hides in a black hole :: Omnis's black hole lies in the floor now, so you see everybody who stands in it. (from an in-game note)
+- Spells fly on :: Only the shots of basic attacks stop each other now. The third shot of a combo breaks through a first or second one, and spells pass through everything. When two shots meet you see and hear it.
+- A tidier fight screen :: Team size, bots, arena and friend each have a box of their own, the chosen one is a bar of wax, and the arena shows its picture. (from an in-game note)
+- Nobody is unfinished :: The word "Unfinished" is gone from every champion you can pick.
+- Sambucus loosens his arms :: They hang beside his coat instead of inside it, and eleven champions have new pictures in the Compendium. (from an in-game note)
+- Smoother spells :: Champions move into their spells and out of them without a jump. Hits land when and where they did. (from an in-game note)
+- A new way to hold Space :: Hold it, and blood runs along a cut in the hide and wets one stitch after the other until the scene is skipped. (from an in-game note)
+- Run at home :: The run key works in your hub as it does in a Run. (from an in-game note)
+- Ways between the homes :: In your hub, paved ways now run along the seams between the homes, and the clutter no longer lies where you walk.
+- Feet find the steps :: On stairs every foot stands on its own step and knees bend as they should, for every champion with legs. (from an in-game note)
+- Signs you can read :: The signs over a fighter's head are drawn anew as things everybody knows, like a snail for slowed and a broken sword for disarmed. An octagon stops you, a round one hurts or weakens you, a shield helps you. A green hand over Kallizk runs down until his next summon falls apart.
+- Healing has limits :: After a hit you can heal back at most a quarter of your bar, and only until 8 seconds after the last damage. What you did not heal by then is lost: the slanting part of your health bar shows it running out. Nobody can run and heal for ever, invaders included. In a Run a won fight gives none of it back any more, except in the old rooms that have no shrine: there it is a fifth. A beaten boss heals nobody any more, but every new level gives you a little health back. A shrine opens your whole bar for healing again and heals you a little: it can be used three times, so share it with your friends. Only the well before an arena still gives back everything. (from an in-game note)
+- Nobody just stands there :: Leave a champion alone for about seven seconds and they find something to do. Kallizk, José, Bill del'Holme, Sargent Steve and Vesper put their weapon away, look around and take it back. The first step or spell ends it. (from an in-game note)
+- Weapons go on the back like real people do it :: Kallizk, José and Bill del'Holme lift the shoulder and close the elbow when they put a weapon on their back or take it off.
+- Slagathor hangs loose :: His arms are no longer stiff. They hang, drift and swing after his body when he walks, stops and turns.
+- Spells reach farther :: Most thrown spells fly about a third farther, and most placed ones reach about a quarter farther. Links hold on longer too. Swings, breaths, escapes and enemies stay as they were.
+- Every shot ends in its own way :: A projectile that hits a body, a wall or the end of its range falls apart at once in a small burst of what it is made of.
+- Stitch's yarn in flight :: In a Run you see his ball of yarn and its thread fly now.
+- Xerox has spells of his own :: Paper Jam roots, Collate throws a fan of cutting sheets, Out of Toner floods the floor, and It's a Print needs no stolen spell any more. When his right click is free, a left click that hits can put one of the target's spells there, for ten seconds or one use. In a Run he finds spells and better versions like everybody else.
+- Kallizk swings slower :: All three swings of his left click take about a tenth longer, with the same flow into the third. Damage per hit stays (from an in-game note).
+- Two left clicks evened out :: Vesper Rook's left click hurts a little less, the Apparition's a little more.
+- Stairs lead somewhere :: The long stairs between levels now run through great halls.
+- Five ways through :: You might lie down in a grave in Lohrmere, wade into the bog of the Fen, ride a wagon in Nine Shafts, walk into a mask's mouth at the Lake or sink through a giant bed in the Undersleep. How you leave is how you arrive. Some journeys still go by platform or stair.
+- Landings for your boat :: Each of those five homelands has its own landing at the start of a Run. Look for its moorings and landmark where the shore has room.
+- You see the fight through Dagger's ultimate :: The dark water of her scream runs out in low waves now and no longer hides everybody near her.
+- Bosses talk :: Every boss of a Run has something to say: when you arrive, at half its health, when one of you falls, when it is nearly beaten and when it dies.
+- Every champion has the same chance :: The three you choose from in a new save, and the one Niles gives you after your first Run, can be anybody the chalice can give. As long as none of your champions has a homeland with a new map, your Runs go through one that has.
+- The Compendium is a real book :: Its words are printed on the paper, its pictures are engravings, and a leaf bends over when you change the page. Long stories go on over the next pages instead of scrolling. (from an in-game note)
+- One lettering in every menu :: Titles, names and buttons lie pressed in the leather, and everything you read has the type of the Compendium. Small text is larger than before, most of all on your save files.
+- The Compendium marks the figure :: Point at a champion in the book, or choose one, and the light lies on the figure itself instead of a box around it.
+- An older Run starts again :: A Run checks the whole roster when it is loaded, and the roster changed in this build. So a Run you left in an older build has to be begun anew.
+- Every home can be reached :: In some saves the largest champions could not get to one of the homes on your island. Now they can. In a few saves, a stone has moved or the pier is on another shore.
+
+## Beta 7 · 30-XII-26 04h | 2026-12-30
 An arena for every homeland, a boat that lands, and left clicks with a character of their own.
 - Ashore in your own boat :: A Run from the hub begins on the coast. The boat you left in glides to the shore, your party walks off it by itself, and the boat stays behind.
 - What to do, in one place :: One strip of hide at the top says what to do now, in a Run and at home. Homelands, arenas and bosses announce themselves on a torn band when you reach them.
