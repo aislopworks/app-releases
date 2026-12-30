@@ -4,6 +4,49 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 7 · 30-XII 04h | 2026-12-30
+An arena for every homeland, a boat that lands, and left clicks with a character of their own.
+- Ashore in your own boat :: A Run from the hub begins on the coast. The boat you left in glides to the shore, your party walks off it by itself, and the boat stays behind.
+- What to do, in one place :: One strip of hide at the top says what to do now, in a Run and at home. Homelands, arenas and bosses announce themselves on a torn band when you reach them.
+- Home is yours to explore :: In a new save nothing points to the pier until Niles has told you what it is for.
+- An arena for every homeland :: Arena fights happen in a real arena now, with stands and a crowd. Each of the five new homelands has its own, in its own shape and size.
+- A pressed spell waits less :: A spell you press early now waits only until just before its time: a fifth of a second for its cooldown, half a second for your own swing. Space still waits a full second, and a held key as long as you hold it.
+- Fear makes them run :: Whoever is frightened runs, each their own way, for longer than before, and is no longer stunned at the end. It holds for champions and enemies: Dagger's ultimate frightens for 2 seconds, José's for 1.7.
+- Sleep holds a little longer :: Damage wakes a sleeper only after the first half second.
+- Karabasan leaves his friends alone :: His lines link enemies only, and his ultimate puts only enemies to sleep. The healing at its end goes to his whole team.
+- Shots fly past the edge :: In the Undersleep your shots no longer vanish where the ground ends. They fly on over the depth, or burst on what stands there.
+- Xerox steals the real thing :: In a Run, Xerox takes the very spell an enemy or boss casts and uses it with his own hands, and the button shows whom it came from. He keeps it as long as any other, and a boss has another one for him in its second half. Enemies that only bite, hit or charge have nothing to steal.
+- Mother Hesk will not stay down :: In a Run, Stitch's boss has a third form. When her second half falls the puppets come for her and she stands up as something else, with a health bar of her own. She can tie one of you up in thread until the others cut it; if nobody else can help, the next direct hit breaks it. Alone, hold to skip a film. With friends you watch the change together and can vote to skip each ending.
+- Bosses are harder to hold :: A stun, sleep, fear, charm, silence or disarm lasts half as long on a boss, and shorter each time in a row, for the whole team together. After 12 quiet seconds it starts anew. It still stops what the boss is winding up.
+- New third hits :: The third left click is no longer a slam for everybody. Bill del'Holme turns once round with his axe, Brine Kessler sweeps his fish low over the ground, Vorrel clears everything with his great arm, Beauty throws a hook, Gulvara cleaves across the whole front with head and trunk, Sister Dolor's censer flies in a circle, her demon tears with both claws and the Swarm thrusts straight ahead. They reach as far as you see, so some have to come closer.
+- No two swings alike :: Every press of the left click looks a little different, for every champion. Where and when it hits stays the same.
+- Hands, weapons and gowns :: Bill del'Holme and Brine Kessler hold their big weapons properly in new swings, arms no longer sink into bodies, and the legs of Dagger, Sister Dolor and Vesper stay inside their gowns.
+- Heavy champions swing heavier :: Slagathor, Squid Verne, Beauty, Brine Kessler, Vorrel, Gulvara and Sequoia attack slower and hit harder. Middle ones are a little slower too, light ones stay as quick as they were.
+- Hold the click and it lands :: Third hits no longer shove an enemy who stands still out of your next swing, and José, John California, Bill, Pester, Slagathor, Gulvara and Sequoia hit only as far as their weapon reaches.
+- Left clicks explained :: The text of every left click now tells you what the first, the second and the third hit are.
+- Trunks and a lunge :: Sequoia's arms turn into trunks for his third left click and slam down in front of him: slower, harder and closer than before. Sir Flan-Boyant's horse lunges into every stab, and he has to come a little closer too.
+- Espechron's hair and eyes :: His hair starts lower on his forehead, the curl on his left ends in a clean tip, and his eyes are plain white.
+- Blood comes to you :: Blood lifts off the enemies you bring down, and your bar moves when it reaches the glass. Blood from chests and events shows at the bar.
+- Obtas is as strong as he looks :: His big punch throws only a short way while he is thin and as far as ever when he is full-grown. When he neither deals nor takes damage for 4 seconds, his growth slowly wears off.
+- Energy is the level of your passive :: For the ten champions whose ultimate is always on, energy sinks slowly in a fight while they hit nobody, and stands still between fights. More of it also gives something new: Vesper's crow is back sooner, Sister Dolor heals from farther away, Sambucus keeps his stacks longer and Bill gets quicker feet.
+- No more clicking when something is over :: After a boss the game simply goes on. What the level brought you stands at the side for a moment, and the whole page waits in the pause between fights. The end of a Run pours its Blood and takes you home by itself.
+- Hold to skip :: Films, scenes, rides and Niles are skipped by holding the key or the mouse button. A ring round the key fills with blood while you hold, and runs empty when you let go. A single press no longer skips anything.
+- Stand right at it :: Shrines, chests, people, the boat and everything else you use answers only when you stand beside it. Only Niles hears you from a few steps away. You still read its name from a little further away.
+- Ways out that say what they do :: In a Run the pause offers the boat home or giving up, and Quit game. The line below tells you when your champion would be lost. "Save and exit" and "Save and go home" are gone. At home you find Main menu and Quit game.
+- Winners strike a pose :: When a boss or an arena is beaten, most champions raise their arms or their weapon once they stand still. Move and it is over.
+- Music from the first step :: The first music in all 23 homelands now starts at a more even level. Lohrmere, the Undersleep and the Scorched Front were too quiet before.
+- New sound effects :: Blows on bone, cloth, metal, paper, slime and wood, Obtas's swings and punches and the small animals sound new. The Frostyard has its own wind, and its boss's weapons can be heard.
+- Your champion faces the mouse :: That is the default now. Settings, Gameplay, "Look where you walk" brings the other way back.
+- Into a Run without the blood :: No more blood washing down over the screen. The menu melts straight into the loading screen, and the end of a Run into the hub.
+- On the lift, not in it :: When a lift brings your party, everybody stands on it from the first moment.
+- Niles knows somebody :: Ask him about Lee. Or wait until he starts.
+- Arms stay out of the body :: Most champions no longer push a forearm, a hand or a weapon into their own chest, head or legs. Sargent Steve, Gulvara and John California gain the most.
+- Intros work like a Run :: Press Esc in a champion's intro and you get the usual pause menu. Tap 7 for your spells and drag Q, E and R to other keys while no enemy is after you.
+- Play a seed :: At the boat, enter a seed for a new Run or leave the box empty for a random one. You can copy a seed from the pause. Your progress and your open homelands can change the way.
+- Floating champions drift :: The Apparition and the Swarm no longer swing their arms like walkers. They sway slowly while they float.
+- Kallizk's undead go down properly :: They no longer blink before they vanish. Skeletons drop into a heap of bones, Spectral Mages into bones in their robe, and the ground swallows the Zombie and the Abomination.
+- Weapons on their backs :: Kallizk, José and Bill del'Holme fall into the sea and swim home with their weapons on their backs, and take them over the shoulder on the pier. Sargent Steve has a holster along his leg.
+
 ## Beta 6 · Build 8 | 2026-12-29
 The boat behind the boss is the only safe way home, both teams of a Run's arena wait behind closed doors, and a spell pressed early waits for its turn.
 - Only the boat takes you home :: Behind every boss a boat waits and brings you and all your Blood home. Leaving a Run in any other way counts like a death, and the game asks you first. A crash costs nobody, and a Run you had already begun keeps its old rules. The more levels you win in a row, the more Blood they pay.
