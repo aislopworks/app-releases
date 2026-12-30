@@ -418,7 +418,7 @@ Take your party through the first level on foot in a new Solo Run.
 - Watch the ground :: All five arenas have new hazards. Look for the warning before the strike. Watch the safe ground shrink in the Crossing, Gallery and Crucible.
 
 ## Beta 4 · Build 10 | 2026-12-17
-Try the first connected rooms and the Mercy Wards theatre in the developer menu.
+Try the first connected rooms and the Mercy Wards theatre.
 - Walk the first fork :: Choose Act 1 in 2v2 or 3v3. Head east with your allies and survive the trial. When both gates lift, lead your party to the crossed swords or the compass. The preview ends inside the next room.
 - Mercy Wards :: Fight beside an ally for 40 seconds. Use the four copper vats for cover and watch the attack warnings on the flooded tiles.
 - Keep your Run :: These playtests use separate parties. They grant no Blood and leave your saved Run untouched.
@@ -461,8 +461,8 @@ Try a Run with bot teammates and choose the spells you take through each door.
 - Save and continue :: Save between rooms and return through New Run. You can skip a champion’s lesson once you have finished it.
 
 ## Beta 4 · Build 4 | 2026-12-17
-The Developer menu is simpler, and Swarm has an Origin story.
-- Developer menu :: Tournament has been removed. Quick Match and the arena testing tools are still available.
+Swarm has an Origin story.
+- Tournament :: It has been removed. Quick Match is still there.
 - Roster :: Open Swarm's Origin page to read about Maggoty-in-the-Marsh and Quin-Bea.
 
 ## Beta 4 · Build 3 | 2026-12-17
