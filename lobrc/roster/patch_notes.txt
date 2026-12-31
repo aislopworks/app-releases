@@ -4,7 +4,7 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
-## Beta 7 Build 5 | 2026-12-31
+## Beta 7.5 | 2026-12-31
 Every homeland is open country now, invaders get a warning before a road shuts, and a Run begins and ends on the water.
 - All 23 homelands are open :: Wherever a Run takes you, you walk a natural path through that homeland, and it grows differently every time. No more chains of closed rooms.
 - Eighteen new arenas :: Every homeland ends in an arena of its own, with stands, its own crowd and its ruler in the box.
@@ -19,7 +19,7 @@ Every homeland is open country now, invaders get a warning before a road shuts, 
 - Seeds from before :: A seed you copied in an older build still gives you its map. If it holds homelands that have changed since, the game tells you before you start.
 - Old saved Runs :: A Run you left standing in a homeland of closed rooms cannot go on. Start a new one and its party comes home with all its Blood.
 
-## Beta 7 Build 4 | 2026-12-31
+## Beta 7.4 | 2026-12-31
 A smaller game on your disk, a room to train in, and one spell screen everywhere.
 - A room to train in :: Talk to the dummy in the hub and choose Train: a quiet arena with nobody but him. Choose what he does and whether your spells cost anything.
 - One spell screen :: Press 7 anywhere, in the hub, in a Run or in a fight: every spell with what it does, its numbers and its timing. In the hub you change the ones you have learned as you like. (from an in-game note)
@@ -33,7 +33,7 @@ A smaller game on your disk, a room to train in, and one spell screen everywhere
 - Down to the raft :: Two steps lead to the raft at the pier, and no blood stands in it. (from an in-game note)
 - Notes stay notes :: What you type into a note no longer presses buttons in the game. (from an in-game note)
 
-## Beta 7 Build 3 | 2026-12-31
+## Beta 7.3 | 2026-12-31
 The same game on tidier ground, with better climbing, calmer arms and a clearer screen.
 - Out of the blood like a person :: Everybody climbs the steps of the pier the way a real person climbs stairs, with bent knees and feet on the boards, and big weapons lie close against the back. (from an in-game note)
 - Arms at rest :: Nobody holds bent arms like a boxer while nothing is going on. They hang and swing a little. Only running with Shift and dashes keep a runner's arms.
@@ -44,7 +44,7 @@ The same game on tidier ground, with better climbing, calmer arms and a clearer 
 - Niles is heard :: He speaks louder, he finishes his sentences, and the music steps back while somebody talks.
 - Old saved Runs :: A Run you had left standing in a build before Beta 7 cannot be taken up again. Your save, champions and Blood stay.
 
-## Beta 7 Build 2 | 2026-12-30
+## Beta 7.2 | 2026-12-30
 Spells that reach farther, and five new ways between levels.
 - Niles introduces himself :: Walk up to the great chalice in a new save and the lamps go out. He tells you what this place is, with pictures made of blood and your own champion in front of him. Hold Space to end it.
 - Space skips everything :: Whatever can be skipped is skipped by holding Space, Niles in a Run as well. One hold skips a whole intro and brings you to your hub. G only uses what you stand at.
@@ -84,7 +84,7 @@ Spells that reach farther, and five new ways between levels.
 - An older Run starts again :: A Run checks the whole roster when it is loaded, and the roster changed in this build. So a Run you left in an older build has to be begun anew.
 - Every home can be reached :: In some saves the largest champions could not get to one of the homes on your island. Now they can. In a few saves, a stone has moved or the pier is on another shore.
 
-## Beta 7 Build 1 | 2026-12-30
+## Beta 7.1 | 2026-12-30
 An arena for every homeland, a boat that lands, and left clicks with a character of their own.
 - Ashore in your own boat :: A Run from the hub begins on the coast. The boat you left in glides to the shore, your party walks off it by itself, and the boat stays behind.
 - What to do, in one place :: One strip of hide at the top says what to do now, in a Run and at home. Homelands, arenas and bosses announce themselves on a torn band when you reach them.
@@ -127,7 +127,7 @@ An arena for every homeland, a boat that lands, and left clicks with a character
 - Kallizk's undead go down properly :: They no longer blink before they vanish. Skeletons drop into a heap of bones, Spectral Mages into bones in their robe, and the ground swallows the Zombie and the Abomination.
 - Weapons on their backs :: Kallizk, José and Bill del'Holme fall into the sea and swim home with their weapons on their backs, and take them over the shoulder on the pier. Sargent Steve has a holster along his leg.
 
-## Beta 6 Build 8 | 2026-12-29
+## Beta 6.8 | 2026-12-29
 The boat behind the boss is the only safe way home, both teams of a Run's arena wait behind closed doors, and a spell pressed early waits for its turn.
 - Only the boat takes you home :: Behind every boss a boat waits and brings you and all your Blood home. Leaving a Run in any other way counts like a death, and the game asks you first. A crash costs nobody, and a Run you had already begun keeps its old rules. The more levels you win in a row, the more Blood they pay.
 - Rooms before the arena of a Run :: Your team waits behind a shut door while the other team waits behind theirs. Drink from the well to heal, see who you will meet, then the doors open.
@@ -152,7 +152,7 @@ The boat behind the boss is the only safe way home, both teams of a Run's arena 
 - At home :: The chalice grows with your level, your loading stamp moves more evenly, and a homeland opens once you know its champion's story.
 - Run faster :: Holding Shift in a Run is quicker for everybody.
 
-## Beta 6 Build 6 | 2026-12-28
+## Beta 6.6 | 2026-12-28
 Fights that no longer stutter in a crowd, shots that go where you point, and new names all over the world.
 - Smooth fights in a crowd :: The slow fights of a Run had one cause, and it is gone. Nothing about the enemies, the maps or the effects was cut for it.
 - Point at the body :: With the mouse on an enemy your shot goes to that body and no longer to the floor behind it.
@@ -166,7 +166,7 @@ Fights that no longer stutter in a crowd, shots that go where you point, and new
 - Willows :: Their boughs hang as single leaves and no longer look like a net.
 - A smoother start of a map :: The world behind the loading picture is built piece by piece, so the picture stands still for shorter moments.
 
-## Beta 6 Build 5 | 2026-12-28
+## Beta 6.5 | 2026-12-28
 Spells you can follow with your eyes, roads that part and meet again, and an arena in the old man's yard.
 - Spells you can follow :: The fastest bolts and shots fly about a third slower, so you see what they are before they land. Attacks that struck almost at once raise the arm first. Shields, counters and escapes are as quick as before.
 - Roads that part and meet again :: On the grown maps the roads fan out and come together before the arena. Take one, and the others shut for good. Shrines, stores and lifts beside your own road stay open.
@@ -178,7 +178,7 @@ Spells you can follow with your eyes, roads that part and meet again, and an are
 - Nikolay :: Every step, blow and gesture of the old man is new and follows a real person.
 - Repairs :: Companions no longer walk to and fro in the back door of a house. Nobody dips when they set off sideways. A party that comes back from somebody else's world can always go on.
 
-## Beta 6 Build 4 | 2026-12-27
+## Beta 6.4 | 2026-12-27
 Whoever dies is gone: your champions can be lost for good now, and going home alive is worth it.
 - Whoever dies is gone :: A champion who falls with the whole party in a Run is lost, with every spell they knew. Each save has one free death first. Lose them all and the save is lost.
 - Going home is worth it :: Leave with the Ferryman and your champion keeps the spells of that Run and begins the next one with them. The boat can take them back once to the level where they left.
@@ -203,7 +203,7 @@ Whoever dies is gone: your champions can be lost for good now, and going home al
 - Repairs :: A Run could not be saved, and is again. A clearing no longer stays shut because its last enemies never came. Stitch runs with his legs under him. No chest is see-through.
 - Smoother crowds :: Enemies far off the picture cost almost nothing, and when the game gets slow it writes down why.
 
-## Beta 6 Build 3 | 2026-12-27
+## Beta 6.3 | 2026-12-27
 Friends come with a code, enemies learn to fight together, and the ground of some fights strikes back.
 - Play as a party :: Press P in the hub. You have a party, and its code is already copied: send it to a friend. When they have copied it, their game asks whether they want to come. No router, no address, no second program.
 - Your first Run is yours alone :: Friends can come from your second Run on, whether you won the first or not. The Arena is open to them from the start.
@@ -227,7 +227,7 @@ Friends come with a code, enemies learn to fight together, and the ground of som
 - Niles remembers something :: From chalice level 20 on he does things for you if he may drink from the chalice. Walk up to his basin and hear him out.
 - Less work for your graphics card :: What nobody can see is no longer drawn or kept ready: the fight behind the menus, and the old arenas during a Run.
 
-## Beta 6 Build 2 | 2026-12-25
+## Beta 6.2 | 2026-12-25
 Hard from the first fight, and worth it: fuller maps, better chests, a Blacksmith who grows, and a ride down after a full chalice.
 - Enemies of your own champions :: A Run only goes through the homelands of champions you own, so your first one is spent at home. Strangers join the groups step by step with every champion you add.
 - A second champion for your first Run :: Won or lost, Niles waits at the chalice when you come home and gives you somebody new. Their intro starts right away.
@@ -252,7 +252,7 @@ Hard from the first fight, and worth it: fuller maps, better chests, a Blacksmit
 - Spells from the right place :: Seventeen champions had spells that began in the air beside them, stayed silent or could not be seen in a Run. They come out of the hand, blade or chest they belong to now, and you hear them.
 - Runs no longer get stuck :: A trap that failed to shut could hold up every choice and the saving of a Run. A friend who leaves while down is played by a bot once somebody has paid for them. Next to a Xerox, better versions of your spells work again.
 
-## Beta 6 Build 1 | 2026-12-25
+## Beta 6.1 | 2026-12-25
 Play a Run with your friends, each on your own PC, in a world that walks, flees, breaks and hits back.
 - Runs with friends :: Choose "Play with friends" at the pier. One of you hosts, up to three play, bots take the free places. Everybody has their own champion, spells and Blood, and if somebody leaves, a bot goes on for them.
 - The Undersleep :: Karabasan's home has maps of its own now: causeways of pale stone over cold violet fog, tall clocks that all show another hour, and doors where no house is.
@@ -285,7 +285,7 @@ Play a Run with your friends, each on your own PC, in a world that walks, flees,
 - No more freezes :: Two groups of enemies near each other could stop a Run for good.
 - Old Runs :: A Run saved before this build can't be continued, because there are so many more spells to find. Your save, champions and Blood stay.
 
-## Beta 5 Build 9 | 2026-12-25
+## Beta 5.9 | 2026-12-25
 Your save is a place now: an island on a sea of blood that grows with every champion, reached from menus of leather and bone.
 - Your island :: Continue melts your stamp, and your island comes up out of the blood: a great chalice with a home for each of your champions. Walk around, swap with anybody at home, read at their stones, and start a Run from the pier.
 - Your first champion :: A new save has nothing but the chalice. Three figures of blood rise beside it. Point at one to see who it is, click to take them, and you are in the middle of their intro. Only that one is yours, the other two can still come later.
@@ -311,7 +311,7 @@ Your save is a place now: an island on a sea of blood that grows with every cham
 - A steadier game :: The game no longer changes its window while it starts, which could crash it. The ground costs less to draw, loading prepares what this build really draws, and the game takes less room on your disk.
 - Mended bodies :: Niles, Sister Dolor, Mother Hesk and Margrave Prollogue have whole legs, the coat of Sambucus Nigra hangs right, and Lady Ysolde has a face of her own.
 
-## Beta 5 Build 8 | 2026-12-24
+## Beta 5.8 | 2026-12-24
 Wide ground to explore instead of narrow ways, the Lake of Lacquer, a Ferryman with a boat for every mood, and somebody who sells your friends back to you.
 - Wide ground :: The places of a Run are nearly twice as large and open into each other. Roam, try another route, go back for more Blood. Somewhere on the way lies a place past which there is no return, and nobody tells you where.
 - Edges you can trust :: You are stopped where the edge of the ground looks to be, and you no longer get caught on corners when you run along it.
@@ -347,7 +347,7 @@ Wide ground to explore instead of narrow ways, the Lake of Lacquer, a Ferryman w
 - Rivals below :: From a dead end high up in Lohrmere, Tallow Fen, Nine Shafts or the Lake of Lacquer, or from the back window of a house, you may see another team walk past far below you.
 - Your team :: Two teammates no longer block each other in a narrow place.
 
-## Beta 5 Build 7 | 2026-12-24
+## Beta 5.7 | 2026-12-24
 Down into Nine Shafts, the flooded mine where Slagathor was kept. Every kill pays Blood, and a house beside the road takes bets.
 - Nine Shafts :: Slagathor's home is one large mine now, grown anew each time: blasted rock and timbered walls, rails over black water, pumps, kennels and the rooms where he was put together. Lamps, carts, kegs and racks break.
 - Who works down there :: The Shaft Skitterer, the Stitch-Cur and the Night Shift each have attacks of their own, and Doctor Vogel puts his careful hands away at half health.
@@ -361,7 +361,7 @@ Down into Nine Shafts, the flooded mine where Slagathor was kept. Every kill pay
 - They talk :: The Blacksmith, the Ferryman, the dealer and the others have a great deal to say. What you hear depends on your save and on what you have done.
 - Kept Blood :: It opens at Chalice level 15 now and saves at most 30 percent when your team dies. Saves that have it already keep it.
 
-## Beta 5 Build 6 | 2026-12-24
+## Beta 5.6 | 2026-12-24
 A second real place for your Runs, Tallow Fen. What a Run offers you stands in the world, and the Chalice opens new things step by step.
 - Tallow Fen :: Stitch's home is one large bog now, grown anew each time: ways cut through black peat, plank roads, drying yards, tallow kettles and the dolls' turf huts. A new Run begins here or in Lohrmere. The red yarn runs along the ways that lead on.
 - Tallow Fen's creatures :: The Rag Crow, the Bog Doll and the Snag Weaver have new moves of their own, and Mother Hesk changes how she fights at half health.
@@ -388,7 +388,7 @@ A second real place for your Runs, Tallow Fen. What a Run offers you stands in t
 - Follow camera :: The camera that follows from behind starts right behind you in every round, room and restart, and your mouse no longer gets stuck.
 - Allies :: Allies no longer stay behind on the way: Squid Verne pulls in his anchor after a fight, and long bodies make room.
 
-## Beta 5 Build 5 | 2026-12-24
+## Beta 5.5 | 2026-12-24
 A Run begins in a real place, the drowned graveyard of Lohrmere, and three new champions arrive.
 - Lohrmere :: The first part of every new Run is one large graveyard instead of single rooms, grown anew each time: winding ways, clearings, burial yards and boards over black ink. A way closes behind you once you are through, so there is nothing to walk back for.
 - The way on :: Behind the boss of Lohrmere lies a stone slab on chains. Step on with your whole team and it carries you down to the next place, with no loading page in between.
@@ -409,7 +409,7 @@ A Run begins in a real place, the drowned graveyard of Lohrmere, and three new c
 - Menus in a Run :: Rewards, the Blacksmith, your spell book, the route, the pause and the end of a Run are the same dark stone as the other menus. Every room has its own sign.
 - Dragging a spell :: The place it would land in turns to warm wax.
 
-## Beta 5 Build 4 | 2026-12-23
+## Beta 5.4 | 2026-12-23
 Runs go on for as long as your team lives, and every enemy fights in its own way.
 - Endless Runs :: A Run has no last level. After the twentieth homeland the way up goes on in another order, and enemies get stronger the higher you climb.
 - The Ferryman :: He waits behind every boss, from the first one on. Climb on, or let him take your team home with all its Blood. Whoever dies brings none home.
@@ -437,7 +437,7 @@ Runs go on for as long as your team lives, and every enemy fights in its own way
 - Computer teammates :: They keep out of the areas a boss marks before he strikes.
 - Starting a Run :: A new Run and a saved one open much faster than before.
 
-## Beta 5 Build 3 | 2026-12-23
+## Beta 5.3 | 2026-12-23
 A slimmer fight screen, real running dashes and weapons held the way real people hold them.
 - Fight screen :: Health and energy share one slim bar. An oval on each side fills and lights up with one half of your energy, and glows quietly when it is full.
 - Own bars for everybody :: The twelve newer champions, from Squid Verne to John California, have their own bars, buttons and windows now.
@@ -459,7 +459,7 @@ A slimmer fight screen, real running dashes and weapons held the way real people
 - New opening :: The game starts with the new AI Slopworks film. Any key, click or controller button skips it.
 - New names :: Obtas's company is the Holdline Exchange now, and Espechron's home the Twilight Stages of Esp.
 
-## Beta 5 Build 2 | 2026-12-22
+## Beta 5.2 | 2026-12-22
 Meet six new champions and walk like a real person.
 - Six new champions :: Sir Flan-Boyant rides, Brine Kessler hauls, Gulvara, Velvet Calibre, Bill del'Holme and John California join the roster. Each has seven spells and two extra ones to find in a Run.
 - Six new homelands :: Start a Run in Marseille, Codswallow, Indigeston, Hearsay, Holme or California. Each has its own enemies and a boss.
@@ -469,7 +469,7 @@ Meet six new champions and walk like a real person.
 - Bodies :: No more glowing lines over Stitch in his ultimate or over fallen champions. Obtas opened his eyes and his face tans with him.
 - Ground spells :: Puddles, mists and broken ground have uneven edges. They spread out when they start and dry up when they end. The area that hits is the same as before.
 
-## Beta 5 Build 1 | 2026-12-21
+## Beta 5.1 | 2026-12-21
 Follow rival teams through the Hive and build your spell bar as you go.
 - Save files :: Choose one of three files. Each keeps its own Run, Blood, champions and Compendium discoveries.
 - Spiral :: Pick Spiral in Single player to see rival teams on paths above and below yours. Open the map to check your route.
@@ -477,7 +477,7 @@ Follow rival teams through the Hive and build your spell bar as you go.
 - Xerox :: Steal an enemy’s spell. Further hits let you keep your copies longer, but each enemy gets their spell back after five seconds.
 - Combat :: Karabasan’s fog rises higher, reaching hands react to nearby fighters and fallen champions linger on the ground.
 
-## Beta 4 Build 13 | 2026-12-18
+## Beta 4.13 | 2026-12-18
 Climb the Hive with your party and pick up your Run where you left off.
 - Continue Run :: Check your champion, team size and progress in Single player. Starting another Run asks before replacing your only save. If you leave during the intro, it starts again with the same party.
 - The Hive :: New routes wind through seven fights before the boss. Follow the ramps and bridges. Earlier saves keep their original maps.
@@ -485,25 +485,25 @@ Climb the Hive with your party and pick up your Run where you left off.
 - Catch your breath :: After a win, standing allies heal up to their current health limit. Clear the act to restore everyone's full health and original limit.
 - Read the boss :: Watch the windup and move clear of the marked ground. In the second phase, look for a second strike before you move back in.
 
-## Beta 4 Build 12 | 2026-12-18
+## Beta 4.12 | 2026-12-18
 Follow the fire line in the Crossing and time your next cast.
 - The Crossing :: Dark crust and flowing seams surround the last safe ground. Look for the bright rim and inward arrows to stay clear of the fire.
 - Queued spells :: Press a spell up to 0.2 seconds before it becomes ready. Holding the key does not restart that window.
 - Footwork :: Champions shift their weight as they attack. Sequoia stays in place for the first two hits and steps forward on the third.
 
-## Beta 4 Build 11 | 2026-12-18
+## Beta 4.11 | 2026-12-18
 Take your party through the first level on foot in a new Solo Run.
 - Find a path :: Start a new map in 2v2 or 3v3. Learn a spell at the opening chalice and head east. After your first trial, choose an ultimate and cross a bridge. Crossed blades mark a trial and a compass marks exploration.
 - Return to your party :: Save between fights. Continue brings you back to the last settled room with the health and energy you had there. Earlier saves keep their original routes.
 - Watch the ground :: All five arenas have new hazards. Look for the warning before the strike. Watch the safe ground shrink in the Crossing, Gallery and Crucible.
 
-## Beta 4 Build 10 | 2026-12-17
+## Beta 4.10 | 2026-12-17
 Try the first connected rooms and the Mercy Wards theatre.
 - Walk the first fork :: Choose Act 1 in 2v2 or 3v3. Head east with your allies and survive the trial. When both gates lift, lead your party to the crossed swords or the compass. The preview ends inside the next room.
 - Mercy Wards :: Fight beside an ally for 40 seconds. Use the four copper vats for cover and watch the attack warnings on the flooded tiles.
 - Keep your Run :: These playtests use separate parties. They grant no Blood and leave your saved Run untouched.
 
-## Beta 4 Build 9 | 2026-12-17
+## Beta 4.9 | 2026-12-17
 Build your own spell bar and carry unspent Blood home.
 - Find your playstyle :: Browse Melee and Ranged champions by Bruiser, Damage or Support. A champion can suit more than one playstyle.
 - Compare both forms :: Look for the split icon on a paired spell. Hover over it or highlight it with the keyboard to read both versions. One choice teaches both.
@@ -513,39 +513,39 @@ Build your own spell bar and carry unspent Blood home.
 - Grow your Roster :: Spend Blood during a Run or keep it for your next unlock. Progress increases how much carries over. Defeating entire rival or invading parties adds a bonus. Your unlocked champions are available across modes.
 - Defend your party :: Eliminate the invading team yourselves to earn a free service at the Blacksmith.
 
-## Beta 4 Build 8 | 2026-12-17
+## Beta 4.8 | 2026-12-17
 Build your Roster with collected blood from Solo Runs.
 - Start a Solo Run :: Stitch, Slagathor and Dagger start unlocked. Your party can still include other champions as bots.
 - Raise your Roster level :: See your balance, next champion and price in the Roster. Each level unlocks one champion. A champion needs a homeland before they can enter a Run.
 - Read their Story :: Origin opens with the champion. A full Solo Run victory opens Run Victory. A portrait stands in for films still in production.
 - Practice freely :: Practice Runs, old development saves and test profiles earn no collected blood. Quick fights, training and friend lobbies keep their full selection.
 
-## Beta 4 Build 7 | 2026-12-17
+## Beta 4.7 | 2026-12-17
 Watch the enemies in each homeland prepare to strike.
 - Read the attack :: Enemies brace and swing. Bosses can warn you about the next attack while the first one lands. Hiding markers keeps the spell effects visible.
 - Watch your footing :: Bot teammates try to get clear of incoming attacks and trial hazards.
 - Look around the room :: Drifting petals, sparks and other signs of each homeland move beyond the walls.
 
-## Beta 4 Build 6 | 2026-12-17
+## Beta 4.6 | 2026-12-17
 The six homelands have their own floors, landmarks and enemies.
 - Explore the homelands :: Fight among Tallow Fen's reels, the mine lifts of the Nine Shafts and the clocks of the Undersleep. Each boss has a distinct silhouette.
 - Read the trial :: Doors show the room type. Once inside, follow the goal at the top of the screen and watch the floor for relics, capture circles or exit arrows.
 - Regroup :: See your party at the chalice, the forge and the doors. Each forward path has its own gate.
 - José's Origin :: Open José's page in the Roster to learn why the bells still ring in San Juan de los Cenotes.
 
-## Beta 4 Build 5 | 2026-12-17
+## Beta 4.5 | 2026-12-17
 Try a Run with bot teammates and choose the spells you take through each door.
 - New Run :: Under Single player, choose 2v2 or 3v3. Stitch, Slagathor, Dagger, Karabasan, Malakor and Obtas each have a homeland lesson and a boss.
 - Spell controls :: The lesson teaches your seven regular spells. Shift no longer casts extra spells in any mode.
 - First chalice :: You start the Run with two attacks and movement. Choose a fourth spell for R. Later you can keep a spell in the book or swap it onto your bar.
 - Save and continue :: Save between rooms and return through New Run. You can skip a champion’s lesson once you have finished it.
 
-## Beta 4 Build 4 | 2026-12-17
+## Beta 4.4 | 2026-12-17
 Swarm has an Origin story.
 - Tournament :: It has been removed. Quick Match is still there.
 - Roster :: Open Swarm's Origin page to read about Maggoty-in-the-Marsh and Quin-Bea.
 
-## Beta 4 Build 3 | 2026-12-17
+## Beta 4.3 | 2026-12-17
 Choose a smaller combat bar and which spell warnings you see.
 - Combat bar :: In Settings under Gameplay, choose Compact for smaller icons and narrower bars. Text keeps its size.
 - Spell markers :: In Settings under Controls, show guides for your team, enemies or both. Off hides spell guides and boss warnings. Spell effects remain visible.
@@ -553,21 +553,21 @@ Choose a smaller combat bar and which spell warnings you see.
 - Arenas :: The Pit floor is easier to see at night. Stone textures are back on the tall columns in the Pit and Gallery. Fallen columns and roots sit clear of the fighting floor. Stone bases under the Crossing signs show where you stop.
 - Roster :: Malakor and Obtas have new backstories on their Origin pages.
 
-## Beta 4 Build 2 | 2026-12-17
+## Beta 4.2 | 2026-12-17
 The first steps toward the run, and backstories on the Roster.
 - Menus :: Single player opens Quick match, with New run shown as coming soon. Multiplayer opens the friend lobby straight away.
 - Roster :: Stitch, Slagathor, Dagger, Karabasan and Espechron have an Origin page with their backstory.
 - Malakor :: Ring of Fellfire burns as a layered green flame wall that shows its true size.
 - Status effects :: Every status in the game shows its own effect again.
 
-## Beta 4 Build 1 | 2026-12-17
+## Beta 4.1 | 2026-12-17
 A new look for the whole roster: how champions move, how their spells look and how they sound when they land.
 - Animation :: Every champion moves with new detail: Iago's legs hold the line he walks while his hull turns, Slagathor's jaw, neck, hips and tail follow his bites, rolls and charges, and Kallizk's summons turn properly.
 - Spell effects :: Shots leave from the hand, mouth or weapon that throws them, fly with their own look and land with their own impact: José's warm wax, Karabasan's claws, Dagger's black water, Malakor's flame, the Swarm's insects and more.
 - Sound :: Spell sounds start where the spell is and stop when it is cancelled.
 - Fights :: Shields, floor residue and contact cues read more clearly in a crowded fight. The rules of the fight are unchanged.
 
-## Beta 3 Build 11 | 2026-12-16
+## Beta 3.11 | 2026-12-16
 Omnis, the Cosmic Archivist, joins the roster.
 - Omnis :: A new champion: a void mage with a three-star combo, a portal triangle his allies can use, a comet shower, a rooting orb and a black hole that swallows shots. He has his own sounds and icons. Pick him from the roster. When he falls his stacked power is gone, and a black hole he opened stays and still collapses.
 - First fight :: The first fight of a session no longer freezes for half a second as it starts.
@@ -575,7 +575,7 @@ Omnis, the Cosmic Archivist, joins the roster.
 - Practice bot :: The bot playing the Apparition now fights properly from inside a possessed body.
 - Slagathor :: Killed just after a roll, he no longer lies rolled over and floating.
 
-## Beta 3 Build 10 | 2026-12-15
+## Beta 3.10 | 2026-12-15
 Shorter fights and Slagathor on two legs.
 - Fights :: Fights are shorter: basic attacks no longer win back health, healing orbs heal less (25 and 12), and every champion has 10% less health.
 - Slagathor :: He stands on two legs now, like the battle film: a new body, his own clips, and a round body that is hit where you see him. His bites reach as far as before.
@@ -585,7 +585,7 @@ Shorter fights and Slagathor on two legs.
 - Sequoia :: His blows leave amber sap stains on whoever he hits.
 - Tournament :: The whole roster plays now; a team left without an opponent gets a free pass to round two. Faces on the board stay square at every size, on a plain dark background.
 
-## Beta 3 Build 9 | 2026-12-15
+## Beta 3.9 | 2026-12-15
 Sequoia joins the roster, effects that suit each champion, a calmer Iago and an interface dressed for whoever is on screen.
 - Sequoia :: The treant can be picked: he takes blows meant for his allies, slows with sap and grows back once from his seed.
 - Effects :: Each champion's sparks, dust and smoke now come from what he is made of: Malakor's fell fire is back, the others lose the shared fire and smoke, and footsteps sound and look like their feet.
@@ -595,7 +595,7 @@ Sequoia joins the roster, effects that suit each champion, a calmer Iago and an 
 - Deaths :: Every champion has his own fall.
 - Arenas :: The Gallery, the Crossing and the Crucible get cover of their own theme.
 
-## Beta 3 Build 8 | 2026-12-15
+## Beta 3.8 | 2026-12-15
 Release balance, a slower and more deliberate fight, deaths of their own and a battle film to open the game.
 - Battle film :: A short anime battle of the champions plays after the studio logo. Any key or click skips it.
 - Rally :: A basic attack that lands wins back up to a third of the damage you took in the last two seconds, shown pale on your health bar. A miss ends it.
@@ -609,7 +609,7 @@ Release balance, a slower and more deliberate fight, deaths of their own and a b
 - Slagathor's bite :: His own round worm maw snaps shut on the bite.
 - Lettering :: The game's lettering is new: Pirata One for headings and Alegreya Sans for text.
 
-## Beta 3 Build 7 | 2026-12-15
+## Beta 3.7 | 2026-12-15
 The Swarm joins, fire that burns, and sculpted spell props.
 - The Swarm :: The insect swarm champion can be picked: crawlers, maggots and nests, a body of thousands of insects, its own look and sounds.
 - Fire :: Rings of fire and burning ground are filled with hundreds of flames, big fireballs explode, and lightning branches sharply. Spell areas get glowing crack sigils.
@@ -618,7 +618,7 @@ The Swarm joins, fire that burns, and sculpted spell props.
 - Crazy Santa :: A new body that moves with every attack, holding his real guns in both hands.
 - Your champion :: The start screen shows a champion of your own with a bigger logo, each Roster page wears its champion's look, and Choose makes them yours.
 
-## Beta 3 Build 6 | 2026-12-15
+## Beta 3.6 | 2026-12-15
 New cover in the arenas and area spells you can read from their whole area.
 - Arenas :: The Pit, Gallery, Crossing and Crucible get new statues, chain pillars and stumps inside the walls, so fewer long open shots and fighters start a duel out of each other's sight. Walls, spawns and orbs stay where they were.
 - The Pit's own props :: Its breakable cover is now a gibbet and a chopping block, with a guillotine standing by.
@@ -626,7 +626,7 @@ New cover in the arenas and area spells you can read from their whole area.
 - Area spells :: Kallizk's hands are skeletal arms bursting up across the whole area, Karabasan's pool has shadow arms, José's candles and smoke and Dolor's candles are real, Iago's rain splashes all over its circle, Espechron's lifts tear stones free, liquid pools bubble and heave at their true edge, and the Apparition's ward is ghosts circling the body.
 - Hits and casts :: Every champion's casts and hits get sparks, a glowing core and a wisp that lingers, on Medium and High.
 
-## Beta 3 Build 5 | 2026-12-15
+## Beta 3.5 | 2026-12-15
 Spells that show where they hit, a richer tournament and a calmer Iago.
 - Spell effects :: The newer champions' spells and every area spell are redrawn to the standard of the rest: feathers, smoke, fire and dust fill the real area instead of plain circles and blobs.
 - Tournament board :: A vertical bracket with each team's faces, a draw that fills the slots one by one, Spectate or Simulate for bot matches, and Give up to start a new tournament.
@@ -634,26 +634,26 @@ Spells that show where they hit, a richer tournament and a calmer Iago.
 - Iago walking sideways :: His legs keep one side when you walk across your aim, instead of swinging round and back.
 - Champion select :: Two roles on a card fit on small screens.
 
-## Beta 3 Build 4 | 2026-12-15
+## Beta 3.4 | 2026-12-15
 Every champion gets their own interface look, and attacks keep their speed.
 - Champion interface looks :: The menus and the fight interface wear the look of the champion you play, from your own painted plates for all fourteen. Settings > Gameplay > Interface look switches it.
 - Cleaner interface :: One set of colours, text sizes and team colours across every screen, and fighters' names no longer show behind the menus.
 - Attacks at full speed :: Some of José's and Obtas's attacks played a quarter slower than their timing. They now match it.
 
-## Beta 3 Build 3 | 2026-12-15
+## Beta 3.3 | 2026-12-15
 José El Paladino joins, and fixes from Build 2.
 - José El Paladino :: The Sacred Heart paladin can be picked: sword and shield, a spinning third strike, two jumps, a counter and a shield for his allies. He speaks Spanish, now and then.
 - Obtas's slam :: His release punch no longer sinks into the floor in his giant form.
 - Menus :: The Tournament screen's Back button sits where it does on every other screen, and arena names fit at 720p.
 
-## Beta 3 Build 2 | 2026-12-15
+## Beta 3.2 | 2026-12-15
 The four new champions can be picked.
 - Pick the new champions :: Vesper Rook, Sister Dolor, the Apparition and Iago are in champion select, quick fights, tournaments and bot lists. Build 1 showed them on the Roster but would not let you pick them.
 - Menus :: Single player and Multiplayer each lead to Quick match or Tournament; every menu has a Back button and the same layout.
 - Fighting stance, finished :: Karabasan's second basic attack and Obtas's release punch in his thin form get the fighting stance too.
 - Crazy Santa has a body :: The secret winter arena's surprise guest is drawn with his own model and weapons.
 
-## Beta 3 Build 1 | 2026-12-15
+## Beta 3.1 | 2026-12-15
 Four new champions on screen, healing orbs, tournaments, and weightier fights.
 - Four new champions :: Vesper Rook with his crow, Sister Dolor who turns into a demon, the Apparition who haunts other champions, and Iago the walking reactor can now be picked and played.
 - Dagger and Karabasan attack again :: Their attack animations had stopped playing. They swing, slash and step again.
@@ -673,7 +673,7 @@ Four new champions on screen, healing orbs, tournaments, and weightier fights.
 - A secret winter arena :: Somewhere in the arena list there is a snowy stage with a surprise guest in sudden death.
 - Kallizk's caster floats :: His Spectral Mage hovers clearly above the floor.
 
-## Beta 2 Build 5 | 2026-12-14
+## Beta 2.5 | 2026-12-14
 Spell effects you can finally see, and fire that lights the arena.
 - Simulated effects draw :: Liquids, gases, flames and energy made by our own effects simulation were missing in the last builds. They now show in every fight.
 - Spells light their surroundings :: Fire and glowing spells cast real light on champions, the floor and walls on Medium and High, and the flames flicker steadily instead of popping.
@@ -681,7 +681,7 @@ Spell effects you can finally see, and fire that lights the arena.
 - Swing trails :: Slagathor's and Dagger's strikes leave a short smear along the swing, so you can read where the blow went.
 - Burning arena edge :: When the arena closes in, flame tongues run along the closing edge of the Crossing.
 
-## Beta 2 Build 4 | 2026-12-14
+## Beta 2.4 | 2026-12-14
 Fixes for what Build 3 showed.
 - Crash fixed :: A knockback that interrupted a lunge or a charge (Malakor's demon leap, Obtas's ram, Espechron's dash strike) could crash a fight. It no longer does.
 - No more gliding :: Karabasan's attack steps and the Abomination's walk no longer slide over the floor.
@@ -690,7 +690,7 @@ Fixes for what Build 3 showed.
 - One Abomination :: Kallizk has at most one Abomination at a time. A new one makes the older one crumble; the rest of his army stays.
 - Effects polish :: Many effects were tidied after looking at every one of them from the game camera.
 
-## Beta 2 Build 3 | 2026-12-14
+## Beta 2.3 | 2026-12-14
 Effects for every champion and much cleaner fight text.
 - Cleaner damage numbers :: You only see the numbers you deal and the damage you take. Fast hits merge into one number that counts up instead of a stack of small ones.
 - Status shown once :: A stun or slow shows once, on the health bar of whoever has it, instead of five times across the screen.
@@ -700,7 +700,7 @@ Effects for every champion and much cleaner fight text.
 - Stun sparks :: A stunned champion shows sparks above the head.
 - Smoother attacks :: Dagger's and Karabasan's attack moves are back, and hips turn less sharply while walking.
 
-## Beta 2 Build 2 | 2026-12-14
+## Beta 2.2 | 2026-12-14
 Feet stay on the ground and heavy champions are harder to push.
 - No gliding :: Champions plant their feet while casting and take real steps while walking, pulled or pushed, so nobody slides across the floor.
 - Knockback by weight :: How far a push or knockback sends someone depends on the hitter's strength and the target's weight. Small champions fly farther, big ones barely move.
@@ -709,20 +709,20 @@ Feet stay on the ground and heavy champions are harder to push.
 - Obtas's voice :: Obtas has a new voice line.
 - Smaller fangs :: Slagathor's bite fangs are about half their old size.
 
-## Beta 2 Build 1 | 2026-12-14
+## Beta 2.1 | 2026-12-14
 The start of Beta 2: blood that stays, fair hit boxes and a round clock.
 - Blood that sticks :: Blood and marks stick to the raised floor pieces, get smeared and carried as footprints, and splash according to how hard and from where the blow came.
 - Hit outline :: Champions are hit on an outline across the shoulders that turns with them, so what you see is what gets hit.
 - Round clock :: A round lasts 2 minutes. Then the arena closes in over 60 seconds to a last ring that hurts more and more, and healing there is halved. Each arena closes in its own style.
 - Simulated fire and smoke :: Fire and smoke are animations made by our own simulation instead of flat pictures.
 
-## Beta 1 Build 6 | 2026-12-14
+## Beta 1.6 | 2026-12-14
 Espechron joins the fight.
 - Espechron, the Soulless Child :: A ranged caster with floating shards, finger beams, lifts and a pull. He can be picked and is marked unfinished.
 - Knockbacks you can see :: Every champion stumbles from a knockback, or hops, lands and gets up from a big one.
 - Fixes :: Your friend's pick is kept after a rematch, Kallizk's cloak stays above the floor, and restored pillars no longer turn invisible.
 
-## Beta 1 Build 5 | 2026-12-14
+## Beta 1.5 | 2026-12-14
 Obtas joins the fight, and team matches with a friend.
 - Obtas :: A bruiser who grows through four shapes as his Evolution meter fills. He can be picked and is marked unfinished.
 - Team matches with a friend :: Host a lobby, your friend joins and picks a champion, and you play 2v2 or 3v3 with bots filling the other seats. The host picks size, sides and arena; the friend votes.
@@ -730,26 +730,26 @@ Obtas joins the fight, and team matches with a friend.
 - Malakor's wounds :: His cloak tears and his demon hide burns as he takes damage, and his blood turns to soot.
 - New title and logo :: A new painting of the champions on the title screen and the game's logo on the start menu.
 
-## Beta 1 Build 4 | 2026-12-13
+## Beta 1.4 | 2026-12-13
 Malakor joins the fight.
 - Malakor :: A burn mage who can make a deal and become a demon. Both forms can be played; he is marked unfinished.
 - Loading screen :: The title painting is the loading screen. The menu no longer flashes before it.
 - Multiplayer freeze fixed :: The game leaves exclusive full screen before hosting or joining, so the Windows network question cannot hide behind it and freeze the game.
 
-## Beta 1 Build 3 | 2026-12-13
+## Beta 1.3 | 2026-12-13
 A title screen and cleaned-up settings.
 - Title screen :: After the studio intro the game shows its title painting with "Press any key".
 - Settings tidied :: One Gore setting instead of two, Aim preview moved to Controls, and Frame limit is greyed out while vertical sync is on.
 
-## Beta 1 Build 2 | 2026-12-13
+## Beta 1.2 | 2026-12-13
 A sharp picture at your screen's own resolution.
 - Full resolution :: The game sets the window and the picture size together, so it no longer starts as a small blurry 1280 x 720 picture.
 - Resolution setting :: Settings offers Native, the sharpest, and up to three smaller sizes if the game runs slowly.
 - Fair camera :: Every match uses one of three camera framings; the free camera tools work only in the test arena.
 
-## Beta 1 Build 1 | 2026-12-13
+## Beta 1.1 | 2026-12-13
 Builds get beta names.
-- Beta names :: Builds are now called "Beta 1 Build 1" and so on, in the corner of the screen, the window title and the setup file.
+- Beta names :: Builds are now called "Beta 1.1" and so on, in the corner of the screen, the window title and the setup file.
 - Cleanup :: Old unused parts of the game were removed.
 
 ## 0.9.8 | 2026-12-13
