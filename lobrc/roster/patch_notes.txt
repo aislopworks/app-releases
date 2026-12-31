@@ -4,6 +4,21 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 7 · 31-XII-26 14h | 2026-12-31
+Every homeland is open country now, invaders can corner you, and a Run begins and ends on the water.
+- All 23 homelands are open :: Wherever a Run takes you, you walk a natural path through that homeland, and it grows differently every time. No more chains of closed rooms.
+- Eighteen new arenas :: Every homeland ends in an arena of its own, with stands, its own crowd and its ruler in the box.
+- Everybody comes on their own raft :: In your first Runs each of you lands on a little raft. Once you have won the Ferryman, all of you come in his boat.
+- Home alone :: At the end everybody boards the same boat and swims home to their own hub. Once you are on board nothing can kill you any more.
+- Invasions that corner you :: The roads around the fight shut within five seconds, and whoever is still in them is set down just outside. Invaders see where everybody is, and fewer of them come.
+- No more lost Runs after a won fight :: If you lured everybody of the next clearing onto the road and beat them there, the clearing counts as won.
+- Smooth moves :: Champions, enemies and bosses move without jumping frames. Feet step along with a blow instead of sliding after it, also for Bill del'Holme and his axe.
+- Sambucus, once more :: His bag hangs calmly, he throws elder berries, thorny pods and blossom, a whole bough grows for Q, a wave of roots carries him on Space, and he sows R like a real person.
+- Niles in one voice :: Everything he says in a Run and in the hub has his new voice.
+- Easier to see :: Five enemies no longer vanish into the ground they stand on.
+- Seeds from before :: A seed you copied in an older build still gives you its map. If it holds homelands that have changed since, the game tells you before you start.
+- Old saved Runs :: A Run you left standing in a homeland of closed rooms cannot go on. Start a new one and its party comes home with all its Blood.
+
 ## Beta 7 · 31-XII-26 10h | 2026-12-31
 A smaller game on your disk, a room to train in, and one spell screen everywhere.
 - A room to train in :: Talk to the dummy in the hub and choose Train: a quiet arena with nobody but him. Choose what he does and whether your spells cost anything.
