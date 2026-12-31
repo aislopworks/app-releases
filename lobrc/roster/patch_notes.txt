@@ -4,6 +4,26 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 7.6 | 2026-12-31
+Bosses hurt now, two champions find new spells, the Holobiont is a living liquid, and hits land only where you see them.
+- Bosses hit hard :: Every boss has one heavy blow in each phase that costs about half your health. It is announced, and even the slowest champion can walk out of it.
+- A third phase is a fight of its own :: Mother Hesk's last phase starts with a full bar, and nothing lies over the picture while she changes.
+- Hits only where you see them :: Champions, enemies and bosses are hit on their real outline, and a blow ends where the weapon ends.
+- Stitch finds two new spells :: Pincushion strews needles over the floor. Button Eye bounces off walls and hurts more each time.
+- Dagger finds two new spells :: Paper Doll lets her change places with it. Answer Me silences whoever casts instead of answering.
+- The Holobiont is a living liquid :: No two of his spells look alike, he shrinks as he loses health, and Q, E and R also work without a host. (from an in-game note)
+- Rivals have a past of their own :: A party that comes for you has about as many spells as you, sometimes one more, sometimes one less.
+- Ay-Ber and Toga are met in a Run :: Cut one of them loose. Find the key for the other. Both turn up at home afterwards.
+- The first choice asks first :: You see the name and role of each of the three, and nothing is chosen before you press Choose. (from an in-game note)
+- First tips are buttons :: Walk, strike, cast, open your spells: one at a time, in the first intro of a new save. (from an in-game note)
+- One size for all spell pages :: What a spell does stands under the list, short, with its picture. (from an in-game note)
+- Spells are stamped :: Three seals come out of the press, and you take one.
+- Counters in their own way :: Not every counter stuns any more. Each champion answers a blow as only they would.
+- The right click has no better version :: Better versions belong to E and R.
+- Natural shores :: The coast is washed out by the blood, and the dock was laid over it later.
+- Xerox melts into paint :: Space is slower now, and he flows. (from an in-game note)
+- A friend who leaves stops nothing :: If somebody leaves while a boss changes, a bot takes over and the fight goes on.
+
 ## Beta 7.5 | 2026-12-31
 Every homeland is open country now, invaders get a warning before a road shuts, and a Run begins and ends on the water.
 - All 23 homelands are open :: Wherever a Run takes you, you walk a natural path through that homeland, and it grows differently every time. No more chains of closed rooms.
