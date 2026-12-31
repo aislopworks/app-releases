@@ -4,6 +4,31 @@
 // Format: "## <build> | <date YYYY-MM-DD>", then one summary line, then one "- <what changed> :: <what it does>" line per change.
 // The lead adds the new build's entry in the closing step of every build (PROJECT_OPERATIONS.md); the records check fails otherwise.
 
+## Beta 7 · 31-XII-26 10h | 2026-12-31
+A smaller game on your disk, a room to train in, and one spell screen everywhere.
+- A room to train in :: Talk to the dummy in the hub and choose Train: a quiet arena with nobody but him. Choose what he does and whether your spells cost anything.
+- One spell screen :: Press 7 anywhere, in the hub, in a Run or in a fight: every spell with what it does, its numbers and its timing. In the hub you change the ones you have learned as you like. (from an in-game note)
+- Niles keeps it short :: He greets you and sends you to the pier. After each Run he explains one thing more.
+- Bill del'Holme falls properly :: He runs up, slips and tumbles into it, his blows flow into each other, and his kick strikes as far as it comes. (from an in-game note)
+- Sambucus throws from his satchel :: You see where every seed comes from, and roots push him along on Space. (from an in-game note)
+- Arenas warn by themselves :: No more markers and arrows on the ground: the thing that will hurt you shows where. The Pit's flood is one boiling pool. (from an in-game note)
+- Nobody shoots from outside your view :: Ranged enemies of a Run walk in until you can see them. Bosses keep their whole arena.
+- What begins by itself says so :: The Red Weather, the Neighbour Below and every fight of a clearing name themselves and tell you what to do.
+- A friend's seed is his map :: Copy seed now carries the homelands too, so both of you get the same Run.
+- Down to the raft :: Two steps lead to the raft at the pier, and no blood stands in it. (from an in-game note)
+- Notes stay notes :: What you type into a note no longer presses buttons in the game. (from an in-game note)
+
+## Beta 7 · 31-XII-26 07h | 2026-12-31
+The same game on tidier ground, with better climbing, calmer arms and a clearer screen.
+- Out of the blood like a person :: Everybody climbs the steps of the pier the way a real person climbs stairs, with bent knees and feet on the boards, and big weapons lie close against the back. (from an in-game note)
+- Arms at rest :: Nobody holds bent arms like a boxer while nothing is going on. They hang and swing a little. Only running with Shift and dashes keep a runner's arms.
+- Gulvara crawls :: She pulls herself along like a caterpillar instead of sliding over the ground.
+- Dolor's censer swings :: It hangs on its chain in her hand and follows her steps.
+- A clash is a hit :: When two basic shots stop each other, both combos go on. A shot that is sent back flies back.
+- A free screen in a Run :: The bar at the top belongs to the enemy you aim at, and from the third phase on to the boss. Nothing is stamped over a boss fight any more. Tasks stand under the small map.
+- Niles is heard :: He speaks louder, he finishes his sentences, and the music steps back while somebody talks.
+- Old saved Runs :: A Run you had left standing in a build before Beta 7 cannot be taken up again. Your save, champions and Blood stay.
+
 ## Beta 7 · 30-XII-26 21h | 2026-12-30
 Spells that reach farther, and five new ways between levels.
 - Niles introduces himself :: Walk up to the great chalice in a new save and the lamps go out. He tells you what this place is, with pictures made of blood and your own champion in front of him. Hold Space to end it.
